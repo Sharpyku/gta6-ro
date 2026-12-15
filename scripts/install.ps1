@@ -1,0 +1,228 @@
+<#
+.SYNOPSIS
+Installer universal GTA VI - Traducere Offline in Limba Romana (gta6-ro).
+
+.DESCRIPTION
+Instaleaza sau dezinstaleaza modul de localizare in romana fara modificarea fisierelor jocului:
+- VODKA (skuza-oss/vodka): mods\gta6_ro.dll + mods\tr_yama\
+- VODKA-RDNA (VGLALALA/vodka-rdna): mods\gta6_ro.dll + mods\tr_yama\
+- VIctory-Bogdy (ByBogdy/victory-bogdy - Experimental): winmm.dll + tr_yama\ langa victory-amd.exe
+- LarpCity: winmm.dll + tr_yama\ in Larp\bin\
+- MiniXS: winmm.dll + tr_yama\ langa MiniXS.exe
+
+.EXAMPLE
+.\scripts\install.ps1 -Variant VODKA -TargetDir "D:\Games\VODKA"
+.EXAMPLE
+.\scripts\install.ps1 -Variant VODKA-RDNA -TargetDir "D:\Games\VODKA-RDNA" -JunctionSource "D:\Games\VODKA\mods\tr_yama"
+.EXAMPLE
+.\scripts\install.ps1 -Variant VODKA-RDNA -TargetDir "D:\Games\VODKA-RDNA" -Uninstall
+#>
+[CmdletBinding(SupportsShouldProcess = $true)]
+param(
+    [ValidateSet("Auto", "VODKA", "VODKA-RDNA", "VictoryBogdy", "LarpCity", "MiniXS")]
+    [string]$Variant = "Auto",
+
+    [string]$TargetDir = "",
+
+    [string]$JunctionSource = "",
+
+    [switch]$Uninstall
+)
+
+$ErrorActionPreference = "Stop"
+
+$ScriptDir = $PSScriptRoot
+# In ZIP release, install.ps1 can sit in scripts\ or root; handle both layouts cleanly
+$PackageRoot = if ((Split-Path -Leaf $ScriptDir) -ieq "scripts") {
+    Split-Path -Parent $ScriptDir
+} else {
+    $ScriptDir
+}
+
+function Find-SourceDll {
+    param([string]$Mode)
+    $candidates = if ($Mode -eq "mods") {
+        @(
+            (Join-Path $PackageRoot "VODKA_si_VODKA-RDNA\mods\gta6_ro.dll"),
+            (Join-Path $PackageRoot "VODKA_mods\gta6_ro.dll"),
+            (Join-Path $PackageRoot "target\release\winmm.dll")
+        )
+    } else {
+        @(
+            (Join-Path $PackageRoot "LarpCity_MiniXS_VictoryBogdy\winmm.dll"),
+            (Join-Path $PackageRoot "LarpCity_si_MiniXS\winmm.dll"),
+            (Join-Path $PackageRoot "target\release\winmm.dll")
+        )
+    }
+    foreach ($c in $candidates) {
+        if (Test-Path -LiteralPath $c -PathType Leaf) {
+            return $c
+        }
+    }
+    throw "Nu am gasit DLL-ul compilat in pachet. Descarca arhiva ZIP din Releases sau ruleaza 'cargo build --release' in radacina repo-ului."
+}
+
+function Resolve-TargetLayout {
+    param(
+        [string]$BaseDir,
+        [string]$ChosenVariant
+    )
+    if (-not (Test-Path -LiteralPath $BaseDir -PathType Container)) {
+        throw "Folderul tinta nu exista: $BaseDir"
+    }
+
+    $detected = $ChosenVariant
+    if ($detected -eq "Auto") {
+        if (Test-Path -LiteralPath (Join-Path $BaseDir "vodka.exe")) {
+            if (Test-Path -LiteralPath (Join-Path $BaseDir "GTA6-VODKA-RDNA-PC.exe")) {
+                $detected = "VODKA-RDNA"
+            } else {
+                $detected = "VODKA"
+            }
+        } elseif ((Test-Path -LiteralPath (Join-Path $BaseDir "victory-amd.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "victory.exe"))) {
+            $detected = "VictoryBogdy"
+        } elseif ((Test-Path -LiteralPath (Join-Path $BaseDir "larp.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "bin\larp.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "Larp\bin\larp.exe"))) {
+            $detected = "LarpCity"
+        } elseif (Test-Path -LiteralPath (Join-Path $BaseDir "MiniXS.exe")) {
+            $detected = "MiniXS"
+        } else {
+            throw "Nu am putut detecta automat varianta in '$BaseDir'. Specifica explicit -Variant (VODKA, VODKA-RDNA, VictoryBogdy, LarpCity sau MiniXS)."
+        }
+    }
+
+    switch ($detected) {
+        { $_ -in "VODKA", "VODKA-RDNA" } {
+            $modsDir = Join-Path $BaseDir "mods"
+            return [PSCustomObject]@{
+                Variant    = $detected
+                DllMode    = "mods"
+                DllDestDir = $modsDir
+                DllName    = "gta6_ro.dll"
+                TrDestDir  = (Join-Path $modsDir "tr_yama")
+                Note       = "Deschide VODKA Launcher -> tab-ul Mods si verifica ca gta6_ro.dll este activ."
+            }
+        }
+        "LarpCity" {
+            $binDir = if (Test-Path -LiteralPath (Join-Path $BaseDir "bin\larp.exe")) {
+                Join-Path $BaseDir "bin"
+            } elseif (Test-Path -LiteralPath (Join-Path $BaseDir "Larp\bin\larp.exe")) {
+                Join-Path $BaseDir "Larp\bin"
+            } else {
+                $BaseDir
+            }
+            return [PSCustomObject]@{
+                Variant    = $detected
+                DllMode    = "proxy"
+                DllDestDir = $binDir
+                DllName    = "winmm.dll"
+                TrDestDir  = (Join-Path $binDir "tr_yama")
+                Note       = "Tine dezactivata optiunea MFG Unlocker din F10 cand folosesti winmm.dll in bin\."
+            }
+        }
+        "VictoryBogdy" {
+            return [PSCustomObject]@{
+                Variant    = $detected
+                DllMode    = "proxy"
+                DllDestDir = $BaseDir
+                DllName    = "winmm.dll"
+                TrDestDir  = (Join-Path $BaseDir "tr_yama")
+                Note       = "Suport Experimental (via SDL3 -> winmm.dll) langa victory-amd.exe / victory.exe."
+            }
+        }
+        "MiniXS" {
+            return [PSCustomObject]@{
+                Variant    = $detected
+                DllMode    = "proxy"
+                DllDestDir = $BaseDir
+                DllName    = "winmm.dll"
+                TrDestDir  = (Join-Path $BaseDir "tr_yama")
+                Note       = "Porneste normal jocul din MiniXS.exe."
+            }
+        }
+    }
+}
+
+if ([string]::IsNullOrWhiteSpace($TargetDir)) {
+    Write-Host "=== GTA VI - Traducere in Limba Romana (gta6-ro) ===" -ForegroundColor Cyan
+    $TargetDir = (Read-Host "Introdu calea folderului unde ai instalat portul (ex: D:\Games\VODKA-RDNA)").Trim('"', ' ')
+}
+
+$layout = Resolve-TargetLayout -BaseDir $TargetDir -ChosenVariant $Variant
+$dllDestPath = Join-Path $layout.DllDestDir $layout.DllName
+$trDestDir = $layout.TrDestDir
+
+if ($Uninstall) {
+    Write-Host "Dezinstalare gta6-ro ($($layout.Variant)) din: $TargetDir" -ForegroundColor Yellow
+    if (Test-Path -LiteralPath $dllDestPath) {
+        if ($PSCmdlet.ShouldProcess($dllDestPath, "Sterge DLL mod")) {
+            Remove-Item -LiteralPath $dllDestPath -Force
+            Write-Host "  Sters: $dllDestPath"
+        }
+    }
+    if (Test-Path -LiteralPath $trDestDir) {
+        $item = Get-Item -LiteralPath $trDestDir -Force
+        if ($PSCmdlet.ShouldProcess($trDestDir, "Sterge folder / junction tr_yama")) {
+            if ($item.LinkType) {
+                # Sterge exclusiv junction-ul fara sa stearga folderul sursa
+                cmd /c rmdir "`"$trDestDir`"" | Out-Null
+            } else {
+                Remove-Item -LiteralPath $trDestDir -Recurse -Force
+            }
+            Write-Host "  Sters: $trDestDir"
+        }
+    }
+    Write-Host "Dezinstalare completa." -ForegroundColor Green
+    return
+}
+
+$srcDll = Find-SourceDll -Mode $layout.DllMode
+$srcTrDir = Join-Path $PackageRoot "tr_yama"
+if ([string]::IsNullOrWhiteSpace($JunctionSource)) {
+    if (-not (Test-Path -LiteralPath $srcTrDir -PathType Container)) {
+        throw "Lipseste folderul sursa tr_yama din: $srcTrDir"
+    }
+    $tsvCount = (Get-ChildItem -LiteralPath $srcTrDir -Filter "*.tsv" -File | Where-Object { $_.Name -ne "dump_en.tsv" }).Count
+    if ($tsvCount -eq 0) {
+        throw "Folderul $srcTrDir nu contine fisiere .tsv de traducere."
+    }
+} elseif (-not (Test-Path -LiteralPath $JunctionSource -PathType Container)) {
+    throw "Folderul -JunctionSource nu exista: $JunctionSource"
+}
+
+Write-Host "Instalare gta6-ro pentru [$($layout.Variant)]:" -ForegroundColor Cyan
+Write-Host "  DLL -> $dllDestPath"
+Write-Host "  RO  -> $trDestDir"
+
+if ($PSCmdlet.ShouldProcess($layout.DllDestDir, "Instaleaza $($layout.DllName)")) {
+    New-Item -ItemType Directory -Path $layout.DllDestDir -Force | Out-Null
+    Copy-Item -LiteralPath $srcDll -Destination $dllDestPath -Force
+}
+
+if ($PSCmdlet.ShouldProcess($trDestDir, "Instaleaza fisierele tr_yama")) {
+    if (Test-Path -LiteralPath $trDestDir) {
+        $existing = Get-Item -LiteralPath $trDestDir -Force
+        if ($existing.LinkType) {
+            cmd /c rmdir "`"$trDestDir`"" | Out-Null
+        } elseif (-not [string]::IsNullOrWhiteSpace($JunctionSource)) {
+            Remove-Item -LiteralPath $trDestDir -Recurse -Force
+        }
+    }
+
+    if (-not [string]::IsNullOrWhiteSpace($JunctionSource)) {
+        $resolvedSrc = (Resolve-Path -LiteralPath $JunctionSource).Path
+        cmd /c mklink /J "`"$trDestDir`"" "`"$resolvedSrc`"" | Out-Null
+        if ($LASTEXITCODE -ne 0) { throw "Eroare la crearea NTFS Junction catre $resolvedSrc" }
+        Write-Host "  NTFS Junction creat catre: $resolvedSrc"
+    } else {
+        New-Item -ItemType Directory -Path $trDestDir -Force | Out-Null
+        Copy-Item -Path (Join-Path $srcTrDir "[0-9][0-9]_*.tsv") -Destination $trDestDir -Force
+        $iniSrc = Join-Path $srcTrDir "tr_yama.ini"
+        if (Test-Path -LiteralPath $iniSrc -PathType Leaf) {
+            Copy-Item -LiteralPath $iniSrc -Destination (Join-Path $trDestDir "tr_yama.ini") -Force
+        }
+    }
+}
+
+Write-Host ""
+Write-Host "Gata! $($layout.Note)" -ForegroundColor Green
+Write-Host "Dupa prima pornire a jocului, verifica log-ul in: $(Join-Path $trDestDir 'tr_yama.log')"
