@@ -46,7 +46,7 @@ b068090b	Vehiculele de la Y Hotel nu pot fi furate.
 5ef00992	Hei, sunt la clubul de noroi. Vrei sa vii sa vezi ce plan mare are Billy?
 53880a6f	Hei Cal, te bagi in chestii ciudate. Ai vreo idee ce-i cu chestia aia de pe drum?
 21000a59	Aterizeaza saritura peste o ~b~barca~b~
-c6200a52	Reveniti pe ~o~ATV-ul~s~
+c6200a52	Intoarce-te pe ~o~ATV~s~
 abf80aef	Pfister Comet S2 stralucitor, apartinand unui agent imobiliar. Gasit in fata unui motel in Salton.
 a1d00a9a	Masini hi-rise flamboiante, modificate serios cu jante mari.
 9e080aa7	Rosebud, din grupul de protest Dodos Rising, vrea sa elibereze orca din Oceanariul din Vice City. Intalneste-o acolo.
@@ -1216,7 +1216,7 @@ c3c0ea22	Vanatoreste acest animal faimos. Bret a mentionat ca a fost vazut la su
 9588eaf8	Un eveniment de lupte in curte cu vedeta B.A.M Danny McLean.
 9690eabb	Ma intorc curand, scuze!
 d868eab4	Wyman a spus sa cauti la nord de Sarena's Bargain Store in Port Gellhorn.
-3d20ea9e	Cautati cristalul in benzinaria ~COLOR_MISSION_SIDE~~s~
+3d20ea9e	Cauta in statia de benzina ~COLOR_MISSION_SIDE~ pentru cristal~s~
 b1b0eb01	Un pescarus american cu mutatii neobisnuite.
 2538eb35	Magazinul de bijuterii din mall are un seif plin de bani, iar Billy vrea sa-l atace.
 89b0ebef	Raul vrea mai multe detalii despre hard disk. Mergi la dulapul de depozitare sa-l iei.
@@ -2560,7 +2560,7 @@ a821eefe	Chiosc la Tisha-Wocka Flea Market care serveste mancare si bauturi mexi
 b669f0fe	Stai un pic. Cine sunt astia? Sunt clone? Se spala pe dinti?
 c879f0f1	Cafenea italiana care serveste cafea si produse de patiserie speciale.
 9e89f1e4	Porti ochelari gasiti, care pot fi pierduti. Salveaza-i in garderoba ca sa-i pastrezi.
-e521f1bc	- raportul afirma ca Joe S. Russo a fost~n~Lampedusa - ambele in Vice Beach - pe 21 noiembrie~n~va exista ca o trupa de Rumba - dimineata la 11:15~n~zona piscinei -
+e521f1bc	- raportul spune ca Joe S. Russo a fost~n~Lampedusa - amandoi in Vice Beach - pe 21 noiembrie~n~ca o trupa Rumba - dimineata la 11:15~n~zona piscinei -
 75e1f1ac	Lasa-l. Au plecat. Ma culc.
 1021f1d1	Lucia, avem o informatie despre un cap al cartelului. Intalneste-o pe Andrea la Sloppy Molly's in Watson Bay.
 fb79f20f	Viata ne loveste repede. Si pe tine?
@@ -3040,162 +3040,162 @@ c5aa575f	Un depozit mic folosit de Kolts ca sa isi tina furgonetele cu marfa int
 535a57f4	1071 - Rockridge spre Virginia Key
 b3e257f4	Un card cu Reggie Pierce, un jucator de fotbal pentru Vice City Manatees.
 4d5a5799	Cand voi primi upgrade la cont?
-e3e2585b	Proprietarul unui conac puternic pazit de pe insula Vespucci a facut avere in comertul cu narcotice.
-f3525802	Un alt pachet la blocare
-72f25859	Suspendat de la serviciile online Rockstar Games
-ad9258b5	O carte mostenita din bronz cu legenda retrasa a baseballului Mateo Caballero, un fost jucator pentru Vice City Flamingos.
-0fca5899	Identificabila prin blana sa lunga, de ghimbir, aceasta pisica este adesea vazuta in centrele urbane si nu numai, prosperand in majoritatea mediilor.
-595a58ea	Tocmai am gasit cadavrul de pe linia varfului. Aveam dreptate, era Zach.
-b8aa58df	Al optulea. Baieti, v-ati dat seama inca?
-5ec25906	O carte de legenda de aur cu Sapphire, castigatoarea America's Next Top Hooker 2012.
-8c6a590d	Yoooo! Hei fata. Pentru ce imi trimiti mesaje? Credeam ca ai fi ocupat cu baiatul tau, Tommy.
-2caa59c1	ANON a eliminat ANON din chat
-14f25a18	'74 Bravado Youga pulverizat in modele florale stralucitoare. Gasit intr-un parc de rulote din Watson Bay.
-caa25ad3	Acum ii poti vinde narcotice si bijuterii lui Dunk ~1b~ la rulota lui.
-afaa5b74	Lowrider elegant tinut la o operatiune de buruieni M7 langa Millport. Construit dintr-un Albany Buccaneer din '65.
-1b225b45	Incarcati 3 vehicule si duceti-le la un Pay 'n' Spray intr-o zi fara a muri sau a fi arestat.
-37ca5b08	Cautati in complex toate obiectele de valoare unice.
-f6fa5bdd	'77 Imponte Phoenix, modificat cu un compresor mare si un finisaj personalizat. Descoperit intr-un garaj din Watson Bay.
-6e225ce9	Voi sta putin treaz.
-e3c25cdc	~b~Ammu-Nations~b~ vinde arme, mod-uri, munitie si multe altele.
-3f1a5dff	Trebuie sa recunosc, voi doi stiti cum sa terminati treaba. Am gasit fiecare plimbare pe care o cautam si le-am adus intregi la mine. Nu se poate mai bine de atat.
-d53a5e3f	Am primit deja inca cateva curse pe radarul meu.
-8ce25e8b	Golfer Vapid din '32 foarte personalizat, care seamana cu un hot rod in miniatura. Descoperit intr-un garaj din Leaf Links.
-4ec25ede	Un santier de transport maritim folosit de Fratii Guardia pentru a importa cantitati mari de cocaina, care sunt incarcate in camioane pentru distributie. Medicamentele sunt pastrate la fata locului.
-e63a5efd	Fata si spatele acestei cladiri degradate din Mica Cuba sunt utilizate in mod constant de afiliatii ~b~Guardia Brothers~b~, folosindu-l ca o casa de depozitare si ca punct de intalnire pentru a planifica operatiunile.
-51225ed4	Trucuri au fost activate. Realizarile nu vor fi acordate si salvarea va fi dezactivata pe durata sesiunii.
-5a0a5f2e	Cool, omule, voi incerca sa reusesc.
-e63a5f7b	Hei. La petrecere. Tipii astia sunt ciudati. Voi fi langa piscina cand vei ajunge aici.
-94325f19	Camion cu mancare la Thrillbilly Mud Club care serveste pizza la felie.
+e3e2585b	Proprietarul unei case mari, bine pazite, pe Insula Vespucci, si-a facut avere din traficul de droguri.
+f3525802	Un alt pachet la depozit
+72f25859	Suspendat din Serviciile Online Rockstar Games
+ad9258b5	O carte de legenda din bronz cu Mateo Caballero, legenda retrasa a baseball-ului, fost jucator al Vice City Flamingos.
+0fca5899	Identificabil dupa blana lunga, rosietica, aceasta pisica este adesea vazuta in centre urbane si dincolo de ele, prosperand in majoritatea mediilor.
+595a58ea	Tocmai am gasit cadavrul din tip-ul de la politie. Aveai dreptate, era Zach.
+b8aa58df	Al optulea. V-ati prins voi de ceva?
+5ec25906	O carte de legenda aurie cu Sapphire, castigatoare America's Next Top Hooker 2012.
+8c6a590d	Yo! Hei, fata. De ce imi scrii? Credeam ca esti ocupata cu baiatul tau Tommy.
+2caa59c1	ANON l-a scos pe ANON din chat
+14f25a18	'74 Bravado Youga vopsit in modele florale stralucitoare. Gasit la un parc de rulote in Watson Bay.
+caa25ad3	Acum poti vinde droguri si bijuterii lui Dunk ~1b~ la rulota lui.
+afaa5b74	Lowrider stilat tinut la o operatiune M7 de marijuana langa Millport. Construit dintr-un '65 Albany Buccaneer.
+1b225b45	Fura 3 vehicule si du-le la un Pay 'n' Spray intr-o zi fara sa mori sau sa fii arestat.
+37ca5b08	Cauta in complex toate bunurile unice.
+f6fa5bdd	'77 Imponte Phoenix, modificat cu un supercharger mare si o vopsea personalizata. Descoperit intr-un garaj din Watson Bay.
+6e225ce9	Stau treaza inca putin.
+e3c25cdc	~b~Ammu-Nations~b~ vinde arme, modificari, munitie si multe altele.
+3f1a5dff	Hei. Trebuie sa admit, stiti cum sa faceti lucrurile. Mi-ati gasit toate masinile pe care le cautam si mi le-ati adus intacte. Nu prea se poate mai bine.
+d53a5e3f	Deja am mai multe masini pe radar.
+8ce25e8b	Un '32 Vapid Golfer puternic personalizat, care arata ca o masina de curse in miniatura. Gasit intr-un garaj in Leaf Links.
+4ec25ede	O curte de expeditii folosita de fratii Guardia pentru a importa cantitati mari de cocaina, care sunt incarcate pe camioane pentru distributie. Drogurile sunt pastrate pe loc.
+e63a5efd	Fatada si spatele acestei cladiri darapanate din Little Cuba sunt folosite constant de afiliati ai ~b~Guardia Brothers~b~, folosind-o ca ascunzatoare si punct de intalnire pentru a planui operatiuni.
+51225ed4	Cheat-urile au fost activate. Realizarile nu vor fi acordate iar salvarea va fi dezactivata pe durata sesiunii.
+5a0a5f2e	Super, ma incerc sa ajung.
+e63a5f7b	Hei. Sunt la petrecere. Astia sunt ciudati. Voi fi la piscina cand ajungi.
+94325f19	Camion de mancare la Thrillbilly Mud Club care serveste pizza la felii.
 a4725f9b	Rodgers Ranch - Alien Range - Master Challenge
-feb25fe9	Ma voi indrepta in acest sens cand voi putea.
-146a5fa5	noroc acolo gangstaz.
-329a5f97	Comandati o bautura de la un ~o~barman~s~
-058a60c5	Arde cauciucul pe cea mai lunga pista de curse din Leonida si castiga premii in bani pentru ca-ti invingi rivalii in evenimente cu o valoare mare.
-61026097	Din aceasta camera dintr-un motel darapanat de la marginea rezervatiei faunei salbatice, ~b~Kingfishers~b~ intalnesc cumparatori in numerar pentru animalele lor exotice crescute ilegal.
-6a2a60a8	Wyman termina construirea Riatei. El va contacta cand va fi gata.
-dfea6182	Proprietar al Island Dreams Boat Charters din Key Lento. Cumpara comori descoperite pe fundul oceanului.
-5d8a61c5	In schimbul ca i-a oferit vehicule, Moses are o recompensa pentru tine la magazinul sau auto.
-cde2623a	O carte speciala roz cu Brianna Blue, una dintre dansatoarele de la Jack of Hearts.
-b3ea6298	Aparatura si impuscatura a lui Chuck~n~Arme si munitie~n~Acoperire si momeala~n~Ammu-Nation
-66ba628c	Mult noroc sa va adunati rahatul.
-b64a62d7	Jason, am nevoie de tine la portul de agrement.
-003a635b	O carte de baza rosie cu Aripa dreapta, personajul principal din Aripa dreapta: Eroul Americii.
-186a6323	Furati camionul de catering si livrati-l la locul de predare.
-8aa263c5	Gaura 15 - Fantana Veche
-c64263b7	Stuntman spune ca criptomoneda sa este mai mult decat o cascadorie publicitara
-d64a642d	Scanati orice 4 repere, curiozitati sau sculpturi cu WAiNK.
-3a62644d	Obtineti aur in toate gamele Griffin
-7c8a6455	Noi modele de tatuaje sunt disponibile la majoritatea saloanelor ~1b~
-7c4a64c1	Pescarusul hering oportunist profita din plin de populatiile umane si poate fi vazut cum se gaseste in orice zona urbana cu o sursa de apa in apropiere.
-62f2649c	Acest compus ~b~Final Chapter~b~ serveste ca o instalatie de productie de metanfetamina pe scara larga. Transporturile sunt ambalate si incarcate pe camioane escortate de agentii de aplicare a capitolului final.
-48ba64a5	Amintiti-va ca am luat cina cu Brian si Lori. Voi fi la noi cand esti gata.
-fd3a6521	Albany Hermes din '50 cu autocolante personalizate cu flacara. Descoperit intr-un container de pe Insula Draper.
-9c8a6574	Un manifest de transport gasit in Port VC a indicat ca o masina de ultima generatie se afla intr-un container de transport in apropiere. Explorati zona pentru a gasi acest vehicul.
-f172651a	Buna ziua, in afara de Morning Glories bisaptamanal, nu incepem decat mai tarziu in cursul zilei. Incercati din nou in acest weekend pentru sporturile acvatice sau friptura de duminica.~n~Alec
-020265df	Joaca 18 gauri atat la King Gator, cat si la Frontier Adventure Golf intr-o zi, terminand cu un scor egal sau mai mic.
-88a265bf	O carte cu imagini cu aligatori si prostiile pe care le place sa le faca!~n~~n~Teresa Holstrom
-e4c265b3	Ai vazut locul asta in Gellhorn? Se pare ca unele lucruri de oameni de aici. Sange pe o parte din ea. O gramada de fotografii vechi. Dracu dreapta?
-05aa65c8	Clientii se ingrijoreaza ca Fleeca nu se potriveste cu banca dupa raidul de la Washington Beach
-677a65c4	Gasiti locul de meditatie la nord-vest de Tallaloko, cu vedere la o cascada de pe un rau care curge spre est.
-22f265ae	Cautati si impuscati toate tintele din raza de actiune in cursa impotriva unui ceas care ticaie. Tragerea tintelor va adauga timp suplimentar. Selectati oricare trei arme pe care sa le folositi dupa cum credeti de cuviinta.
-17826638	Vehicule furate prin spargere
-6f3a6668	Da, cine stie, cine cumpara hard disk-ul ar putea sa-l doreasca si el.
-109a66cb	Salutari Starseed! Am aura ta citind aici... atat de multa caldura si pozitivitate incat radiati WOW! Frumos de martor xx
-af9a66ff	Tocmai m-am intors la apartament. Ma duc sa intru si sa il astept pe Boobie.
-783a669f	Masina de tuns iarba folosita in crima poate sa nu fie niciodata aceeasi
-fdca66a9	Peekhole face o gaura in numarul de lucratori sexuali din capitala
-cdca670b	Pistol uzat cu o vopsea personalizata trippy. Descoperit intr-o veche unitate guvernamentala ingropata in Big Pine.
-56fa677a	Acolo sunt banii...
-398a67a5	Inca imi ceri sa te ajut? Nu ai multi prieteni, nu?
-cf2a67bb	Mic magazin de amanet cu bijuterii schimbate. Cumpara, de asemenea, obiecte de colectie, cum ar fi carti, ~b~dubloane~b~ si ~b~meteoriti~b~.
-3f626802	SMG personalizat cu imprimeu leopard roz stralucitor, folosit de Roxy pentru filmarea video a lui Real Dimez in Tequesta.
-6bd26859	Da, imi pare rau ca l-am imprumutat.
-4b2a687a	Trebuie sa te ajung din urma mai tarziu, bine?
-53fa682e	Hei, nu am auzit de la tine intr-un minut. Spune-mi ca esti bun.
-cd3a687e	Bar la ocean de la restaurantul Fin & Farm care serveste bere, cocktailuri si alte bauturi.
-38d26840	Coborati din elicopter
-365a68a8	Cu pregatirile facute, echipa lui Raul loveste Banca Nationala Sinfrontera. Un timp mai tarziu, Raul suna si spune ca le va trimite un avans din castigurile lor si ca are o suita in Hotelul Y in care se pot muta.
+feb25fe9	Voi merge pe acolo cand pot.
+146a5fa5	bafta acolo, gangstazi.
+329a5f97	Comanda o bautura de la un ~o~barman~s~
+058a60c5	Arde cauciuc pe cea mai lunga pista de curse din Leonida si castiga premii in bani batand rivalii in evenimente cu viteza mare.
+61026097	Din aceasta camera dintr-un motel ruinat pe marginea ariei protejate, ~b~Kingfishers~b~ se intalnesc cu cumparatori de bani pentru animalele lor exotice crescute ilegal.
+6a2a60a8	Wyman termina de construit Riata. Te va contacta cand va fi gata.
+dfea6182	Proprietarul Island Dreams Boat Charters in Key Lento. Cumpara comori descoperite pe fundul oceanului.
+5d8a61c5	In schimbul faptului ca ii oferi vehicule, Moses are o recompensa pentru tine la atelierul lui auto.
+cde2623a	O carte roz speciala cu Brianna Blue, una dintre dansatoarele de la Jack of Hearts.
+b3ea6298	Magazinul lui Chuck: Tackle & Shot~n~Guns & Ammo~n~Tackle & Bait~n~Ammu-Nation
+66ba628c	Bafta sa-ti aduni rahatul.
+b64a62d7	Jason, trebuie sa vii la marina.
+003a635b	O carte de baza rosie cu Right Wing, personajul principal din Right Wing: America's Hero.
+186a6323	Fura camionul cu catering si livreaza-l la locul de predare.
+8aa263c5	Gaura 15 - Vechiul Put
+c64263b7	Un cascador zice ca criptomoneda lui e mai mult decat un simplu truc de marketing.
+d64a642d	Scaneaza 4 repere, curiositati sau statui cu WAiNK.
+3a62644d	Obtine aur in toate zonele Griffin.
+7c8a6455	Sunt disponibile noi designuri de tatuaje in majoritatea saloanelor ~1b~
+7c4a64c1	Pescarusul oportunist profita la maximum de populatiile umane si poate fi vazut jefuind in orice zona urbana cu o sursa de apa in apropiere.
+62f2649c	Aceasta ~b~Compusi din Capitolul Final~b~ serveste ca o facilitate de productie la scara larga de metamfetamina. Expeditiile sunt ambalate si incarcate pe camioane insotite de infractori Final Chapter.
+48ba64a5	Nu uita ca avem cina cu Brian si Lori. Voi fi la noi acasa cand esti gata.
+fd3a6521	'50 Albany Hermes cu autocolante personalizate cu flacari. Gasit intr-un container de transport pe insula Draper.
+9c8a6574	Un manifest de expediere gasit in Port VC a indicat ca o masina de lux se afla intr-un container de transport in apropiere. Exploreaza zona pentru a gasi acest vehicul.
+f172651a	Salutare, in afara de Morning Glories la doua saptamani, nu incepem pana mai tarziu in timpul zilei. Incearca din nou in acest weekend pentru Watersports sau rotisorul de duminica.~n~Alec
+020265df	Joaca 18 de gauri atat la King Gator cat si la Frontier Adventure Golf intr-o zi, terminand cu un scor par sau mai mic.
+88a265bf	O carte cu imagini cu aligatori si lucrurile tampite pe care le adora!~n~~n~Teresa Holstrom
+e4c265b3	Hei, ai vazut locul asta din Gellhorn? Cam ciudat. Pare ca lucrurile cuiva sunt aici. Paine pe unele. O gramada de poze vechi. Ce naiba?
+05aa65c8	Clientii se tem ca Fleeca nu mai e in stare sa tina o banca dupa raidul de la Washington Beach.
+677a65c4	Gaseste locul de meditatie la nord-vest de Tallaloko, cu vedere la o cascada pe un rau care curge spre est.
+22f265ae	Gaseste si impusc toti cei din zona de tragere, concurand cu un ceas care ticaie. Impuscarea tintelor adauga timp. Alege oricare trei arme pe care le doresti.
+17826638	Vehicule Furate prin Spargere
+6f3a6668	Cine stie, poate ca si cel care cumpara hard disk-ul il va vrea.
+109a66cb	Salutari, suflet luminos! Am aici citirea aurei tale... atata caldura si pozitivitate emani, WOW! Frumos de privit xx
+af9a66ff	Tocmai m-am intors la apartament. O sa intru si o sa-l astept pe Boobie.
+783a669f	Masina de cosit iarba folosita la o crima s-ar putea sa nu mai fie niciodata la fel.
+fdca66a9	Gaura in gaura din spionaj a facut o gaura in numarul de prostituate din capitala.
+cdca670b	Pistol uzat cu o vopsea custom trippy. Gasit intr-o veche facilitate guvernamentala ingropata in Big Pine.
+56fa677a	Acolo e Banii...
+398a67a5	Mai intrebi daca te ajut? Nu ai multi prieteni, nu-i asa?
+cf2a67bb	Un mic magazin de amanet cu bijuterii schimbate. Cumpara si obiecte de colectie, ca ~b~carti~b~, ~b~doubloons~b~ si ~b~meteoriti~b~.
+3f626802	SMG custom in leopard print roz sclipitor, folosit de Roxy pentru filmarea videoclipului Real Dimez in Tequesta.
+6bd26859	Da, scuze ca l-am imprumutat.
+4b2a687a	Trebuie sa ne vedem mai tarziu, ok.
+53fa682e	Bai, nu mai stiu pe unde esti de ceva vreme. Spune-mi ca esti bine.
+cd3a687e	Bar pe malul oceanului la restaurantul Fin & Farm, care serveste bere, cocktailuri si alte bauturi.
+38d26840	Ies din elicopter.
+365a68a8	Cu pregatirile facute, echipajul lui Raul ataca Banca Nationala Sinfrontera. La un timp mai tarziu, Raul suna si spune ca va trimite un avans din castiguri si ca are o suita in Hotelul Y unde se pot muta.
 598268d0	Fura varianta unica de arma
-b11a691a	Calatorie unica a Osprey din '78 cu o multime de mile pe ceas. Gasit la resedinta lui Antigone Robertson din Watson Bay.
-7eca6974	Am primit caruciorul! Multumesc Wyman!
-b2126905	Chiar am nevoie de acele substante chimice acum
-37026987	Bar langa piscina de la Beach Rose Apartments, care serveste bere, cocktailuri si alte bauturi.
-e5fa6a4e	Cred ca am trecut peste asta, frate. Distreaza-te cu maimutele.
-df026a29	Eroul meu! De altfel, am trimis o actualizare pe telefonul tau, astfel incat sa poti fi cu ochii pe scanerele politiei. Masina este un Imponte Phoenix din '77. Iata o poza
-22126afc	Un curs cu tematica Wild West cu 43 de valori. Joaca 9 sau 18 gauri solo sau cu un partener.
-823a6abe	Yooo, Wyman tocmai a terminat masina. Cand voi doi sunteti pregatiti, intalniti-ne la noroi. Iti voi spune ce se intampla cand ajungi aici.
-70826a90	Nu va faceti griji pentru asta. Vino si voi trimite pe cineva sa-l remorce.
-a6aa6a9a	Faceti plinul cu combustibil sau reparati rapid vehiculul.
-7af26ae2	Mare banca de investitii care ofera servicii financiare.
-f13a6a93	Dispozitivul de bruiaj ~b~pentru pachete de vopsea~b~ va permite sa furati facturi marcate de la banci ~1b~ si de la magazinele de credite pentru ziua de plata ~2b~
-4ab26b5a	Returnati articolele din stramtoarea Belpoint in Kenton.
-eeca6b4d	Acest peste nu depaseste pestele-papagal de 0,9 kg al lui Cal. Incearca sa prinzi altul.
-dd4a6ba0	Un cartonas roz special cu Oskar Wolff, un jucator de fotbal pentru Vice City Club de Fútbol.
-6f8a6c0a	O carte de baza portocalie cu Funny Bones, un erou din Universul ED Comics.
-287a6c30	Fa-ti drum prin fortele malefice ale DominiCorp folosind puterile tale de manipulare a timpului nou descoperite pentru a-ti salva echipa si a asigura un viitor mai luminos pentru intreaga umanitate.
-4d826c76	numele va schimba toate redshaws = colbys acum
-43ba6c45	Nu e vina mea ca sunteti naibi la asta.
-d8da6c76	Chiosc de accesorii pentru exterior specializat in ochelari de soare.
-d6126c05	Calatoreste prin curs si impusca tintele din fiecare sectiune. Armele participantilor trebuie sa fie ridicate in timpul provocarii, asa cum este indicat. Atinge fiecare tinta sau risca sa primesti penalitati.
-af926cdf	Mica cafenea care serveste cafea proaspata si produse de patiserie.
-9aea6d4a	Poligonul de tragere Rodger Ranch~n~Chiar langa US-32, Port Gellhorn, Leonida
-8db26d1c	Magazin de electronice care vinde casti, casti si huse pentru telefoane.
-34926d91	O carte ilustrata cu legenda fotbalului retras Manniken Stills, un fost jucator pentru Vice City Manatees.
-b43a6d8c	Oricare ar fi. Destul de sigur ca mi-au depus deja notificarea oricum. Multumesc ca ai incercat.
-66926de5	Doar trage-mi niste bani pentru ultimul si il vom pregati.
-eef26e38	Fura si preda vehiculul lui Moses pentru a finaliza treaba.
+b11a691a	Un '78 Osprey Journey unic, cu multi kilometri la bord. Gasesti masina la resedinta lui Antigone Robertson in Watson Bay.
+7eca6974	Am primit bug-ul! Multumesc Wyman!
+b2126905	Acum chiar am nevoie de acele chimicale
+37026987	Bar la marginea piscinei la Beach Rose Apartments, care serveste bere, cocktailuri si alte bauturi.
+e5fa6a4e	Cred ca am depasit-o, frate. Distreaza-te cu maimutele.
+df026a29	Eroul meu nenorocit!! Apropo, ti-am trimis o actualizare pe telefon ca sa poti urmari scanerele de politie. Masina e un '77 Imponte Phoenix. Uite o poza
+22126afc	Un curs tematic Wild West de 43 de par. Joaca 9 sau 18 de gauri singur sau cu un partener.
+823a6abe	Yo, Wyman a terminat masina. Cind sunteti gata, intalniti-ne la parcul de noroi. Iti spun ce e pe acolo cand ajungi.
+70826a90	Nu-ti face griji. Vino si trimit pe cineva sa o remocheze.
+a6aa6a9a	Alimenteaza cu combustibil sau efectueaza rapid o revizie a vehiculului.
+7af26ae2	Banca de investitii mare care ofera servicii financiare.
+f13a6a93	~b~Jammer-ul de colorat~b~ iti permite sa furi bancnote marcate din banci ~1b~ si magazine de credite rapide ~2b~
+4ab26b5a	Returneaza articolele din Belpoint Strait lui Kenton.
+eeca6b4d	Pestele asta nu bate pe Cal cu 0.9 kg stoplight parrotfish. Incearca sa prinzi altul.
+dd4a6ba0	Un card special roz cu Oskar Wolff, jucator de fotbal pentru Vice City Club de Fútbol.
+6f8a6c0a	Un card de baza portocaliu cu Funny Bones, un erou din Universul ED Comics.
+287a6c30	Distruge-i pe oamenii rai de la DominiCorp folosind puterile tale nou descoperite de manipulare a timpului pentru a-ti salva echipa si a asigura un viitor mai bun pentru intreaga umanitate.
+4d826c76	schimbare de nume, voi, redshaws = colbys acum
+43ba6c45	Nu-i vina mea ca sunteti jalnici la asta.
+d8da6c76	Kiosc cu accesorii outdoor specializat in ochelari de soare.
+d6126c05	Parcurge traseul si trage in tinte in fiecare sectiune. Armele participantilor trebuie luate in timpul provocarii asa cum este indicat. Loveste fiecare tinta, altfel risca sa primesti penalizari.
+af926cdf	O cafenea mica care serveste cafea proaspata si produse de patiserie.
+9aea6d4a	Poligonul de tragere Rodger Ranch~n~La mica distanta de US-32, Port Gellhorn, Leonida
+8db26d1c	Magazin de electronice care vinde casti, earphones si huse pentru telefoane.
+34926d91	Un cartus ilustrat cu legenda fotbalului retras Manniken Stills, fost jucator al Vice City Manatees.
+b43a6d8c	Orice. Sunt destul de sigur ca si-au depus deja demisia oricum. Multumesc pentru incercare.
+66926de5	Trimite-mi doar niste bani pentru asta si o sa o punem la punct.
+eef26e38	Fura si livreaza vehiculul lui Moses ca sa finalizezi jobul.
 c0ba6e4d	Nu poti incepe aceasta sarcina ca Jason.
-46326e0b	Fiica ta trebuie sa lucreze la abilitatile ei de testare sobrietate. Ea un fel de e de rahat.
-2d0a6e01	Cred ca tocmai am gasit cursa.
-170a6e79	Nu o lasa pe sora noastra in timpul ei de nevoie! Ea a trecut deja prin multe! Intoarce-te!
-fc6a6e4b	Ati auzit vreodata despre un tip cripto numit Papa Audacity? Cred ca tocmai l-am vazut murind.
-d06a6ee3	O pisica de casa s-a vopsit din cap pana in picioare cu steagul american.
-783a6ef4	Hei. Iti amintesti barca aia pe care Donnie a scufundat-o? Probabil ca este inca acolo. Ar putea merita o privire.
-f36a6f59	Magazinul profesional de la Mount Hailes Golf Club este o camera pentru o operatiune ilegala de vanzare a pastilelor.
-c4f26f80	voluminos si agresiv, mistretul poate fi gasit cautand hrana in padurile si zonele umede din Leonida si este in mare parte nocturn. Din cauza tendintei sale de a incarca oamenii neprudenti, este cel mai sigur sa vanezi la distanta lunga.
-dce26f84	Ajuta-i pe Real Dimez sa filmeze noul lor videoclip muzical, cu masina lui DWNPLY.
-f6aa6fa2	A aparut joi dimineata la 9.30 si a asteptat cateva ore, dar nu era nimeni aici. La ce ora incep lucrurile in mod normal?~n~~n~Nu la 9.30 joi dimineata LOL unii dintre noi AU slujbe
-65926faf	POZITIA DE POZITIE~n~Serviciu de escorta discret oferit in zona dvs.~n~SUNATI ACUM~n~1-999-SEX-STUD
-d15a6ff7	Explozia laboratorului de droguri zguduie comunitatea locala
-94d27062	Zburati la cumparatori si lasati-le pachetele.
-db1a7029	As ajunge acolo mai repede daca nu ti-as trimite mesaje.
+46326e0b	Fiica ta trebuie sa isi imbunatateasca abilitatile de test de sobrietate. E cam proasta la asta.
+2d0a6e01	Cred ca am gasit masina.
+170a6e79	Nu o lasa pe sora noastra in nevoie! A trecut prin atat de multe deja! Intoarce-te!
+fc6a6e4b	Ai auzit vreodata de un tip cu cripto numit Papa Audacity? Cred ca tocmai l-am vazut murind.
+d06a6ee3	O pisica de casa vopsita cap-coada cu steagul american.
+783a6ef4	Hei. Iti amintesti barca pe care a scufundat-o Donnie? Probabil mai e pe acolo. Poate merita verificata.
+f36a6f59	Pro Shop-ul din Mount Hailes Golf Club este o camera de ascunzatoare pentru o operatiune ilegala de vanzare de pilde.
+c4f26f80	Volier si agresiv, mistretul salbatic poate fi gasit hranindu-se in paduri si zone umede in toata Leonida, si este in mare parte nocturn. Din cauza tendintei sale de a ataca oameni neprudenti, este mai sigur sa vanezi de la distanta.
+dce26f84	Ajuta Real Dimez sa isi filmeze noul videoclip muzical, cu masina lui DWNPLY.
+f6aa6fa2	Am ajuns joi dimina la 9:30 si am asteptat cateva ore, dar nimeni nu era acolo. La ce ora incep de obicei lucrurile?~n~~n~Nu la 9:30 joi dimineata LOL, unii dintre noi AU joburi.
+65926faf	POLE POSITION~n~Serviciu discret de escorta disponibil in zona ta~n~SUNA ACUM~n~1-999-SEX-STUD
+d15a6ff7	Explozie la laboratorul de droguri zguduie comunitatea locala
+94d27062	Zboara la cumparatori si livreaza pachetele.
+db1a7029	As ajunge mai repede daca nu ti-as trimite mesaje.
 1e227018	Orice progres nesalvat va fi pierdut.
-9b1a7018	Rezerva ta a fost pierduta si nu poate fi recuperata. Vinde-ti depozitul pentru a nu o pierde.
-3a7270ac	Cautati in atelier de caroserie toate obiectele de valoare unice.
-ad627102	A trebuit sa iasa repede, amice. Nu voi juca azi. O sa te lovesc in curand
-82fa7177	Se pare ca suntem bine pe '64 Mamba GTs. lasa-ma sa termin acest '67 Transgresor apoi voi sari pe asta.
-2f22719f	Ucide sau raneste 8 inamici cu explozibili in mai putin de 20 de secunde fara a suferi daune.
-904271de	Luati o gustare rapida pentru a manca in miscare.
-3e4a71fb	in oras pentru vacanta de primavara. parintii nu stiu. daca Venusul tau este in Leu, nu vorbi cu mine
-cdf271e5	Lant popular de deserturi care serveste inghetata, shake-uri si gogosi.
+9b1a7018	Ascunzatoarea ta a fost pierduta si nu poate fi recuperata. Vinde ascunzatoarea ca sa nu o pierzi.
+3a7270ac	Cauta in atelierul auto toate obiectele de valoare unice.
+ad627102	A trebuit sa plec repede, prietene. Nu am chef de prostii azi. Te sun curand.
+82fa7177	Se pare ca suntem bine cu Mamba GT '64. Lasa-ma sa termin cu Transgressor '67 si apoi ma apuc de treaba aia.
+2f22719f	Ucide sau raneste 8 inamici cu explozivi in mai putin de 20 de secunde fara a suferi daune.
+904271de	Ia o gustare rapida sa mananci pe drum.
+3e4a71fb	Sunt in oras de vacanta. Parintii nu stiu. Daca ti-e Venus in Leu, nu mai vorbi cu mine.
+cdf271e5	Lant popular de deserturi care serveste inghetata, shake-uri si gogosi la pachet.
 442a71ad	Cafenea la moda care serveste sandvisuri, gustari si bauturi.
-64ba72ba	Nicole a sugerat sa-ti exersezi cracking-ul in siguranta inainte de furt. Gasiti si furati un model similar.
-407272f4	Cercul Mamey, Nisipurile in scadere, Leonida.
-b7b272c0	N-o sa mai aiba incredere in mine acum ca ai dat-o in bara pentru mine!
-186272ab	Ne intalnim la barul The Courtyard.
+64ba72ba	Nicole a sugerat sa-ti exersezi spargerea de seifuri inainte de jaf. Gaseste si fura un model similar.
+407272f4	Mamey Circle, Waning Sands, Leonida.
+b7b272c0	Acum niciodata nu ma vor crede, frate! Mi-ai stricat totul!
+186272ab	Da-te la The Courtyard bar.
 feaa72b4	VIVI'S Vegan Deli & Bakery
-40c27355	Vapid Sandking XT puternic ranforsat cu un finisaj personalizat, descoperit intr-o fabrica mare din judetul Mariana de Nord.
-076a7347	Yasmani cauta un inel cu diamante care este depozitat intr-un seif aici.
-7cb27316	wowwww ur nu chiar de gand sa verifice pe frate student ur??
-18b2733e	Cautati in zona ~COLOR_MISSION_SIDE~~s~ laboratorul de sintetice
-515a73aa	Karin Rebel din 1984 cu o vopsire distincta de bricolaj, gasita intr-un garaj langa Port Gellhorn. Personalizat special pentru evenimente de demolare.
-9d8273c0	Gasit mai ales in paduri si, uneori, in centrele urbane, Oriolul Lumii Noi este o mica pasare cantatoare migratoare. Recunoscut dupa penajul portocaliu uimitor, ciocul gros si barele albe de pe aripi.
-4ad27383	Bine, nu ai fost blocat, nu apare la stiri. Macar spune-mi ce am facut
-30327385	Imi amintesc de tine Cal. Multumesc!
-37fa7391	Nicidecum. Ce te face sa crezi asta?
-276a7430	PASUL 7~n~DACA STITI, STITI
-5f0a7465	Atingeti un ~b~backflip~b~ cu partenerul dvs.
-11da7538	Un cartonas albastru special cu Terrence Jackson, un jucator de baseball pentru Los Santos Corkers.
-d07a750e	Trebuia doar sa-l ajut pe D sa-l amplifice pe dwnply
-418a75b2	Inchiriere. Tine minte. O zi placuta. L.
-816a758e	Pandemoniul pinguinilor din Liberty City
-800a75e6	Banca mare cu facturi marcate la fata locului. O tinta de jaf viabila acum ca aveti un ~b~bruiaj pentru pachete de vopsea~b~.
-9bca76bc	Scaneaza codul QR cu telefonul si aceasta pagina se va actualiza automat odata ce te-ai conectat.
-2ca27683	Unic Pfister Growler a plecat intr-un depozit Rockridge ca un cadou pentru Vanessa, fosta ocupanta a apartamentului Bayside.
-f1e27756	Rugger Rhode unic il sustine pe Erin Henshaw pentru functia de primar al Ambrosiei. Gasit la Lacul Leonida.
-aa3a7728	Hei, iti amintesti soferul acela din Sahara? Tocmai a lasat un pachet si a spus sa-i multumesc. L-am pus in garderoba pentru tine.
-e8ea770c	Jocul trebuie sa reporneasca pentru a aplica modificarile. Orice progres nesalvat in joc se va pierde.~n~Daca setarile nu sunt salvate, acestea vor reveni in~b~ ~1~ ~b~secunde...
+40c27355	Vapid Sandking XT greu fortificat cu finisaj personalizat, descoperit intr-o fabrica mare din North Mariana County.
+076a7347	Yasmani vrea un inel cu diamant care e ascuns intr-un seif aici.
+7cb27316	wowwww, nici macar nu te interesezi de studentul tau, frate??
+18b2733e	Cauta in zona ~COLOR_MISSION_SIDE~~s~ dupa laboratorul de sintetice
+515a73aa	'84 Karin Rebel cu o vopsea DIY distinctiva, gasita intr-un garaj langa Port Gellhorn. Personalizat special pentru evenimente de demolare.
+9d8273c0	Gasit in principal in paduri, si ocazional in centre urbane, ciocarlia New World este o pasare cantatoare migratoare de talie mica. Recunoscuta dupa penajul ei portocaliu izbitor, ciocul gros si dungile albe de pe aripi.
+4ad27383	OK, nu te-au prins, nu e in stiri. Spune-mi macar ce am facut.
+30327385	Ma amintesc de tine, Cal. Multumesc!
+37fa7391	Nicio sansa. Ce te face sa crezi asta?
+276a7430	PASUL 7~n~DACA STII, STII
+5f0a7465	Fa o ~b~rotatie cu spatele~b~ cu ~b~partenerul~b~ tau
+11da7538	O carte albastra speciala cu Terrence Jackson, jucator de baseball pentru Los Santos Corkers.
+d07a750e	Tocmai am ajutat-o pe D sa-i dea drumul la masina lui boost dwnply
+418a75b2	Chirie. Tine minte asta. Ziua buna. L.
+816a758e	Haos de pinguini in Liberty City
+800a75e6	Banca mare cu bancnote marcate pe loc. O tinta viabila pentru jaf acum ca ai un ~b~jammer pentru pachete cu vopsea~b~.
+9bca76bc	Scaneaza codul QR cu telefonul tau si aceasta pagina se va actualiza automat cand te autentifici.
+2ca27683	Un singur Pfister Growler lasat intr-o incuietoare Rockridge ca un cadou pentru Vanessa, fostul ocupant al apartamentului Bayside.
+f1e27756	Un singur Rugger Rhode care il endorso pe Erin Henshaw pentru primar de Ambrosia. Gasit la Lacul Leonida.
+aa3a7728	Hei, iti amintesti de soferita aia de Sahara? Tocmai a lasat un pachet si mi-a zis sa-i spun multumesc. L-am pus in dulap pentru tine.
+e8ea770c	Jocul tau trebuie sa se restarteze pentru a aplica modificarile. Orice progres neschimbat in joc va fi pierdut.~n~Daca setarile nu sunt salvate, acestea vor reveni in~b~ ~1~ ~b~secunde...
 71fa77ec	Grad B la toate etapele - doar pusca
 93b277a0	Griffin - Gama Vila - Intermediar
 b7ca7873	Banca mare cu facturi marcate la fata locului care contin ~b~pachete de vopsea~b~, ceea ce face imposibil sa scapi curat.
