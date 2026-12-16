@@ -27,13 +27,13 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 | Varianta de joc | Recomandare & Status |
 | :--- | :--- |
-| **[VIctory-Bogdy](https://github.com/ByBogdy/victory-bogdy)** *(v2.4+)* | **Recomandat #1** — cel mai stabil si fluid *(testat live)* |
+| **VIctory-Bogdy** *(v2.4+)* | **Recomandat #1** — cel mai stabil si fluid *(testat live)* |
 | **[VODKA](https://github.com/skuza-oss/vodka)** | Testat si confirmat live |
 | **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** | Testat si confirmat live |
 | **LarpCity (`Larp`)** | Testat si confirmat live |
 | **MiniXS 2.2** | Testat si confirmat live |
 
-> **Nu ai inca un port instalat?** Recomandam **[VIctory-Bogdy (Releases)](https://github.com/ByBogdy/victory-bogdy/releases/latest)** — il dezarhivezi, rulezi `PLAY.cmd` (sau `PREPARAR.cmd` pentru shadere), apoi instalezi traducerea in 1 click cu `INSTALEAZA.cmd`.
+> **Nu ai inca un port instalat?** Poti folosi **[VODKA](https://github.com/skuza-oss/vodka)** sau **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)**, apoi instalezi traducerea in 1 click cu `INSTALEAZA.cmd`.
 
 ---
 
