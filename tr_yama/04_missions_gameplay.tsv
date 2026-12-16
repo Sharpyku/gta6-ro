@@ -91,7 +91,7 @@ e5c20ff9	Intoarce-te la ~o~remorcagere~s~.
 7a879839	Piese auto vintage
 a692aeca	Riata de proiect
 00336f6b	Protejeaza-l pe ~o~Nate~s~
-06e82d6e	Preluarea masinii ~o~ a lui Nate~s~
+06e82d6e	Recupereaza ~o~masina~s~ lui Nate
 12ba6296	Mergi la locul ~o~tracker~s~-ului
 1db8190d	Mergi la ~o~patiseria cu inghetata~s~
 23de64e6	Urmareste masina lui ~o~Nate~s~
@@ -119,10 +119,10 @@ b1f98056	N.S. Lujuriosa
 1cf575cf	Cauta-l pe Charles in cladire
 1ef7f39e	Afla unde e Charles
 27d9ce00	Mituieste (20$)
-4ce0554c	Cautare Corpul lui Charles ~o~~s~
-68154308	Mergi la apartamentul lui Charles' ~o~~s~
+4ce0554c	Perchezitioneaza ~o~cadavrul~s~ lui Charles
+68154308	Du-te la ~o~apartamentul~s~ lui Charles
 6ced75ed	Corp
-794895c2	Inapoi la tabara fara adapost ~o~~s~
+794895c2	Intoarce-te la ~o~tabara oamenilor strazii~s~
 7a9605f3	Intimidare
 8275839f	Obiectiv
 96db6b9d	Charles?
@@ -202,7 +202,7 @@ d4545ae3	Ridica-te
 a405c9e8	Stilurile de revista ale Luiciei
 cb84a3b3	Tatuaje de revista
 f91bca18	Stilurile de revista ale lui Jason
-06129027	Mergi la conacul Ceciliei ~o~~s~
+06129027	Du-te la ~o~vila~s~ Ceciliei
 0fb4663e	Andy
 17629b62	Conacul
 2117e2d9	Scoate-o pe ~e~Cecilia~s~
@@ -243,7 +243,7 @@ e1bc0193	Ai furat pachetul.
 f2000ef4	Pune
 6d0daf2a	Exploziv
 568497b9	Cauta ceasul in seiful.
-5dacb247	Cautare in magazinele de bijuterii din zona ~COLOR_MISSION_SIDE~~s~
+5dacb247	Cauta prin magazinele de bijuterii din ~COLOR_MISSION_SIDE~zona~s~
 7ecf094e	Cartierul Decorativ
 c7846943	Incearca urmatoarea bijuterie
 de6d0254	~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~ Ceas Crowex
@@ -409,15 +409,15 @@ bf3a929b	Geanta lui Donnie → Ascunzatoarea lui Brian
 bfe2bba5	Nu poti da jos steagul cand politia e prin apropiere.
 ceb5b579	Distruge masina lui Donnie
 d072d7c0	Ascunde geanta lui Donnie
-da5993ad	Intra in trailerul lui Donnie ~o~~s~
-dad11a78	Distruge masina lui Donnie ~o~~s~
+da5993ad	Intra in ~o~rulota~s~ lui Donnie
+dad11a78	Distruge ~o~masina~s~ lui Donnie
 f6bbb6ee	Buletinul lui Donnie
 f8a4beb1	Apara-te
-fd9f846f	Inapoi la masina lui Donnie ~o~~s~
-0c69b14a	Livra pachetul ~o~~s~
+fd9f846f	Intoarce-te la ~o~masina~s~ lui Donnie
+0c69b14a	Livreaza ~o~pachetul~s~
 12db4074	Bate
-60c381f4	Ridica pachetul ~o~~s~
-671d1d6a	Preluarea pachetului de la vehiculul ~o~~s~
+60c381f4	Ia ~o~pachetul~s~
+671d1d6a	Recupereaza pachetul din ~o~vehicul~s~
 844c6ba1	Intoarce-te la pachetul ~o~Cellerica~s~
 9359390a	Ia
 950c7e33	Pune
@@ -451,7 +451,7 @@ eefaa13e	Andy s-a speriat de politisti.
 59aaa735	Jason a dat gres cu livrarea.
 608551a6	Ramai uniti
 61215303	Trage
-62f76496	Scoaterea grupului de lucru ~e~ al lui Méndez~s~
+62f76496	Elimina ~e~echipa de interventie~s~ a lui Méndez
 6a431352	Opreste arestarile
 7a4547a6	Mergi la ~o~locul de livrare~s~
 7fe8cafa	L-ai abandonat pe Jason.
@@ -614,7 +614,7 @@ f04240cc	Du-te la etajul ~o~trauma~s~
 4bb3a71e	Repara ~o~chiuveta~s~
 56063420	Scufunda
 607e9d90	Mandy a murit.
-63f70711	Inapoi la casa lui Mandy ~o~~s~
+63f70711	Intoarce-te la ~o~casa~s~ lui Mandy
 709ab823	Foloseste Cheia Anghelas
 7adb9cc7	Ridica ~o~scufundatorul~s~
 90397da7	Bert a murit.
@@ -627,23 +627,23 @@ fb1ccb14	Da chiria
 fc55432c	Du cutia cu unelte in ~o~bucatarie~s~
 26b84eb9	Paraseste zona
 2ccbde49	Truieste cocaina
-49d994fb	Cautare in zona ~o~ ~s~ pentru cocaina
-57f043e0	Cautati in zona ~o~ ~s~ pentru pachet
-0a3b4756	Inapoi la camera de planificare ~o~~s~
+49d994fb	Cauta cocaina in ~o~zona~s~
+57f043e0	Cauta pachetul in ~o~zona~s~
+0a3b4756	Intoarce-te in ~o~camera de planificare~s~
 0ad9ce94	L-ai atacat pe Lucia
-0f1cdb87	Puneti lada cu arme in camionul ~o~~s~
+0f1cdb87	Pune lada cu arme in ~o~camion~s~
 31466b98	Camionul a fost distrus
 34738a00	Pete a murit
 4cee185a	Protejeaza marfa
-5de8dca0	Evadare cu ~o~ Pete~s~
+5de8dca0	Scapa impreuna cu ~o~Pete~s~
 62b14bbd	L-ai atacat pe Pete
-66e81388	Ridica o lada de arme ~o~~s~
+66e81388	Ia o ~o~lada cu arme~s~
 707b8a10	Marfa a fost distrusa
 727c0153	~COLOR_VALUE_NEGATIVE~- Cargo pierdut 2/6
 7afdc293	Scapa de politisti
 8d46d2a4	L-ai atacat pe Brian
 9130139b	L-ai atacat pe Jason
-9433b25e	Condu pana la aerodromul ~o~~s~
+9433b25e	Condu pana la ~o~aerodrom~s~
 96082a54	Pete
 9bfefcb3	Lucia a murit
 9d3e9380	Pune
@@ -679,7 +679,7 @@ c78aff8f	Urmareste urmele animalului.
 cb0a653b	Ai consumat tot munitiile din pusca de vanatoare.
 d5aad9ec	Bret Vogel
 d87c022a	Asteapta-l pe ~o~Bret~s~
-dbd2966b	Nu poti vinde carcasele distruse ~BLIP_HUNTING_QUALITY_1~ pentru Bret. Vanati cu o arma adecvata pentru a imbunatati calitatea uciderii.
+dbd2966b	Nu poti sa-i vinzi lui Bret carcase distruse ~BLIP_HUNTING_QUALITY_1~. Vaneaza cu o arma potrivita ca sa obtii o captura mai buna.
 fd50354e	Pune carcasa de cerb in camioana lui ~o~Bret~s~
 0cddcfb4	Asculta interogatoriul.
 14a72121	Cauta in ~o~alei~s~ dupa masina culturistilor
@@ -747,7 +747,7 @@ fdc431a3	Jason
 1612522e	Mergi la ~o~Riverbank~s~
 2094bc05	Tine apasat ~INPUT_MELEE_BLOCK~ ca sa blochezi.~n~Apasa ~INPUT_MELEE_BLOCK~ la momentul potrivit ca sa contraataci.
 23ed33e6	L-ai abandonat pe Kordell.
-399895c1	Urca in masina lui Kordell ~o~~s~
+399895c1	Urca in ~o~masina~s~ lui Kordell
 4955ed8e	Ai adus politia la depozit.
 56abc1ce	Castiga lupta
 5c51aca2	L-ai adus pe Kordell la Hotelul Y.
@@ -1433,13 +1433,13 @@ ff61d597	EPM
 ffd586a3	WKT
 ffe65890	END
 0bf4cc93	Ataca penthouse-ul
-0c50c1bf	Alege arme si paraseste zona ~o~~s~
-1412b458	Distrage atentia elicopterului ~e~~s~
+0c50c1bf	Alege armele si paraseste ~o~zona~s~
+1412b458	Distrage atentia ~e~elicopterului~s~
 1f7bd063	Apara-o pe ~o~Lucia~s~
 20dd81b5	Fugi la ~o~garaj~s~
 36a6fb64	Ia-o
 379cd071	Ajuta-o pe Lucia
-40def0ba	Inapoi la biroul lui Giorgio ~o~~s~
+40def0ba	Intoarce-te la ~o~biroul~s~ lui Giorgio
 41c6e11e	Sari
 43a68714	Urca cu liftul la etajul ~o~intai~s~
 4edf3ea9	Balcon
@@ -1453,7 +1453,7 @@ a9426ca8	Gaseste o cale spre biroul lui ~o~Giorgio~s~
 ad34d196	Masina a fost distrusa.
 b0f6b80f	Gaseste o cale de evadare
 b9242f81	Hard disk-ul a fost distrus.
-c02bcaa4	Selectati Pusca si parasi zona ~o~~s~
+c02bcaa4	Selecteaza pusca si paraseste ~o~zona~s~
 c265e2fe	Urca pe ~o~masina~s~
 d83253d5	Elimina nenorocitii de ~e~dusmani~s~ de pe balcon.
 df3c7904	Salveaza-o pe ~o~Lucia~s~.
@@ -1531,7 +1531,7 @@ fc6164f8	Ai pierdut vitrina statuii.
 27981126	Produs
 28e6dd43	Bani lichizi
 297ce508	Tine apasat ~INPUT_AIM~ ca sa tintesti, apoi apasa ~INPUT_ATTACK~ ca sa alegi puterea si apasa din nou ca sa arunci mingea.
-2f16fd6d	Inapoi la masina lui Dre ~o~~s~
+2f16fd6d	Intoarce-te la ~o~masina~s~ lui Dre
 332c8a28	Ofera bani
 3483a309	Cumparator
 3988406e	Tine apasat ~INPUT_AIM~ ca sa tintesti, apoi apasa ~INPUT_ATTACK~ ca sa alegi puterea si apasa din nou ca sa arunci mingea.
@@ -1541,7 +1541,7 @@ fc6164f8	Ai pierdut vitrina statuii.
 3cbfbbd4	Scapa de ~e~dealeri~s~
 3df4c1cc	Ia banii
 426245c8	Asteapta deal-ul
-451e5074	Urca in masina ~o~ a lui Dre'Quan~s~
+451e5074	Urca in ~o~masina~s~ lui Dre'Quan
 4852f9bb	Apara-te
 5aafa0f5	Ia-l sau lasa-l ($$$$)
 5d873c52	Apasa ~INPUT_AIM~ ca sa tintesti, apoi tine apasat ~INPUT_ATTACK~ ca sa alegi puterea si elibereaza ca sa arunci mingea.
@@ -2239,7 +2239,7 @@ f0a867bd	Pare usor
 976a9519	de unde ai gasit-o?
 97bb758a	macar nu o sa va opreasca politia.
 97db7a86	TRAGE PE DREAPTA, DIMENZ!
-9824c0fc	Inapoi in masina ~o~ a DWNPLY~s~
+9824c0fc	Urca inapoi in ~o~masina~s~ lui DWNPLY
 984aa359	e un bou? ii place sa fie bou?~BLIP_EMOJI_PEACH~
 985f3ec8	Lasa-ma sa fac un 360, iubito!
 987d48dc	Zoom
@@ -2752,7 +2752,7 @@ ff67b4a7	Toata latraiala a fost degeaba.
 06b55c1b	Mistret urias.
 0800ac50	Se aude?
 1bc845d2	Intoarce-te la ~o~Kirk~s~.
-2aa760dc	Urmati drona ~o~~s~
+2aa760dc	Urmareste ~o~drona~s~
 2f0d550e	Zona.
 439bf7ce	Camion.
 4a413a75	Nu cred.
@@ -2987,7 +2987,7 @@ c962c49f	Recupera ~o~cheile~s~
 d0a1a8d5	Gaseste un vehicul de evadare
 e478c63b	Jason
 ee0e5a38	Politist
-f1ba1973	Mergi la casa lui Cal ~o~~s~
+f1ba1973	Du-te la ~o~casa~s~ lui Cal
 f3a9475a	Lucreaza cu Mattia
 f59f60f3	Intoarce-te la ~o~masina~s~
 fc945e34	Ridica-te
@@ -3145,19 +3145,19 @@ e79ab607	BUNA DIN NOU
 5a2a4e09	Masina lui Mia a fost distrusa.
 5c38789d	Urca in ~o~excavator~s~
 62a13daa	Ajuta
-761a2554	Condu la biroul ~o~ al Miei~s~
+761a2554	Condu pana la ~o~biroul~s~ Miei
 7b7ece2c	Excavatorul a fost distrus.
 7c29b9f3	Urmareste-o pe ~o~Mia~s~
 8225ab6e	Examineaza
 9053f55e	Arunca
 90dfb351	Ajuta-o pe ~o~Mia~s~
-a0899ac4	Arunca gunoiul la casa ~o~~s~
-a98d66e1	Condu pana la casa ~o~~s~
+a0899ac4	Arunca vechiturile spre ~o~casa~s~
+a98d66e1	Condu pana la ~o~casa~s~
 be1a12cf	Mia
 c58bb497	Gator
 ce2d3462	Gaseste sursa zgomotelor.
 d1c107b1	Mia a murit.
-d377020a	Urca in masina lui Mia ~o~~s~
+d377020a	Urca in ~o~masina~s~ Miei
 d3efa84a	Prinde ~o~salteaua~s~
 d5816746	Mama stie cel mai bine
 dfa9e865	Apasa ~INPUT_ATTACK~ ca sa arunci gunoiul in ~o~gunoi~s~
@@ -3269,13 +3269,13 @@ c2e337a8	Renunta
 782782ad	Mediu
 949b314f	Piston
 a36d2958	Pleaca
-0012a7d9	Condu la conacul Ceciliei ~o~~s~
+0012a7d9	Condu pana la ~o~vila~s~ Ceciliei
 05aafbac	Andy
 1605bd77	Schimba-te
 22cf9c38	Neutralizeaza membrii lui ~o~Cellerica~s~
-28216a31	Urmati licitatia ~o~~s~
+28216a31	Urmareste ~o~barca~s~
 3c8df520	L-ai abandonat pe Andy.
-3de186d2	Schimba-te in vestiar ~o~~s~
+3de186d2	Schimba-te in ~o~vestiar~s~
 444e59f0	Aseaza-te
 4e8dc3e1	Conacul
 610aed09	Intoarce-te la ~o~Andy~s~
@@ -3423,7 +3423,7 @@ df425a68	Lucia a murit.
 1735243d	Aplica modificarea ~o~pro build~s~
 2543d12f	Du-te cu masina la ~o~echipa de curse~s~
 269572d9	Benicio "BB" Banda
-29895487	Urca in masina lui Yago, ~o~~s~
+29895487	Urca in ~o~masina~s~ lui Yago
 2ec90900	Asociat Guardia Brothers
 3da3b82c	Yago nu se va mai plictisi cu tine daca il abandonezi.
 40417382	Emilio Rayos
@@ -3440,7 +3440,7 @@ d069af81	Marta "Bebé" Ruiz
 dd483064	Aplica un strat de baza ~o~vopsea~s~
 deb8e590	Iesi din atelierul de modificari
 e743c78e	Cursezi pe pistari speriati.
-e7ead5bb	Condu la magazinul mod ~o~~s~
+e7ead5bb	Condu pana la ~o~atelierul de tuning~s~
 eb7bec50	Urmareste-l pe ~o~Yago~s~.
 f61e1bf5	Tine apasat ~INPUT_VEH_QUICK_ABILITY_TAP~ ca sa activezi nitro ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
 00a593da	A 12-a
@@ -3463,10 +3463,10 @@ f61e1bf5	Tine apasat ~INPUT_VEH_QUICK_ABILITY_TAP~ ca sa activezi nitro ~BLIP_ST
 33e85eb8	~BLIP_PICKER_JASON~ A marcat un Birdie
 35b0a54f	Tine apasat ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ ca sa prinzi putterul
 35fb1341	A 13-a
-39ef80c8	Curs complet ( ~1$~ )
+39ef80c8	Traseu complet (~1$~)
 3c1b4697	Lovitura proasta
 3e690a70	Bogey
-40ef9fb2	Front Nine ( ~1$~ )
+40ef9fb2	Primele noua (~1$~)
 4253e843	~BLIP_PICKER_LUCIA~ A marcat un Bogey
 4296822a	~BLIP_PICKER_LUCIA~ A marcat un Quadruple Bogey
 44992dd2	Complet
@@ -3523,13 +3523,13 @@ a9194594	A 6-a
 acee5e4c	Poti trage maxim 6 lovituri la fiecare gaura. Aceasta este ultima ta lovitura.
 adc2b505	Frontier Adventure Golf
 b4cc91b9	Foloseste ~INPUTGROUP_MOVE~ ca sa misti mingea
-b5e8c257	Du-te la ~o~ ultima lovitura~s~
+b5e8c257	Du-te la ~o~ultima ta lovitura~s~
 b80c848e	A doua
 be3dbcd0	~1b~ Agent
 be6a0f56	Confirma
 c1628cb4	~BLIP_PICKER_LUCIA~ A marcat un Condor
-cb800865	Du-te la tee ~o~~s~
-d435a186	Du-te la mingea ~o~~s~
+cb800865	Du-te la ~o~punctul de start~s~
+d435a186	Du-te la ~o~minge~s~
 d7f32f62	Pune mingea
 d87b5f05	Prima
 dc4d54eb	Camera gaura
@@ -3662,7 +3662,7 @@ df3a5dcb	Intoarce-te la ~o~Taverna lui Jacob~s~
 e4d3e506	Cauta-l pe ~o~Felipe~s~
 e573df69	Felipe?
 452d3b00	Agent de vanzari
-2ff34727	Da bani ( ~1$~ )
+2ff34727	Ofera bani (~1$~)
 36d6208b	Fii amabil
 da2f89e6	Fura seiful
 3a77c43c	Dube
@@ -3712,7 +3712,7 @@ fe1b83f8	Asteapta mesajul lui Yasmani
 04136338	Ia cheile ~o~de la~s~
 11ef85d4	Intoarce-te la masina lui ~o~Tyrone~s~
 12f1b174	Gaseste laboratorul de sintetice din motel ~o~de la~s~
-1965e5d1	Inapoi la Tyrone ~o~~s~
+1965e5d1	Intoarce-te la ~o~masina~s~ lui Tyrone
 1b1539db	Rocky
 1c8a1eef	Ia cheia pentru laborator
 2343a379	Escaladeaza
@@ -3791,7 +3791,7 @@ fde7ca30	Paraseste zona
 44d974d5	Regrupeaza-te cu ~o~Jason~s~
 4aa7bd9a	Vorbeste cu ~o~receptionista~s~
 4c83367c	L-ai abandonat pe Jason.
-4e28951e	Cautare rucsacul Raina's ~o~~s~
+4e28951e	Cauta in ~o~rucsacul~s~ Rainei
 5597c8a5	L-ai abandonat pe Lucia.
 6192a337	Gaseste bodybuilderii
 62f728bd	Intra in ~o~Grand Majestic Aparthotel~s~
@@ -3819,12 +3819,12 @@ d27e22e1	Vehiculul culturistilor a fost distrus.
 d627c93e	Capteaza-l pe Nate
 d7b20b15	Intra in ~o~Sala Ajax~s~
 d8e7f53c	Mergi pe ~o~puntea superioara~s~
-d98dc30b	Du-te la camera de bronzare ~o~~s~
+d98dc30b	Du-te la ~o~solar~s~
 df170d6c	Foloseste extensia pentru picioare.
 e53ba582	Ai fost vazut de bodybuilderi.
-e8ee2dbb	Mergi la sala de sport principala ~o~~s~
+e8ee2dbb	Du-te in ~o~sala principala~s~
 ed346215	Salveaza-l pe ~o~Nate~s~.
-f02bc1db	Cautare Geanta ~o~ a lui Nate~s~
+f02bc1db	Cauta in ~o~geanta~s~ lui Nate
 f69fc9c5	Paraseste sala de fitness.
 f82b3bde	Asteapta ca Jason sa distraga atentia receptionistei.
 7dec75ae	Annis Venturas BLVD Elegy este acum disponibil ca vehicul personal in aplicatia Scooter Bros.
@@ -4000,7 +4000,7 @@ a753905c	Creste permanent ~b~XP~b~ obtinut din eliminari~n~~1~% > ~2~%
 a7a42ba5	~b~CANON DE STICLA~b~
 a802c4e1	Primeste un ~b~Avantaj~b~ aleatoriu.
 a83a6637	Pentru restul cursei alege doua ~b~Avantaje~b~ in loc de unul.
-a8674dff	Inlocuiti arma cu~n~un ~b~ Auto Shotgun ~b~.
+a8674dff	Inlocuieste arma cu~n~o ~b~pusca automata~b~.
 a8b7fe40	A 7-A
 a9fc9d81	ZI ~1~
 aa5c3797	~b~FULLY VAXXXED~b~
@@ -4221,7 +4221,7 @@ ddadb4f1	Vorbeste
 e539a973	Big Mike
 e6a29030	Ia un ~o~tigan~s~
 eb44cb74	Indiciu
-eb7e9484	Evadare cu barca cu motor ~o~ a lui Dante~s~
+eb7e9484	Scapa cu ~o~barca de viteza~s~ a lui Dante
 f01fb2d5	Da zoom.
 f3e0ecea	Hartie.
 f6736f3b	Agent de securitate.
@@ -4230,11 +4230,11 @@ f6d9b76b	Dre'Quan.
 291cd9e7	Ascunde cocaina la rulota lui Donnie.
 301d04b4	Motivul.
 420c00fe	Livraza sau ascunde un pachet cu marfa in vehiculul tau ~b~personal ~BLIP_STYLE_PERSONAL_VEHICLE~~b~ ca sa colectezi cocaina.
-464bb186	Lasa narcoticele in vechiul set de scule al lui Donnie, ~1b~, in spatele rulotei sale.
+464bb186	Lasa narcoticele in vechea cutie de scule ~1b~ a lui Donnie, in spatele rulotei lui.
 6b984e35	Examineaza ~o~pachetul~s~
 6bea7690	Intoarce-te la ~o~bataie~s~
 6e861e35	Livraza cocaina la ~o~rulota~s~ a lui Donnie
-7469c31e	Cautati in zona ~o~ ~s~ pentru pachet
+7469c31e	Cauta pachetul in ~o~zona~s~
 777f3884	Cauta in ~o~bataie~s~ pentru cocaina
 9d8c2200	Ia ~o~cocaina~s~
 c096bf17	Ameninta.
@@ -4354,7 +4354,7 @@ f9eb0d46	Descoperiri Subacvatice
 16308910	Tine apasat si elibereaza ~INPUT_SHOW_SWITCH_CHARACTER~ ca sa-l intrebi pe ~1~ sa te ridice.
 1a753f80	Tine ~INPUT_SHOW_SWITCH_CHARACTER~ si intreaba-l pe Jason sa te astepte ca sofer sau lasa-l sa vina cu tine ca rezerva.
 516b0c83	Tine ~INPUT_SHOW_SWITCH_CHARACTER~ ca sa-l intrebi pe ~1~ sa te ridice.
-5ed82426	Rob magazinul de amanet ~o~~s~
+5ed82426	Jefuieste ~o~casa de amanet~s~
 809e8678	Tine apasat si elibereaza ~INPUT_SHOW_SWITCH_CHARACTER~ si intreaba-l pe Jason sa te astepte ca sofer sau lasa-l sa vina cu tine ca rezerva.
 a614412a	Tine apasat ~INPUT_REVEAL_HUD~ cand te uiti la magazinul de amanet ca sa-l intrebi pe ~1~ sa te ajute.
 d0804357	Tine apasat si elibereaza ~INPUT_SHOW_SWITCH_CHARACTER~ si intreaba-o pe Lucia sa te astepte ca sofer in loc sa vina cu tine ca rezerva.
@@ -4726,7 +4726,7 @@ c2ef0447	Fii pe langa
 ec135a0c	Standarde scazute
 ee0567f0	Sub control
 fb5f69d0	Stiu
-0dfdf071	Ia Ganado la magazinul mod ~o~~s~
+0dfdf071	Du Ganado la ~o~atelierul de tuning~s~
 2ea2505b	Urca-te in ~o~Ganado~s~.
 3a2584b4	Revopseste ~o~Ganado~s~.
 68aa7d9c	Ganado-ul a fost distrus
@@ -4734,7 +4734,7 @@ b46aad03	Pleaca cand esti gata
 be8c1251	Joey a fost eliminat
 caae90c2	Salut-l
 cd9bdbf0	Sun-ul pe Joey din ~b~Contacte~b~ ~BLIP_APP_CONTACTS~ daca Ganado-ul trebuie reparat sau livrat
-ced6df5e	Introduceti magazinul mod ~o~~s~
+ced6df5e	Intra in ~o~atelierul de tuning~s~
 e9bfe9f6	Joey
 f30c03f6	Repara ~o~motorul~s~.
 46ebe79b	Papagal
@@ -4742,12 +4742,12 @@ f30c03f6	Repara ~o~motorul~s~.
 b11346ff	Zorrusso-ul a fost abandonat
 0a8f958b	Umple incarcatoarele (complet)
 6502b780	Umple incarcatoarele
-174ace55	Recuperati rezerva ~o~ a lui Pete~s~
+174ace55	Recupereaza ~o~marfa~s~ lui Pete
 21512aba	Livraza cocaina la ~o~cumparatori~s~.
 326736d3	Intoarce-te la ~o~hangar~s~.
 519f9c84	Un cumparator a fost atacat.
 68fff189	Zboara jos peste locul de livrare ~1b~ si apasa ~INPUT_VEH_DROP_PROJECTILE~ ca sa livrezi pachetele.
-7ec8127a	Urca-te in avionul lui Pete ~o~~s~
+7ec8127a	Urca in ~o~avionul~s~ lui Pete
 85baa4fd	Cauta in ~o~hangare~s~ dupa ascunzatoarea lui Pete
 8b050def	300-H a fost distrus.
 8d43d408	Obiectiv
@@ -4755,7 +4755,7 @@ a31f635d	Evita sa fii detectat pe radar de Garda de Coasta ~BLIP_NPC|COLOR_ENEMY
 aae6e4dc	Garda de Coasta
 ca53daa2	Scapa de politisti.
 cab0cc07	Livrare pachet.
-d8b3e91a	Inapoi in avionul lui Pete ~o~~s~
+d8b3e91a	Urca inapoi in ~o~avionul~s~ lui Pete
 e9ef5cf1	Zboara la o altitudine mai mica ca sa nu fii detectat pe radar de politisti.
 f9a4e0dd	Adu avionul inapoi la ~o~hangare~s~
 14f09fd9	Regina
@@ -4936,15 +4936,15 @@ c1a83ce5	Pusca
 e90e499d	Cutitul lui Donnie
 093b4352	Decoreaza
 7693064a	Paraseste zona
-a934de22	Cautati in zona ~o~~s~
+a934de22	Cerceteaza ~o~zona~s~
 11e5b100	Tine apasat ~INPUT_PARACHUTE_SMOKE~ ca sa lansezi o dusa de fum.
 24077de5	Ai ratat zona de aterizare.
 590881f4	Tine ~INPUT_PARACHUTE_BRAKE_LEFT~ sau ~INPUT_PARACHUTE_BRAKE_RIGHT~ ca sa virezi brusc. Tine ambele ca sa cobori mai repede.
 59585a98	Angajat intretinere
-76089ae9	Sari de pe rampa ~o~~s~
-8c4ffe58	Echipati parasuta ~o~~s~
-9d7cac5d	Mergeti la inginerul ~o~ AudaCity~s~
-ab232f69	Du-te pe acoperisul ~o~~s~
+76089ae9	Sari de pe ~o~rampa~s~
+8c4ffe58	Echipeaza ~o~parasuta~s~
+9d7cac5d	Du-te la ~o~inginerul AudaCity~s~
+ab232f69	Ajungi pe ~o~acoperis~s~
 aed85d8e	Tip tech
 b2dbbcb9	Inginerul AudaCity a murit.
 d8916e79	Ai abandonat cascada.
@@ -4994,7 +4994,7 @@ e82f2fc8	Apara-te
 1c6141ea	Floyd Martin
 1cca33ee	Incearca din nou
 1dc9e10e	Daniela Slutzko
-1dd0ef3f	Cursa urmatoare ( ~1$~ )
+1dd0ef3f	Urmatoarea cursa (~1$~)
 1e35c205	21
 1ef8159f	12
 1f1e5ae8	Renunta
@@ -5285,7 +5285,7 @@ e8138c46	Ridica
 7f4030e0	Asteapta
 814869b6	Dre'Quan a murit.
 8536ac40	Apropie-te de ~o~DWNPLY~s~
-8c32f347	Inapoi in masina ~o~ a DWNPLY~s~
+8c32f347	Urca inapoi in ~o~masina~s~ lui DWNPLY
 8f6c02df	DWNPLY a plecat cu masina lui.
 8fa91e9a	Intoarce-te in ~o~parcare~s~
 93d738f9	Asteapta distractia lui Dre'Quan
@@ -5300,7 +5300,7 @@ c2250890	Chei
 c3bf5e2b	Mituieste ($250)
 cb8cdf60	Rusine
 cd03cf40	Urmareste-l pe ~o~Dre'Quan~s~ pana la salonul VIP
-cd7ece6a	Fura masina ~o~ a lui DWNPLY~s~
+cd7ece6a	Fura ~o~masina~s~ lui DWNPLY
 e3d2e9da	Vehiculul lui DWNPLY a fost abandonat.
 e65e1ad0	Arata pantofii
 f77b3d60	Cauta in parcarea masina lui DWNPLY
@@ -5310,7 +5310,7 @@ fce2ab5e	Salut-ul lui ~o~DWNPLY~s~
 18f87f90	Urmareste-l pe ~o~Nate~s~
 1ab2b4ac	Refuza
 1bcf1957	Foloseste ~o~banca de impins~s~
-1eb87d97	Localizati Nate in zona de antrenament ~o~~s~
+1eb87d97	Gaseste-l pe Nate in ~o~zona de antrenament~s~
 267b98c1	Urmareste-o pe ~o~Lucia~s~
 326c3a45	Coboara
 4fd79aca	Strange
@@ -5447,7 +5447,7 @@ f2152536	Refuza
 5ac99eeb	Lauda
 73cf8c98	Pune explozibili pe ~o~pilon~s~
 73dfe844	Planteaza.
-7d5ffc60	Utilizati ~INPUTGROUP_MOVE~ pentru a alinia sarcina de forma.~n~Apasati ~INPUT_ATTACK~ pentru a plasa taxa de forma odata aliniat.
+7d5ffc60	Foloseste ~INPUTGROUP_MOVE~ ca sa aliniezi incarcatura exploziva.~n~Apasa ~INPUT_ATTACK~ ca sa o plasezi dupa ce e aliniata.
 7d80888e	Mergi la ~o~pod~s~
 7eccc4fb	Urca-te in ~o~elicopter~s~
 7f689e88	Rocco
@@ -5479,7 +5479,7 @@ ed4c59c8	HOWIE
 3aa651a9	~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~ Gold Blammer
 476802bc	Incearca urmatorul magazin
 97b3a573	Cauta in magazin colierul
-ab8ca53d	Cauta in magazinele din zona ~COLOR_MISSION_SIDE~~s~
+ab8ca53d	Cauta prin magazinele din ~COLOR_MISSION_SIDE~zona~s~
 c06d2335	Fura ~COLOR_MISSION_SIDE~colierul~s~
 ee06d542	Rockridge
 430ac085	Fratele Guardia
@@ -5543,7 +5543,7 @@ e8a47f93	Nu stiu...
 ef6489fc	Te acoper
 f04f55a1	Da, stiu
 1e9970d2	~BLIP_OBJECTIVE|COLOR_MISSION_SIDE~ Inelul Vangelico
-24d6dadb	Cautare in magazinele de bijuterii din zona ~COLOR_MISSION_SIDE~~s~
+24d6dadb	Cauta prin magazinele de bijuterii din ~COLOR_MISSION_SIDE~zona~s~
 3de0bec3	Nisipuri Pierdute
 5ba3221f	Fura ~COLOR_MISSION_SIDE~inelul~s~
 a5b2a4f8	Cauta in seif inelul
@@ -6194,14 +6194,14 @@ b716a947	Intoarce-te cu o masina potrivita ca sa o inregistrezi ca fiind a ta.
 be5fd037	Sparge in ~o~~1~~s~
 cd378f47	Nu poti sa-l vizitezi pe Moses in timp ce esti urmarit de politisti.
 ceae44c9	Inregistreaza-ti noul vehicul personal.
-d12a4bfe	Condu ~1~ in magazinul auto al lui Moses ~o~~s~
+d12a4bfe	Condu ~1~ in ~o~atelierul auto~s~ al lui Moses
 d5e4046e	Tine apasat ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ peste un alt ~o~vehicul~s~ ca sa-l scanezi.
 d6ede496	Du masina la ~o~Moses~s~.
 dc047e43	Moses te-a inregistrat ca proprietar al acestei masini ~1b~.
 de21ba1b	Ia ~o~slim jim~s~.
 de985246	Paraseste atelierul lui Moses.
 e789fe1d	Scoate cadavrul din portbagaj ca sa intri in atelierul lui Moses.
-eb648fea	Utilizati noua aplicatie ~b~ Scooter Bros ~b~ ~BLIP_APP_VEHICLE_MANAGEMENT~ pe telefon pentru a va gestiona vehiculele.
+eb648fea	Foloseste noua aplicatie ~b~Scooter Bros~b~ ~BLIP_APP_VEHICLE_MANAGEMENT~ de pe telefon ca sa-ti gestionezi vehiculele.
 f41bc8cc	Moses ar fi interesat de vehiculul asta ~1b~ Livra-l in conditii impecabile ca sa obtii valoarea maxima.
 fb23b202	Vehiculele ~b~blocate~b~ ~BLIP_STYLE_VEH_STAT_KEY_OFF~ vor trebui puse in functiune cu forta. Orice cu ~b~alarma ~BLIP_STYLE_VEHICLE_STAT_ALM_ON~~b~ va atrage atentia.
 04167de1	Billy a murit.
@@ -6261,7 +6261,7 @@ e8141f22	Motocicleta lui Billy a fost distrusa.
 1aabe7c1	Zic ca exista doua parti la fiecare moneda si doua parti la fiecare poveste. Acest taram e construit pe astfel de gemeni infernali. Ca tine si celalalt tu...~n~~n~Anticii stiau. Modernii au uitat. Cei cu ~b~Frumusete~b~ stiu; golul e si el complet.~n~~n~Soare. Luna. Totul e egal pe cer. Unul arde. Unul reflecta, dar dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine mereu prima. Daca asculti cu atentie chiar si id-ul stie.~n~~n~O pagina alba e mereu cea mai buna. Distruge toate obstacolele din calea ta.~n~~n~Creeaza NIMIC ca sa continui.~n~~n~Trei lumini trebuie sa se trezeasca ca sa deschida drumul. Ca sa aprinda fiecare, trebuie sa piara sigur.
 1b11e6fa	Zic ca la orice moneda sunt doua parti si la orice poveste sunt doua parti. Acest taram este construit pe astfel de gemeni infernali. Ca tine si celalalt tu...~n~~n~Anticii stiau. Modernii au uitat. Cei cu ~b~Kingdom~b~ stiu; golul este si el complet.~n~~n~Soare. Luna. Totul este egal pe cer. Unul arde. Unul reflecta dar dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine intotdeauna prima. Daca asculti cu atentie chiar si id-ul stie.~n~~n~O pagina curata este intotdeauna cea mai buna. Distruge toate obstacolele din calea ta.~n~~n~Creeaza NIMIC ca sa continui.~n~~n~Trei lumini trebuie sa se trezeasca ca sa desigilezi calea dinaintea ta. Ca sa aprinda fiecare, trebuie cu siguranta sa piara.
 1d5249fb	Testat de Focus
-1e2d284a	Nu se poate vorbi despre Unul.~n~~n~A vorbi inseamna a face din ea un obiect care implica separarea de ea. Astfel, denaturand esenta lui One chiar de la inceput.~n~Ce contradictie misterioasa.~n~~n~Ca atare, cineva este intotdeauna singur si nu poate exista nimic care sa-l descrie. Singura si fara forma inainte de auto-retragere.~n~~n~~b~Fundatia ~b~ trebuie sa aleaga intre Magician si Nebun.~n~~n~#~n~~n~Ambele indica spre abis.~n~Doar un zambet.
+1e2d284a	Despre Unul nu se poate vorbi.~n~~n~A vorbi inseamna a-l transforma intr-un obiect, sugerand separarea de el. Astfel, denaturezi esenta Unului chiar de la inceput.~n~Ce Contradictie misterioasa.~n~~n~Ca atare, unul este mereu singur si nimic nu poate exista ca sa-l descrie. Singur si fara forma inainte de retragerea in sine.~n~~n~~b~Fundatia~b~ trebuie sa aleaga intre Magician si Nebun.~n~~n~#~n~~n~Amandoi arata spre Abis.~n~Doar unul zambeste.
 1ef58fc4	Triada leaga opusele: compus, solutie, mediator. Trei e intoarcerea la unitate dupa diviziunea a doi.~n~~n~Un scaun se darama cu doi.~n~O impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea frig. Tocmai bine. Lemne. Belete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOARE. PLINA. SCADENTA.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Mierea~b~ teseste panza,~n~si panza isi aminteste
 1ff7c7c0	Niciodata nu a fost numerotat. Si totusi a fost mereu aici, vegheand in timp ce altii uita. Cunostintele nu sunt o recompensa. Sunt un cost. Caci cei care o cauta rar supravietuiesc ei.~n~~n~Nu trebuia sa gasesti niciodata aceasta pagina.~n~~n~Sau poate ai gasit-o mereu. Spune-mi, te simti mai destept acum? Sau pur si simplu un prost?~n~~n~Zambeste! Am spus ca amandoi duc la abis.~n~~n~Poate ca a fost totul un~n~FEBRUARIE 19~n~MARTIE 20~n~~n~Cunostintele sunt poarta. Nu cea care s-a deschis~n~Cea care te-a deschis.~n~(DAR O SINGURA INTREBARE RAMANE...)~n~Formeaza copacul. Urmareste calea fulgerului. Apoi cheama-ma... si asculta cu atentie.~n~~n~intra.
 20a2e492	Miau, miau, muze.~n~~n~Calliope si ceilalti.~n~aud chemarea mea.~n~~n~Ordinul Doctorilor.~n~Sunt autoreferential, indestructibil, etern.~n~Acest ermit priveste in stanga.~n~Cine au sculptat caile pe care le parcurgi?~n~Cine au stabilit regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa adanc si aceasta insula geme.~n~Sapa adanc pana cand ajungi la ~b~Intelepciunea~b~ ei.
@@ -6291,15 +6291,15 @@ e8141f22	Motocicleta lui Billy a fost distrusa.
 54c36a1d	Johannes Zuch
 55e08209	Avansaza catre mine pentru un pitch dublu.~n~Intra in salonul meu prin poarta din gradina.~n~daca ma scufunzi prea repede, pierzi jocul.~n~ON/ZERO. Fa o muscatura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea traiesc pentru totdeauna. Acum tu ~b~Coroana~b~, esti in sfarsit liber.
 567dcfd1	Miau, miau, muze.~n~~n~Calliope si ceilalti.~n~Asculta chemarea mea.~n~~n~Ordinul Doctorilor.~n~Sunt autoreferential, indestructibil, etern.~n~Acest ermit priveste la stanga.~n~Cine a sculptat caile pe care le urmezi?~n~Cine a stabilit regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa adanc destul si aceasta insula geme.~n~Sapa pana ajungi la ~b~-----~b~.
-5758f98b	~b~Kingdom ~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de la inceput. Eu joc gazda la incalcarea proprietatii dumneavoastra. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si gol. Totul e in mainile tale acum, daca poti numara. Crezi ca ai ajuns la final. Ai doar la inceputul sfarsitului. Taramul pare real, dar nu l-ai vazut inca. Harta nu a fost gresita. Era doar incompleta.~n~~n~Eu si cei noua frati ai mei o cautam pe sora mea ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~Cine a fost primul, cine a fost ultimul, cine a stat intre cele doua?~n~~n~Odata ce stii, atunci stii.~n~~n~Formeaza observatorul, apoi cauta-o pe frumoasa noastra sora intr-un loc care nu este nici aici, nici acolo, ci intotdeauna si pentru totdeauna intre ele.
-58e8ce7c	Sunt suma si produsul primelor trei. Ei sunt singurii mei factori.~n~Singurii mei factori. Cat de frumos e asta? Frumusetea este ochiul privitorului.~n~Dar matematica spune o poveste diferita. Ea este atat de Phi (ne). Un punct sase unu~n~opt (aprox.) Oh, draga... Care este forma in care esti facut?~n~Punctele urmaresc sigiliul. Cum e sus, asa e jos.~n~~n~Oua, gandaci, mori!~n~Prinde-ma de gat si strum sforile mele.~n~Asculta-mi coroana
+5758f98b	~b~Regatul~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de inceput. Eu sunt gazda incalcarii tale. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Plin si Gol. Totul e in cele doua maini ale tale acum, daca stii sa numeri. Crezi ca ai ajuns la sfarsit. Esti abia la inceputul sfarsitului. Taramul pare real, dar inca nu ai vazut Realul. Harta nu a fost gresita. Era doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora noastra ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~cine a fost primul? cine a fost ultimul? si cine a fost la mijloc?~n~~n~Odata ce stii, atunci stii.~n~~n~Suna observatorul, apoi caut-o pe frumoasa noastra sora intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
+58e8ce7c	Sunt atat suma, cat si produsul primelor trei. Si ei sunt singurii mei factori.~n~Singurii mei factori. Cat de frumos e asta? Frumusetea e in ochiul privitorului.~n~Dar matematica spune alta poveste. Ea e asa de Phi (na). Unu virgul sase unu~n~opt (aprox.) Oh, Miere... Care e forma in care esti facut?~n~Punctele traseaza sigiliul. Precum sus, asa si jos.~n~~n~Oua, Gandaci, Mori!~n~Prinde-ma de gat si ciupeste-mi corzile.~n~Asculta-mi ~b~Coroana~b~
 5ac4890c	Nota 7
-5bc2c9f2	Misca-te de mine pentru de doua ori pitch.~n~Paseste in salonul meu prin poarta gradinii.~n~Daca ma scufunzi prea repede, pierzi jocul.~n~ACTIVAT/ZERO. Fa o muscare.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea voi rezista pentru totdeauna. Acum tu ~b~ Kingdom ~b~, in sfarsit esti liber.
-5c10be57	Inapoi (in timp ce inspectati)~n~~INPUT_CONTEXT_B~
-5c9878b6	Dezvoltat folosind motorul ZuchWorks~BLIP_ARCADE_INDIE_PUZZLE_EPSILON~
-60208ffb	Triada leaga opusii: compus, solutie, mediator. Trei este intoarcerea la unitate dupa impartirea a doi.~n~~n~scaunul se rastoarna cu doua.~n~o panglica formeaza cu trei.~n~~n~Doi ochi vad lumea, celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea cald. Prea rece. Exact. Paie. Bete. Caramizi.~n~~n~Maiden. Mama. Crone.~n~~n~Act. IV – SCENA 1~n~CEARA. COMPLET. IN PANA.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Frumusete ~b~ teasa web,~n~iar web-ul isi aduce aminte
+5bc2c9f2	Urca prin mine pentru o inaltime dubla.~n~Paseste in salonul meu prin poarta gradinii.~n~daca ma scufunzi prea devreme, pierzi jocul.~n~PORNIT/ZERO. Fa o muscatura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea durez o vesnicie. Acum, ~b~Regat~b~, esti in sfarsit liber.
+5c10be57	Iesi (in timp ce inspectezi)~n~~INPUT_CONTEXT_B~
+5c9878b6	Dezvoltat cu ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_EPSILON~
+60208ffb	Triada leaga contrariile: compus, solutie, mediator. Trei este intoarcerea la unitate dupa divizarea lui doi.~n~~n~scaunul se rastoarna cu doua.~n~o impletitura se formeaza cu trei.~n~~n~Doi ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea rece. Tocmai bine. Paie. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACTUL IV - SCENA 1~n~IN CRESTERE. PLINA. IN DESCRESTERE.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Frumusetea~b~ tese panza,~n~iar panza isi aminteste
 60cf1451	Nota 3
-62d014c7	~b~Victory ~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de la inceput. Eu joc gazda la incalcarea proprietatii dumneavoastra. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si gol. Totul e in mainile tale acum, daca poti numara. Crezi ca ai ajuns la final. Ai doar la inceputul sfarsitului. Taramul pare real, dar nu l-ai vazut inca. Harta nu a fost gresita. Era doar incompleta.~n~~n~Eu si cei noua frati ai mei o cautam pe sora mea ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~Cine a fost primul, cine a fost ultimul, cine a stat intre cele doua?~n~~n~Odata ce stii, atunci stii.~n~~n~Formeaza observatorul, apoi cauta-o pe frumoasa noastra sora intr-un loc care nu este nici aici, nici acolo, ci intotdeauna si pentru totdeauna intre ele.
+62d014c7	~b~Victoria~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de inceput. Eu sunt gazda incalcarii tale. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Plin si Gol. Totul e in cele doua maini ale tale acum, daca stii sa numeri. Crezi ca ai ajuns la sfarsit. Esti abia la inceputul sfarsitului. Taramul pare real, dar inca nu ai vazut Realul. Harta nu a fost gresita. Era doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora noastra ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~cine a fost primul? cine a fost ultimul? si cine a fost la mijloc?~n~~n~Odata ce stii, atunci stii.~n~~n~Suna observatorul, apoi caut-o pe frumoasa noastra sora intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
 636a8666	Dezvoltat folosind ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_BETA~
 63a59179	Triada leaga opusele: compus, solutie, mediator. Trei e intoarcerea la unitate dupa diviziunea a doi.~n~~n~Scaunul se razvrati cu doi.~n~O impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea frig. Tocmai bine. Lemn. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOR. PLIN. SCADERI.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~-----~b~ tese panza,~n~si panza isi aminteste
 644cae7b	Avansa spre mine pentru un pitch dublu.~n~Intra in salonul meu prin poarta din gradina.~n~daca ma scufunzi prea repede pierzi jocul.~n~ON/ZERO. Fa o muscatura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea traiesc vesnic. Acum tu ~b~Splendoare~b~ esti in sfarsit liber.
@@ -6312,13 +6312,13 @@ e8141f22	Motocicleta lui Billy a fost distrusa.
 6ba26c06	Nu poti vorbi despre Unu.~n~~n~A vorbi inseamna sa-l faci un obiect, implicand separarea de el. Astfel, denaturezi esenta Unului de la bun inceput.~n~Ce contradictie misterioasa.~n~~n~Prin urmare, esti mereu singur, iar nimic nu poate exista sa-l descrie. Singur si fara forma inainte de retragerea de sine.~n~~n~~b~Splendoarea~b~ trebuie sa aleaga intre Magician si Nebun.~n~~n~#~n~~n~Amandoi indica Abisul.~n~Doar unul zambeste.
 6c83db4d	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea a doi.~n~~n~scaunul se razvrati cu doi.~n~o impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea frig. Tocmai bine. Lemn. Belete. Caramizi.~n~~n~Fata. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOR. PLIN. SCADENT.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Fundatia~b~ tesut paianjenul,~n~si paianjenul isi aminteste
 6ca6712b	~b~Intelegera~b~ nu este sfarsitul.~n~~n~E doar masca purtata de inceput. Eu gazduiesc trepidatiile tale. Cate lucruri te urasc la tine?~n~Poti spune ca sunt binar. Intreg si gol. Totul e in cele doua maini acum, daca poti numara. Crezi ca ai ajuns la capat. Ai ajuns doar la inceputul sfarsitului. Realm-ul pare real, dar nu ai vazut inca Realul. Harta nu a gresit. Era doar incompleta.~n~~n~Eu si cei 9 frati caut pe sora mea in ascunzatoare,~n~Dar unde ar putea fi?~n~Fiecare dintre noi detine o valoare, dar calatoria ta adevarata detine cheia.~n~cine a fost primul? cine a fost ultimul? si cine a fost intre?~n~~n~Odata ce stii, atunci stii.~n~~n~Suna pe paznic apoi cauta pe sora noastra intr-un loc care nu este nici aici, nici acolo, dar mereu si pentru totdeauna intre.
-6f19bd12	~b~----- ~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de la inceput. Eu joc gazda la incalcarea proprietatii dumneavoastra. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si gol. Totul e in mainile tale acum, daca poti numara. Crezi ca ai ajuns la final. Esti doar la inceputul sfarsitului. Taramul pare real, dar nu l-ai vazut inca. Harta nu a fost gresita. Era doar incompleta.~n~~n~Eu si cei noua frati ai mei o cautam pe sora mea ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~Cine a fost primul, cine a fost ultimul, cine a stat intre cele doua?~n~~n~Odata ce stii, atunci stii.~n~~n~Formeaza observatorul, apoi cauta-o pe frumoasa noastra sora intr-un loc care nu este nici aici, nici acolo, ci intotdeauna si pentru totdeauna intre ele.
-70357ee0	Se spune ca exista doua fete ale fiecarei monede si doua fete ale fiecarei povesti. Acest taram este construit pe astfel de gemeni infernali. Ca tine si celalalt tu...~n~~n~Anticii stiau. Modernii au uitat. Cei cu ~b~ ----- ~b~ stiu; golul este de asemenea complet.~n~~n~Sun. Luna. Totul este egal in cer. Unul arde. Unul reflecta inca dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine intotdeauna pe primul loc. Daca asculti cu grija, pana si ID-ul stie.~n~~n~O tabula rasa este intotdeauna cel mai bine. Distruge toate obstacolele din calea ta.~n~~n~Nu crea nimic pentru a continua.~n~~n~Trei lumini trebuie sa se trezeasca pentru a deshuma calea din fata. A se aprinde unul pe altul trebuie sa se stinga cu siguranta.
+6f19bd12	~b~-----~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de inceput. Eu sunt gazda incalcarii tale. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Plin si Gol. Totul e in cele doua maini ale tale acum, daca stii sa numeri. Crezi ca ai ajuns la sfarsit. Esti abia la inceputul sfarsitului. Taramul pare real, dar inca nu ai vazut Realul. Harta nu a fost gresita. Era doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora noastra ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~cine a fost primul? cine a fost ultimul? si cine a fost la mijloc?~n~~n~Odata ce stii, atunci stii.~n~~n~Suna observatorul, apoi caut-o pe frumoasa noastra sora intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
+70357ee0	Se spune ca orice moneda are doua fete si orice poveste are doua versiuni. Acest taram este cladit pe astfel de gemeni infernali. Ca tine si celalalt tu...~n~~n~Cei vechi stiau. Cei moderni au uitat. Cei cu ~b~-----~b~ stiu; golul este si el complet.~n~~n~Soare. Luna. Totul este egal pe cer. Unul arde. Altul reflecta, dar dezvaluie.~n~~n~Creatia? O poveste spusa perfect de Distrugere. Distrugerea vine mereu prima. Daca asculti cu atentie, pana si sinele stie.~n~~n~O tabla curata e mereu cea mai buna. Distruge toate obstacolele din calea ta.~n~~n~Nu crea NIMIC pentru a continua.~n~~n~Trei lumini trebuie sa se trezeasca pentru a desigila calea din fata. Ca sa se aprinda una, alta trebuie cu siguranta sa se stinga.
 70a7f0a9	Sunet Design & Room Sound by
 7168b654	Note 8
 71a522db	Dezvoltat folosind ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_GAMMA~
 727cb7ac	Note 2
-7367b4f3	Se spune ca exista doua fete ale fiecarei monede si doua fete ale fiecarei povesti. Acest taram este construit pe astfel de gemeni infernali. Ca tine si celalalt tu...~n~~n~Anticii stiau. Modernii au uitat. Cei cu ~b~ Splendor ~b~ stiu; golul este de asemenea complet.~n~~n~Sun. Luna. Totul este egal in cer. Unul arde. Unul reflecta inca dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine intotdeauna pe primul loc. Daca asculti cu grija, pana si ID-ul stie.~n~~n~O tabula rasa este intotdeauna cel mai bine. Distruge toate obstacolele din calea ta.~n~~n~Nu crea nimic pentru a continua.~n~~n~Trei lumini trebuie sa se trezeasca pentru a deshuma calea din fata. A se aprinde unul pe altul trebuie sa se stinga cu siguranta.
+7367b4f3	Se spune ca orice moneda are doua fete si orice poveste are doua versiuni. Acest taram e cladit pe astfel de gemeni infernali. Ca tine si celalalt tu...~n~~n~Cei vechi stiau. Cei moderni au uitat. Cei cu ~b~Splendoare~b~ stiu; golul este si el complet.~n~~n~Soare. Luna. Totul e egal pe cer. Unul arde. Altul reflecta, dar dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine mereu prima. Daca asculti atent, chiar si id-ul stie.~n~~n~O tabla curata e mereu cea mai buna. Distruge toate obstacolele din calea ta.~n~~n~Nu crea NIMIC pentru a continua.~n~~n~Trei lumini trebuie sa se trezeasca pentru a desigila calea din fata. Ca sa se aprinda fiecare, alta trebuie cu siguranta sa se stinga.
 736fafbc	Urca langa mine pentru un pitch de doua ori mai mare.~n~Intra in salonul meu prin poarta din gradina.~n~daca ma scufunzi prea repede, pierzi jocul.~n~ON/ZERO. Fa o muscatura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea traiesc vesnic. Acum tu ~b~Foundation~b~, in sfarsit esti liber.
 73c0a706	Dezvoltat folosind ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_STIGMA~
 73f63843	Zic ca la fiecare moneda sunt doua parti si la fiecare poveste sunt doua parti. Acest taram este construit pe astfel de gemeni infernali. Ca tine si celalalt tu...~n~~n~Anticii stiau. Modernii au uitat. Cei cu ~b~Intelegere~b~ stiu; golul este, de asemenea, complet.~n~~n~Soare. Luna. Totul este egal pe cer. Unul arde. Unul reflecta, dar dezvaluie.~n~~n~Creare? O poveste spusa perfect de Distrugere. Distrugerea vine mereu prima. Daca asculti cu atentie, chiar si id-ul stie.~n~~n~O pagina curata este mereu cea mai buna. Distruge toate obstacolele din calea ta.~n~~n~Creeaza NIMIC pentru a continua.~n~~n~Trei lumini trebuie sa se trezeasca pentru a deschide calea dinaintea ta. Pentru a aprinde fiecare, trebuie sa piara cu siguranta.
@@ -6344,7 +6344,7 @@ e8141f22	Motocicleta lui Billy a fost distrusa.
 8d2ef43b	Avansa-te langa mine pentru un pitch dublu.~n~Intra-n salonul meu prin poarta din gradina.~n~daca ma scufunzi prea repede, pierzi jocul.~n~ON/ZERO. Fa o muscatura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca pe partea mea traiesc vesnic. Acum tu ~b~Severitate~b~, in sfarsit esti liber.
 8d89a757	Miau, miau, muze.~n~~n~Calliope si gasca.~n~Asculta chemarea mea.~n~~n~Ordinul Doctorilor.~n~Sunt autoreferential, indestructibil, etern.~n~Acest sihastru priveste la stanga.~n~Cine a sculptat drumurile pe care le parcurgi?~n~Cine a stabilit regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa adanc si aceasta insula geme.~n~Sapa adanc pana cand ajungi la ~b~Coroana~b~ ei.
 8e8a4249	Visat, Proiectat si Demontat de
-8ef658c0	Rani~n~Senses~n~S-a strans sa formeze un pumn.~n~~n~~b~Splendor ~b~ nu este ciocanelul, ci tacerea inainte de a cadea.~n~~n~Cantarea de pene si inima,~n~Linistea dintre cauza si consecinta.~n~~n~Aici nu exista dreptate.~n~Fiecare calcul este retroactiv.
+8ef658c0	Rani~n~Simturi~n~Inclestate intr-un pumn.~n~~n~~b~Splendoarea~b~ nu este ciocanul, ci linistea dinainte sa cada.~n~~n~Cantarirea penei si a Inimii,~n~nemiscarea dintre cauza si consecinta.~n~~n~Aici exista zero dreptate.~n~Fiecare socoteala este retroactiva.
 8f70b1e8	Sezoanele~n~~n~Toata lumea la munca, iti sta bine!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Ce umor negru, dar cati sunt?~n~~n~Cardinalele~n~caramizile din care e facuta totul~n~~n~Cum a fost la intalnire?~n~Ai dat bataie?~n~~n~Simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Intelepciunea~b~ finala a Cailor.
 8fd4bee3	Pregateste-te sa te apropii de mine pentru un impuls dublu.~n~Intra in salonul meu prin poarta gradinii.~n~daca ma scufunzi prea repede, pierzi jocul.~n~ON/ZERO. Fa o muscatura.~n~~n~Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te.~n~~n~Pentru ca de partea mea, eu durez pentru totdeauna. Acum, tu ~b~Victoria~b~, esti in sfarsit liber.
 8ff28df4	Pregateste-te sa te apropii de mine pentru un impuls dublu.~n~Intra in salonul meu prin poarta gradinii.~n~daca ma scufunzi prea repede, pierzi jocul.~n~ON/ZERO. Fa o muscatura.~n~~n~Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te. Opreste-te.~n~~n~Pentru ca de partea mea, eu durez pentru totdeauna. Acum, tu ~b~Intelepciunea~b~, esti in sfarsit liber.
@@ -6385,7 +6385,7 @@ d42ca88c	Nu se poate vorbi despre Unul.~n~~n~Sa vorbesti e sa faci un obiect din
 d6a24f92	In Asociere cu Clef Audio
 d76e71ac	Rane~n~Simturi~n~Inclestate pentru a forma un pumn.~n~~n~~b~Victoria~b~ nu e ciocanul, ci tacerea dinaintea lui.~n~~n~Cantarirea pana si a Inimii,~n~linistea dintre cauza si consecinta.~n~~n~Aici nu exista justitie zero.~n~Fiecare socoteala e retroactiva.
 d9a6d5ab	Compozitie, Interpretare si Aranjament
-daab8830	~b~Severitatea ~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de la inceput. Eu joc gazda la incalcarea proprietatii dumneavoastra. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si gol. Totul e in mainile tale acum, daca poti numara. Crezi ca ai ajuns la final. Ai doar la inceputul sfarsitului. Taramul pare real, dar nu l-ai vazut inca. Harta nu a fost gresita. Era doar incompleta.~n~~n~Eu si cei noua frati ai mei o cautam pe sora mea ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~Cine a fost primul, cine a fost ultimul, cine a stat intre cele doua?~n~~n~Odata ce stii, atunci stii.~n~~n~Formeaza observatorul, apoi cauta-o pe frumoasa noastra sora intr-un loc care nu este nici aici, nici acolo, ci intotdeauna si pentru totdeauna intre ele.
+daab8830	~b~Severitatea~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de inceput. Eu gazduiesc incalcarea ta. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si Gol. Totul e in cele doua maini ale tale acum, daca stii sa numeri. Crezi ca ai ajuns la final. Esti doar la inceputul sfarsitului. Taramul pare real, dar inca nu ai vazut Realul. Harta nu a fost gresita. A fost doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora mea ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~cine a fost primul? cine a fost ultimul? si cine a fost la mijloc?~n~~n~Odata ce stii, atunci stii.~n~~n~Suna observatorul, apoi caut-o pe frumoasa noastra sora intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
 dccc48f8	Arhitectura Perceptuala de
 dfa961a0	Bazat pe o Idee Originala de
 e005259c	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea a doi.~n~~n~Un scaun se darama cu doi.~n~O impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea frig. Tocmai bine. Lemn. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOARE. PLINA. SCADEOARE.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Regatul~b~ teseste panza,~n~si panza isi aminteste
@@ -7254,7 +7254,7 @@ f6c0f4e6	Barbat bogat in petrol
 01b326a8	Blestem, gresit din nou...
 01c939fb	Sunetul... sursa lui trebuie sa fie aproape.
 03380f29	E 20 octombrie... simt ca am mai fost aici.
-03e2ef16	~sl:0.47:3.11~Ieri a fost saptamana trecuta, sau... sau a fost azi?~sl:0.73:3.83~Azi... da... ieri.~sl:0.34~Ei bine, cel putin eu stiu cand este... e maine!
+03e2ef16	~sl:0.47:3.11~Ieri a fost saptamana trecuta, sau- sau a fost azi?~sl:0.73:3.83~Azi... amm... da... ie- ieri.~sl:0.34~Ei bine, macar stiu cand e asta... e maine!
 03ffb34d	~sl:0:2.25~Valuri se formeaza si dispar din aceasta fantana,~sl:0.19~ca niste ganduri abia amintite, despre vieti care n-au existat niciodata.
 040f5680	~sl:0:2.94~Blocat, nu de cheie, nici de cod...~sl:0.17~ceva altceva tine usa asta, strans.
 04294e3b	~sl:0:3.98~Okay, okay! Destul din aceasta cruzime...~sl:0.03:2.04~E vorba de eticheta la urinat!~sl:0.08:3.56~Solutia e eticheta la urinat!~sl:0.38~Sper doar ca ai fost invatat cu bunele maniere si decenta.
@@ -7595,7 +7595,7 @@ d2d20d86	~sl:0:2.69~Incep sa suspectez ca asta nu e doar un puzzle,~sl:0.55~ci u
 d31e16c0	~sl:0:2.1~Un copac noduros sta in fata mea.~sl:0.68~Nu stiu ce altceva sa cred despre el.
 d3a485d4	~sl:0:3.72~Tatuajul ciudat de pe mana mea dreapta s-a schimbat cumva,~sl:0.72:4.83~transformat de simpla prezenta a acestor flacari... cat de curios.
 d4853512	Din nou 30 octombrie... la multi ani unui explorator mult mai mare decat mine...
-d73a63b8	~sl:0:2.51~Indiciile acestei ghicitori diabolice sunt urmatoarele;~sl:0.25:2.45~mirosul de deseuri in descompunere si uree,~sl:0.35~un mediu steril si steril inundat cu o lumina rece.
+d73a63b8	~sl:0:2.51~Indiciile acestei ghicitori diabolice sunt urmatoarele;~sl:0.25:2.45~mirosul de deseuri in descompunere si uree,~sl:0.35~un mediu rece si steril, inundat de o lumina glaciala.
 d7890116	Esti doar o pierdere de timp pentru tine si pentru mine aici.
 d7d98a1e	Irosesti timpul meu si al tau aici.
 d81221ee	~sl:0:3.56~O luna in forma de semiluna... o ornamente rustice de gradina,~sl:0.13~sau un indiciu vital pentru a-mi ajuta calatoria?
