@@ -2,6 +2,9 @@
 
 Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572.131 de texte** (meniuri, harti, mesaje, misiuni, articole, subtitrari si replici), fara modificarea fisierelor originale ale jocului.
 
+> **Live-uri GTA VI in Romana, update-uri noi si ajutor la instalare pe TikTok:**
+> **[Urmareste @cipriansimi pe TikTok](https://www.tiktok.com/@cipriansimi)**
+
 ---
 
 ## Descarcare
