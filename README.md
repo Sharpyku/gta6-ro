@@ -1,20 +1,57 @@
-# GTA VI — Traducere in Limba Romana (Offline, fara diacritice)
+# GTA VI in Limba Romana (PC)
 
-Mod de localizare integrala in limba romana pentru **Grand Theft Auto VI (PC)**, conceput fara modificarea niciunui fisier al jocului (`.exe` sau `.rpf`).
-
-- **Compatibilitate multi-port:**
-  - **[VODKA](https://github.com/skuza-oss/vodka)** *(testat si confirmat live)*
-  - **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** *(testat si confirmat live pe AMD RDNA)*
-  - **LarpCity** si **MiniXS 2.2** *(testat si confirmat live)*
-  - **[VIctory-Bogdy](https://github.com/ByBogdy/victory-bogdy)** *(suport experimental via proxy `winmm.dll`)*
-- **Acoperire:** **572.131 intrari** (`99,94%` din toate textele traductibile: meniuri, HUD, SMS-uri, tutoriale, articole, misiuni, social media, subtitrari story si dialoguri pietoni).
-- **100% offline, zero impact FPS:** dictionarul `.tsv` este incarcat o singura data in memorie la pornirea jocului (`< 100 ms`).
-- **Randare curata in fonturile standard EFIGS:** textele folosesc exclusiv setul ASCII romanesc (`a/i/s/t`) pentru a evita patratelele lipsa (`[]`) in UI si subtitrari.
-- **Zero fisiere ale jocului distribuite:** repository-ul contine exclusiv codul sursa Rust al loader-ului (MIT, bazat pe [emretascii/gta6-tr-yama](https://github.com/emretascii/gta6-tr-yama)), installer-ul si fisierele `.tsv` cu traducerea in romana (`HASH \t TEXT_RO`).
+Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572.131 de texte** (meniuri, harti, mesaje, misiuni, articole, subtitrari si replici), fara modificarea fisierelor originale ale jocului.
 
 ---
 
-## Acoperire pe categorii
+## Descarcare
+
+> ### [DESCARCA ULTIMA VERSIUNE DE AICI (GTA6-RO.zip)](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest)
+> *(Apasa pe linkul de mai sus, apoi descarca fisierul `GTA6-RO-v*.zip` din sectiunea **Assets**.)*
+
+---
+
+## Cum se instaleaza (3 pasi simpli)
+
+1. **Dezarhiveaza** fisierul `GTA6-RO-v*.zip` descarcat (click dreapta pe el -> **Extract All...** / **Extrage tot**).
+2. Intra in folderul extras si da **dublu click** pe **`INSTALEAZA.cmd`**.
+   - Se va deschide o fereastra simpla: alege cu mouse-ul **folderul jocului** (ex: `victory-bogdy`, `VODKA-RDNA`, `VODKA`, `Larp` sau `MiniXS`) si apasa **OK**.
+   - Installer-ul recunoaste singur varianta ta si copiaza automat fisierele corecte.
+3. **Porneste jocul normal** — totul este deja in limba romana!
+
+> **Folosesti VODKA sau VODKA-RDNA?** Daca pornesti din *VODKA Launcher*, intra o singura data in tab-ul **Mods** si verifica sa fie bifat **`gta6_ro.dll`**.
+
+---
+
+## Versiuni compatibile
+
+| Varianta de joc | Status |
+| :--- | :--- |
+| **[VIctory-Bogdy](https://github.com/ByBogdy/victory-bogdy)** *(v2.4+)* | Testat si confirmat live |
+| **[VODKA](https://github.com/skuza-oss/vodka)** | Testat si confirmat live |
+| **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** | Testat si confirmat live |
+| **LarpCity (`Larp`)** | Testat si confirmat live |
+| **MiniXS 2.2** | Testat si confirmat live |
+
+---
+
+## Intrebari frecvente (FAQ)
+
+- **Imi strica fisierele jocului sau scade FPS-ul?**
+  Nu. Modul nu modifica niciun fisier `.exe` sau `.rpf`, ruleaza 100% offline si nu afecteaza performanta.
+- **De ce nu au diacritice (ă, â, î, ș, ț) textele?**
+  Fonturile jocului nu contin aceste caractere si ar afisa patratele goale (`[]`) in locul lor. Folosind `a, i, s, t`, textele se citesc curat in toate meniurile si subtitrarile.
+- **Imi apar inca texte in engleza dupa instalare. Ce fac?**
+  1. Verifica sa fi selectat folderul principal unde se afla `victory-amd.exe` / `vodka.exe` (nu un subfolder gol).
+  2. La **VODKA / VODKA-RDNA**, verifica in **VODKA Launcher -> Mods** ca `gta6_ro.dll` este bifat.
+  3. La **LarpCity**, dezactiveaza optiunea *MFG Unlocker* din meniul `F10`.
+- **Cum sterg modul?**
+  Sterge `winmm.dll` (sau `mods\gta6_ro.dll`) si folderul `tr_yama` din folderul jocului.
+
+---
+
+<details>
+<summary><strong>Acoperire pe categorii (572.131 intrari)</strong></summary>
 
 | Fisier (`tr_yama/`) | Intrari | Continut |
 | :--- | :---: | :--- |
@@ -27,198 +64,43 @@ Mod de localizare integrala in limba romana pentru **Grand Theft Auto VI (PC)**,
 | `07_ped_dialogue.tsv` | **243.884** | Replici pietoni, trafic, bande si dispecerat politie |
 | **TOTAL** | **572.131** | **99,94% acoperire** *(restul sunt simboluri, numere si `@handles`)* |
 
-> **Versiune suportata a jocului:** `game_scarlett_master.exe` **v1.0.2.1** (Xbox Series). Daca executabilul are o semnatura diferita, mod-ul se dezactiveaza automat fara crash.
+</details>
 
----
+<details>
+<summary><strong>Instalare manuala, partajare salvari si verificare log (pentru avansati)</strong></summary>
 
-## Instalare rapida (Recomandat)
+### Instalare manuala per port
+- **VIctory-Bogdy:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` langa `victory-amd.exe` si `SDL3.dll`.
+- **VODKA / VODKA-RDNA:** copiaza `VODKA_si_VODKA-RDNA\mods\gta6_ro.dll` si `tr_yama\` in `mods\`.
+- **LarpCity:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` in `Larp\bin\`.
+- **MiniXS 2.2:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` langa `MiniXS.exe`.
 
-1. Descarca ultima arhiva `GTA6-RO-v*.zip` din sectiunea **Releases** si extrage-o intr-un folder temporar.
-2. Deschide PowerShell in folderul extras si ruleaza scriptul de instalare automata:
-
+### Instalare din PowerShell
 ```powershell
-# Detecteaza automat portul (VODKA, VODKA-RDNA, LarpCity, MiniXS sau VIctory-Bogdy):
-.\scripts\install.ps1 -TargetDir "D:\Games\VODKA-RDNA"
+.\scripts\install.ps1 -TargetDir "D:\Games\victory-bogdy"
 ```
 
-Sau specifica explicit varianta dorita:
-
-```powershell
-# Pentru VODKA (skuza-oss/vodka):
-.\scripts\install.ps1 -Variant VODKA -TargetDir "D:\Games\VODKA"
-
-# Pentru VODKA-RDNA (VGLALALA/vodka-rdna):
-.\scripts\install.ps1 -Variant VODKA-RDNA -TargetDir "D:\Games\VODKA-RDNA"
-
-# Pentru VIctory-Bogdy (ByBogdy/victory-bogdy - Experimental):
-.\scripts\install.ps1 -Variant VictoryBogdy -TargetDir "D:\Games\VIctory-Bogdy"
-```
-
-Daca rulezi `.\scripts\install.ps1` fara parametri (dublu click / terminal), scriptul iti va cere calea folderului si va instala automat fisierele corecte.
-
----
-
-## Instalare manuala pe fiecare varianta
-
-### 1. VODKA (`skuza-oss/vodka`)
-
-VODKA incarca automat modurile `.dll` din folderul **`mods\`** aflat langa `vodka.exe`:
-
-1. Copiaza **`gta6_ro.dll`** (din `VODKA_si_VODKA-RDNA\mods\`) si folderul **`tr_yama\`** in **`VODKA\mods\`**:
-
-```text
-VODKA/
-├── vodka.exe
-├── vodka-launcher.exe
-└── mods/
-    ├── gta6_ro.dll          <-- copiaza aici
-    └── tr_yama/             <-- copiaza aici
-        ├── tr_yama.ini
-        ├── 01_ui_prompts.tsv
-        ├── ...
-        └── 07_ped_dialogue.tsv
-```
-
-2. Deschide **VODKA Launcher** → tab-ul **Mods** si asigura-te ca `gta6_ro.dll` este bifat (activ).
-3. Porneste jocul cu **Play**.
-
----
-
-### 2. VODKA-RDNA (`VGLALALA/vodka-rdna`)
-
-VODKA-RDNA foloseste exact acelasi loader nativ `mods\` ca VODKA:
-
-1. Copiaza **`gta6_ro.dll`** (din `VODKA_si_VODKA-RDNA\mods\`) si folderul **`tr_yama\`** in **`VODKA-RDNA\mods\`**:
-
-```text
-VODKA-RDNA/
-├── vodka.exe
-├── vodka-launcher.exe
-└── mods/
-    ├── gta6_ro.dll          <-- copiaza aici
-    └── tr_yama/             <-- copiaza aici
-```
-
-2. Verifica in **VODKA Launcher** → **Mods** ca `gta6_ro.dll` este activ (sau porneste direct prin `play.ps1` / executabilul portabil).
-
----
-
-### 3. VIctory-Bogdy (`ByBogdy/victory-bogdy`) — *Suport Experimental*
-
-Spre deosebire de VODKA si LarpCity, runtime-ul VIctory-Bogdy nu foloseste loader-ul Larp `mods\`, ci ruleaza prin `victory-amd.exe` / `victory.exe` impreuna cu `SDL3.dll` (care incarca nativ `winmm.dll`):
-
-1. Copiaza **`winmm.dll`** (din `LarpCity_MiniXS_VictoryBogdy\`) si folderul **`tr_yama\`** in folderul principal langa **`victory-amd.exe`** si **`SDL3.dll`**:
-
-```text
-VIctory-Bogdy/
-├── victory-amd.exe
-├── SDL3.dll
-├── PLAY.cmd
-├── winmm.dll                <-- copiaza aici
-└── tr_yama/                 <-- copiaza aici
-```
-
-2. Porneste jocul prin launcher sau `PLAY.cmd` si verifica aparitia fisierului `tr_yama\tr_yama.log`.
-> **Nota:** Aceasta metoda pentru VIctory-Bogdy este marcata ca **experimentala**; raportati in **Issues** daca intalniti particularitati pe o anumita versiune a launcher-ului Bogdy.
-
----
-
-### 4. LarpCity (`Larp`) & MiniXS 2.2
-
-- **LarpCity:** copiaza `winmm.dll` (din `LarpCity_MiniXS_VictoryBogdy\`) si `tr_yama\` in **`Larp\bin\`**, langa `larp.exe` *(tine dezactivat MFG Unlocker din `F10` cand folosesti `winmm.dll` in `Larp\bin\`)*.
-- **MiniXS 2.2:** copiaza `winmm.dll` si `tr_yama\` langa **`MiniXS.exe`**.
-
----
-
-## Folosirea unei singure copii de traduceri si salvari intre porturi
-
-Daca ai instalate mai multe variante (de exemplu **VODKA**, **VODKA-RDNA** si **LarpCity**), nu este nevoie sa dublezi cei ~28 MB de traduceri si nici sa pierzi salvarile:
-
-### Partajare folder `tr_yama\` (fara dublare)
-
-- **Cu installer-ul:**
+### Partajarea unei singure copii de `tr_yama\` si salvari intre porturi
+- Cu installer-ul:
   ```powershell
-  .\scripts\install.ps1 -Variant VODKA-RDNA -TargetDir "D:\Games\VODKA-RDNA" -JunctionSource "D:\Games\VODKA\mods\tr_yama"
+  .\scripts\install.ps1 -Variant VODKA-RDNA -TargetDir "D:\Games\VODKA-RDNA" -JunctionSource "D:\Games\victory-bogdy\tr_yama"
   ```
-- **Sau prin variabila de mediu `GTA6_RO_DIR`:**
-  Daca setezi variabila `GTA6_RO_DIR=D:\Calea\Catre\tr_yama`, DLL-ul (`gta6_ro.dll` sau `winmm.dll`) va incarca traducerile direct de acolo in orice port.
+- Sau prin variabila de mediu `GTA6_RO_DIR=D:\Calea\Catre\tr_yama`.
+- Pentru a folosi aceleasi salvari intre porturi (dupa backup), leaga folderul `7952987A\saves` prin NTFS Junction:
+  ```cmd
+  mklink /J "D:\Games\VODKA\data\7952987A\saves" "D:\Games\Larp\data\7952987A\saves"
+  mklink /J "D:\Games\VODKA-RDNA\data\7952987A\saves" "D:\Games\Larp\data\7952987A\saves"
+  mklink /J "%LOCALAPPDATA%\VIctoryBogdy\data\7952987A\saves" "D:\Games\Larp\data\7952987A\saves"
+  ```
 
-### Sfat rapid pentru partajarea salvarilor (VODKA ↔ VODKA-RDNA ↔ LarpCity)
-
-Poti folosi acelasi folder de salvari (`data\`) intre variante fie setand **`LARP_DATA_DIR`** catre folderul principal de salvari (de exemplu `Larp\bin\data`), fie legand cu NTFS Junction in Command Prompt (dupa ce faci o copie de siguranta):
-
-```cmd
-mklink /J "D:\Games\VODKA\data" "D:\Games\Larp\bin\data"
-mklink /J "D:\Games\VODKA-RDNA\data" "D:\Games\Larp\bin\data"
-```
-
----
-
-## Verificare functionare
-
-Dupa prima pornire a jocului, deschide fisierul `tr_yama\tr_yama.log`. Instalarea este confirmata daca apar linii similare cu:
-
+### Verificare in log
+Dupa prima pornire a jocului, deschide `tr_yama\tr_yama.log`. Instalarea e activa cand apar:
 ```text
 [gta6-ro] hook installed | base=0x... size=0xb06d000 call_site=+0x3758453 trampoline=0x...
 [gta6-ro] active | dir=...\tr_yama | enabled=true | safe_font=true | files=7 | entries=572131 | dump_en=false | dump_banks=false
 [gta6-ro] first Romanian translation served (hash=6a1a3eea)
 ```
 
----
+> **Versiune suportata a jocului:** `game_scarlett_master.exe` **v1.0.2.1** (Xbox Series). Loader-ul Rust este bazat pe [emretascii/gta6-tr-yama](https://github.com/emretascii/gta6-tr-yama) (licenta MIT) si nu include fisiere ale jocului.
 
-## Configurare (`tr_yama/tr_yama.ini`)
-
-Poti configura mod-ul si din `tr_yama.ini` (sau `gta6_ro.ini`):
-
-| Setare | Valoare implicita | Descriere |
-| :--- | :---: | :--- |
-| `enabled` | `1` | Activeaza (`1`) sau dezactiveaza (`0`) traducerea fara a sterge fisierele. |
-| `safe_font` | `1` | Mentine maparea sigura pentru fonturile EFIGS ale jocului. |
-| `dump_banks` | `0` | Dezactivat implicit. |
-| `dump_en` | `0` | Dezactivat implicit pentru a evita scrieri inutile pe disk in joc. |
-| `log` | `1` | Scrie starea incarcarii in `tr_yama/tr_yama.log`. |
-
----
-
-## Dezinstalare
-
-Nu este modificat niciun fisier original al jocului. Poti dezinstala curat prin script:
-
-```powershell
-.\scripts\install.ps1 -TargetDir "D:\Games\VODKA-RDNA" -Uninstall
-```
-
-Sau manual stergand doar fisierele mod-ului:
-- **VODKA / VODKA-RDNA:** `mods\gta6_ro.dll` si `mods\tr_yama\`
-- **VIctory-Bogdy:** `winmm.dll` si `tr_yama\` de langa `victory-amd.exe`
-- **LarpCity / MiniXS:** `winmm.dll` si `tr_yama\`
-
----
-
-## Compilare din sursa si impachetare Release
-
-Proiectul nu are dependinte externe Cargo (`Cargo.toml`). Ai nevoie doar de Rust (`x86_64-pc-windows-msvc`):
-
-```powershell
-cargo test --release
-cargo build --release
-```
-
-DLL-ul rezultat este in `target\release\winmm.dll` (acelasi binar se foloseste redenumit ca `gta6_ro.dll` in `VODKA\mods\` si `VODKA-RDNA\mods\`).
-
-Pentru a genera arhiva de distributie `dist\GTA6-RO-v1.1.zip` cu `SHA256SUMS.txt`:
-
-```powershell
-.\scripts\package_release.ps1 -Version "v1.1"
-```
-
-### Nota Windows Defender
-
-Proxy-urile `winmm.dll` / modurile `.dll` care instaleaza un hook in memorie pot declansa uneori o alerta euristica (fals pozitiv) in Windows Defender. Codul sursa integral este public in `src/` pentru verificare si compilare locala. Daca Defender pune DLL-ul in carantina, adauga o exceptie punctuala doar pentru `winmm.dll` / `gta6_ro.dll`.
-
----
-
-## Credite si Licenta
-
-- Arhitectura proxy `winmm.dll` si hook-ul `fwTextDatabase::FindInBank`: [emretascii/gta6-tr-yama](https://github.com/emretascii/gta6-tr-yama) (**MIT License**).
-- Localizarea integrala in limba romana, validarile de integritate RAGE, installer-ul multi-varianta si pachetul de distributie: contributori **gta6-ro** (**MIT License**).
+</details>

@@ -38,6 +38,7 @@ Copy-Item -LiteralPath $DllSrc -Destination "$StageDir\VODKA_si_VODKA-RDNA\mods\
 Copy-Item -Path "$RepoRoot\tr_yama\[0-9][0-9]_*.tsv" -Destination "$StageDir\tr_yama\" -Force
 Copy-Item -LiteralPath "$RepoRoot\tr_yama\tr_yama.ini" -Destination "$StageDir\tr_yama\tr_yama.ini" -Force
 Copy-Item -LiteralPath "$RepoRoot\scripts\install.ps1" -Destination "$StageDir\scripts\install.ps1" -Force
+Copy-Item -LiteralPath "$RepoRoot\INSTALEAZA.cmd" -Destination "$StageDir\INSTALEAZA.cmd" -Force
 Copy-Item -LiteralPath "$RepoRoot\README.md" -Destination "$StageDir\README.md" -Force
 Copy-Item -LiteralPath "$RepoRoot\LICENSE" -Destination "$StageDir\LICENSE" -Force
 
