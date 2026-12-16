@@ -15,7 +15,9 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 1. **Dezarhiveaza** fisierul `GTA6-RO-v*.zip` descarcat (click dreapta pe el -> **Extract All...** / **Extrage tot**).
 2. Intra in folderul extras si da **dublu click** pe **`INSTALEAZA.cmd`**.
-   - Se va deschide o fereastra simpla: alege cu mouse-ul **folderul jocului** (ex: `victory-bogdy`, `VODKA-RDNA`, `VODKA`, `Larp` sau `MiniXS`) si apasa **OK**.
+   - Se va deschide o fereastra simpla: alege cu mouse-ul **folderul PORTULUI / launcher-ului** si apasa **OK**:
+     - **Alege corect:** `victory-bogdy`, `VODKA-RDNA`, `VODKA`, `Larp` sau `MiniXS` *(folderul in care se afla `victory-amd.exe`, `vodka.exe`, `larp.exe` sau `MiniXS.exe`)*.
+     - **NU alege:** folderul `Grand Theft Auto VI` cu fisierele brute ale jocului!
    - Installer-ul recunoaste singur varianta ta si copiaza automat fisierele corecte.
 3. **Porneste jocul normal** — totul este deja in limba romana!
 
