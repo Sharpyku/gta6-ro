@@ -6,7 +6,7 @@ Installer universal GTA VI - Traducere Offline in Limba Romana (gta6-ro).
 Instaleaza sau dezinstaleaza modul de localizare in romana fara modificarea fisierelor jocului:
 - VODKA (skuza-oss/vodka): mods\gta6_ro.dll + mods\tr_yama\
 - VODKA-RDNA (VGLALALA/vodka-rdna): mods\gta6_ro.dll + mods\tr_yama\
-- VIctory-Bogdy (ByBogdy/victory-bogdy - Experimental): winmm.dll + tr_yama\ langa victory-amd.exe
+- VIctory-Bogdy (ByBogdy/victory-bogdy - Recomandat #1): winmm.dll + tr_yama\ langa victory-amd.exe
 - LarpCity: winmm.dll + tr_yama\ in Larp\bin\
 - MiniXS: winmm.dll + tr_yama\ langa MiniXS.exe
 
