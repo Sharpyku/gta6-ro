@@ -86,7 +86,13 @@ function Resolve-TargetLayout {
         } elseif (Test-Path -LiteralPath (Join-Path $BaseDir "MiniXS.exe")) {
             $detected = "MiniXS"
         } else {
-            throw "Nu am putut detecta automat varianta in '$BaseDir'. Specifica explicit -Variant (VODKA, VODKA-RDNA, VictoryBogdy, LarpCity sau MiniXS)."
+            $isRawGame = (Test-Path -LiteralPath (Join-Path $BaseDir "AmericasLauncher.exe")) -or
+                         (Test-Path -LiteralPath (Join-Path $BaseDir "game\game_scarlett_master.exe")) -or
+                         (Test-Path -LiteralPath (Join-Path $BaseDir "game_scarlett_master.exe"))
+            if ($isRawGame) {
+                throw "Ai ales folderul cu fisierele jocului ('$BaseDir'), nu folderul portului! Alege folderul unde ai VODKA, VODKA-RDNA, victory-bogdy, Larp sau MiniXS."
+            }
+            throw "Nu am gasit niciun port (VODKA, VODKA-RDNA, victory-bogdy, Larp sau MiniXS) in '$BaseDir'."
         }
     }
 

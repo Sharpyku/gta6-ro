@@ -6,17 +6,17 @@ echo ========================================================
 echo   GTA VI in Limba Romana - Instalare cu 1 Click
 echo ========================================================
 echo.
-echo Se deschide fereastra de selectare a folderului...
-echo Alege folderul unde ai jocul (ex: VIctory-Bogdy, VODKA, VODKA-RDNA, Larp sau MiniXS).
+echo ATENTIE: Alege folderul PORTULUI (ex: victory-bogdy, VODKA-RDNA, VODKA, Larp sau MiniXS),
+echo NU folderul cu fisierele originale ale jocului (Grand Theft Auto VI).
 echo.
 
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
   "Add-Type -AssemblyName System.Windows.Forms; " ^
   "$dlg = New-Object System.Windows.Forms.FolderBrowserDialog; " ^
-  "$dlg.Description = 'Alege folderul principal al jocului (ex: D:\Games\victory-bogdy sau D:\Games\VODKA-RDNA)'; " ^
+  "$dlg.Description = 'Alege folderul PORTULUI (ex: victory-bogdy, VODKA-RDNA, VODKA, Larp, MiniXS) - NU Grand Theft Auto VI'; " ^
   "$dlg.ShowNewFolderButton = $false; " ^
   "if ($dlg.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) { Write-Host 'Instalare anulata.' -ForegroundColor Yellow; exit 1 }; " ^
-  "& '%~dp0scripts\install.ps1' -TargetDir $dlg.SelectedPath"
+  "try { & '%~dp0scripts\install.ps1' -TargetDir $dlg.SelectedPath } catch { Write-Host ''; Write-Host ('EROARE: ' + $_.Exception.Message) -ForegroundColor Red; exit 1 }"
 
 echo.
 pause
