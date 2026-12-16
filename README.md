@@ -1,3 +1,5 @@
+![GTA VI in Limba Romana](assets/banner.png)
+
 # GTA VI in Limba Romana (PC)
 
 Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572.131 de texte** (meniuri, harti, mesaje, misiuni, articole, subtitrari si replici), fara modificarea fisierelor originale ale jocului.
@@ -18,12 +20,15 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 1. **Dezarhiveaza** fisierul `GTA6-RO-v*.zip` descarcat (click dreapta pe el -> **Extract All...** / **Extrage tot**).
 2. Intra in folderul extras si da **dublu click** pe **`INSTALEAZA.cmd`**.
+   - *(Daca apare fereastra albastra **Windows protected your PC / SmartScreen**, apasa **More info** / **Mai multe informatii** -> **Run anyway** / **Ruleaza oricum**.)*
    - Se va deschide o fereastra simpla: alege cu mouse-ul **folderul PORTULUI / launcher-ului** si apasa **OK**:
      - **Alege corect:** `victory-bogdy`, `VODKA-RDNA`, `VODKA`, `Larp` sau `MiniXS` *(folderul in care se afla `victory-amd.exe`, `vodka.exe`, `larp.exe` sau `MiniXS.exe`)*.
      - **NU alege:** folderul `Grand Theft Auto VI` cu fisierele brute ale jocului!
    - Installer-ul recunoaste singur varianta ta si copiaza automat fisierele corecte.
 3. **Porneste jocul normal** — totul este deja in limba romana!
 
+> **Ai deja o versiune mai veche instalata?** Pentru **actualizare (update)**, descarca noua arhiva si ruleaza din nou **`INSTALEAZA.cmd`** — fisierele de traducere se actualizeaza automat, fara sa iti atinga salvarile.
+>
 > **Folosesti VODKA sau VODKA-RDNA?** Daca pornesti din *VODKA Launcher*, intra o singura data in tab-ul **Mods** si verifica sa fie bifat **`gta6_ro.dll`**.
 
 ---
@@ -33,8 +38,8 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 | Varianta de joc | Recomandare & Status |
 | :--- | :--- |
 | **VIctory-Bogdy** *(v2.4+)* | **Recomandat #1** — cel mai stabil si fluid *(testat live)* |
-| **[VODKA](https://github.com/skuza-oss/vodka)** | Testat si confirmat live |
-| **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** | Testat si confirmat live |
+| **[VODKA](https://github.com/skuza-oss/vodka)** *(v0.7.6+)* | Testat si confirmat live |
+| **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** *(v1.4+)* | Testat si confirmat live |
 | **LarpCity (`Larp`)** | Testat si confirmat live |
 | **MiniXS 2.2** | Testat si confirmat live |
 
