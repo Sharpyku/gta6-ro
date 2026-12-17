@@ -20,7 +20,7 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 2. Intra in folderul extras si da **dublu click** pe **`INSTALEAZA.cmd`**.
    - *(Daca apare fereastra albastra **Windows protected your PC / SmartScreen**, apasa **More info** / **Mai multe informatii** -> **Run anyway** / **Ruleaza oricum**.)*
    - Se va deschide o fereastra simpla: alege cu mouse-ul **folderul PORTULUI / launcher-ului** si apasa **OK**:
-     - **Alege corect:** `victory-bogdy`, `VODKA-RDNA`, `VODKA`, `Larp` sau `MiniXS` *(folderul in care se afla `victory-amd.exe`, `vodka.exe`, `larp.exe` sau `MiniXS.exe`)*.
+     - **Alege corect:** `victory-bogdy`, `VODKA-RDNA`, `VODKA`, `clancy-larp`, `Larp` sau `MiniXS` *(folderul in care se afla `victory-amd.exe`, `vodka.exe`, `Clancy Launcher.exe`, `larp.exe` sau `MiniXS.exe`)*.
      - **NU alege:** folderul `Grand Theft Auto VI` cu fisierele brute ale jocului!
    - Installer-ul recunoaste singur varianta ta si copiaza automat fisierele corecte.
 3. **Porneste jocul normal** — totul este deja in limba romana!
@@ -35,13 +35,13 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 | Varianta de joc | Recomandare & Status |
 | :--- | :--- |
-| **VIctory-Bogdy** *(v2.4+)* | **Recomandat #1** — cel mai stabil si fluid *(testat live)* |
-| **[VODKA](https://github.com/skuza-oss/vodka)** *(v0.7.6+)* | Testat si confirmat live |
+| **VIctory-Bogdy** *(v2.4+)* | **Recomandat #1** — cel mai stabil si fluid *(pachet gata de jucat cu RO inclus: **[gta6-victory-bogdy-ro](https://github.com/cipriansimion2584-cmyk/gta6-victory-bogdy-ro)**)* |
+| **[VODKA](https://github.com/skuza-oss/vodka)** *(v0.7.7+)* | Testat si confirmat live |
 | **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** *(v1.4+)* | Testat si confirmat live |
-| **LarpCity (`Larp`)** | Testat si confirmat live |
+| **[Clancy / LarpCity](https://github.com/ka1qux/clancy-larp)** *(v1.9.7+)* | Testat si confirmat live |
 | **MiniXS 2.2** | Testat si confirmat live |
 
-> **Nu ai inca un port instalat?** Poti folosi **[VODKA](https://github.com/skuza-oss/vodka)** sau **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)**, apoi instalezi traducerea in 1 click cu `INSTALEAZA.cmd`.
+> **Vrei un pachet complet plug & play (fara configurare separata)?** Descarca **[VIctory Bogdy V2.4 + GTA VI in Romana](https://github.com/cipriansimion2584-cmyk/gta6-victory-bogdy-ro/releases/latest)**. Statisticile si progresul porturilor pot fi urmarite pe **[PortWatch VI](https://portwatch-vi.xyz/)**.
 
 ---
 
@@ -82,7 +82,7 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 ### Instalare manuala per port
 - **VIctory-Bogdy:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` langa `victory-amd.exe` si `SDL3.dll`.
 - **VODKA / VODKA-RDNA:** copiaza `VODKA_si_VODKA-RDNA\mods\gta6_ro.dll` si `tr_yama\` in `mods\`.
-- **LarpCity:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` in `Larp\bin\`.
+- **LarpCity / Clancy:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` in `bin\` (la Clancy) sau `Larp\bin\` (la LarpCity).
 - **MiniXS 2.2:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` langa `MiniXS.exe`.
 
 ### Instalare din PowerShell

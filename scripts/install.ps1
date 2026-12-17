@@ -7,7 +7,7 @@ Instaleaza sau dezinstaleaza modul de localizare in romana fara modificarea fisi
 - VODKA (skuza-oss/vodka): mods\gta6_ro.dll + mods\tr_yama\
 - VODKA-RDNA (VGLALALA/vodka-rdna): mods\gta6_ro.dll + mods\tr_yama\
 - VIctory-Bogdy (Recomandat #1): winmm.dll + tr_yama\ langa victory-amd.exe / victory.exe
-- LarpCity: winmm.dll + tr_yama\ in Larp\bin\
+- LarpCity / Clancy (ka1qux/clancy-larp): winmm.dll + tr_yama\ in bin\ (sau Larp\bin\)
 - MiniXS: winmm.dll + tr_yama\ langa MiniXS.exe
 
 .EXAMPLE
@@ -19,7 +19,7 @@ Instaleaza sau dezinstaleaza modul de localizare in romana fara modificarea fisi
 #>
 [CmdletBinding(SupportsShouldProcess = $true)]
 param(
-    [ValidateSet("Auto", "VODKA", "VODKA-RDNA", "VictoryBogdy", "LarpCity", "MiniXS")]
+    [ValidateSet("Auto", "VODKA", "VODKA-RDNA", "VictoryBogdy", "Clancy", "LarpCity", "MiniXS")]
     [string]$Variant = "Auto",
 
     [string]$TargetDir = "",
@@ -81,6 +81,8 @@ function Resolve-TargetLayout {
             }
         } elseif ((Test-Path -LiteralPath (Join-Path $BaseDir "victory-amd.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "victory.exe"))) {
             $detected = "VictoryBogdy"
+        } elseif ((Test-Path -LiteralPath (Join-Path $BaseDir "Clancy Launcher.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "bin\clancy.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "clancy.exe"))) {
+            $detected = "Clancy"
         } elseif ((Test-Path -LiteralPath (Join-Path $BaseDir "larp.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "bin\larp.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "Larp\bin\larp.exe"))) {
             $detected = "LarpCity"
         } elseif (Test-Path -LiteralPath (Join-Path $BaseDir "MiniXS.exe")) {
@@ -90,9 +92,9 @@ function Resolve-TargetLayout {
                          (Test-Path -LiteralPath (Join-Path $BaseDir "game\game_scarlett_master.exe")) -or
                          (Test-Path -LiteralPath (Join-Path $BaseDir "game_scarlett_master.exe"))
             if ($isRawGame) {
-                throw "Ai ales folderul cu fisierele jocului ('$BaseDir'), nu folderul portului! Alege folderul unde ai VODKA, VODKA-RDNA, victory-bogdy, Larp sau MiniXS."
+                throw "Ai ales folderul cu fisierele jocului ('$BaseDir'), nu folderul portului! Alege folderul unde ai VODKA, VODKA-RDNA, victory-bogdy, Clancy, Larp sau MiniXS."
             }
-            throw "Nu am gasit niciun port (VODKA, VODKA-RDNA, victory-bogdy, Larp sau MiniXS) in '$BaseDir'."
+            throw "Nu am gasit niciun port (VODKA, VODKA-RDNA, victory-bogdy, Clancy, Larp sau MiniXS) in '$BaseDir'."
         }
     }
 
@@ -106,6 +108,21 @@ function Resolve-TargetLayout {
                 DllName    = "gta6_ro.dll"
                 TrDestDir  = (Join-Path $modsDir "tr_yama")
                 Note       = "Deschide VODKA Launcher -> tab-ul Mods si verifica ca gta6_ro.dll este activ."
+            }
+        }
+        "Clancy" {
+            $binDir = if (Test-Path -LiteralPath (Join-Path $BaseDir "bin\clancy.exe")) {
+                Join-Path $BaseDir "bin"
+            } else {
+                $BaseDir
+            }
+            return [PSCustomObject]@{
+                Variant    = $detected
+                DllMode    = "proxy"
+                DllDestDir = $binDir
+                DllName    = "winmm.dll"
+                TrDestDir  = (Join-Path $binDir "tr_yama")
+                Note       = "Porneste jocul din Clancy Launcher.exe / Clancy.cmd."
             }
         }
         "LarpCity" {
