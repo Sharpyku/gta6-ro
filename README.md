@@ -1,5 +1,3 @@
-![GTA VI in Limba Romana](assets/banner.png)
-
 # GTA VI in Limba Romana (PC)
 
 Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572.131 de texte** (meniuri, harti, mesaje, misiuni, articole, subtitrari si replici), fara modificarea fisierelor originale ale jocului.
