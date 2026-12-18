@@ -1,6 +1,6 @@
 # GTA VI Romana (fara diacritice) - UI
 df900063	Livrare aici.
-9a680043	Loc de somn
+9a680043	Loc de pescuit somn
 99500083	Intalneste-te cu Lucia la locatie ~BLIP_STYLE_PARTNER_TOGETHER~
 a588008f	Gulf St
 3bf8009c	Densitate umiditate
@@ -82,7 +82,7 @@ e62006df	Bar VIP
 c1a80723	Masca de gaze
 e660072f	Ceasuri rare gasite
 d6900738	Poligon Politisti si Hoti
-3be00754	Vanzare la intermediar
+3be00754	Intermediar
 08b00718	Nu pot, sunt ocupat
 07a80752	Complet
 741807b9	@worst_of_four
@@ -105,7 +105,7 @@ e3a00975	Lampa circulara
 7e2809aa	@Bimbulon
 a67009b2	Adidasi de lux
 02f809e1	Casa Guardia
-fa3009f0	~BLIP_STYLE_WANTED_STAR_HEAT~ Urmarire
+fa3009f0	~BLIP_STYLE_WANTED_STAR_HEAT~ Nivel de urmarire
 4070099a	Urca in ~COLOR_MISSION_SIDE~~1~~s~
 af8809c7	[♪ trupa canta ♪]
 3f5809a5	Jefuieste magazinul
@@ -133,7 +133,7 @@ c4900bc4	Jefuieste ~o~dulapul~s~
 2fa00c65	Macca
 a8780c71	@flamdingo
 79100c5f	F3
-5a400c48	~1b~ Vinde bijuterii (Plin)
+5a400c48	~1b~ Vinde bijuterii (Maxim)
 fbe00c56	Bunurile furate pot fi lasate acum la garajul tau ~BLIP_STYLE_GARAGE~ pentru ridicare, dar Yasmani va lua o parte mai mare.
 7e000c2a	Sobolan
 3d080cd2	Mesa lui Raina
@@ -144,7 +144,7 @@ e8780cb6	The Jack of Hearts
 de880d56	Victor's Autocare
 e9700d66	Raceway Garage
 44780d42	Aceste vehicule apartin ~b~Vice Vinyl ~BLIP_STYLE_STORE_MOD_CAR_VINYL~~b~ si nu pot fi furate.
-4a500d1c	Deschis pentru Lucia
+4a500d1c	Deschide pentru Lucia
 96080dce	Infractiune raportata ~1~
 54280daf	@Angstipan
 84a80d87	Vice Civic Center
@@ -154,12 +154,12 @@ a7780dde	DriveShaft Youga
 17580da7	Cod seif: 1282
 fd400ddb	Big Joe's Auto Glow
 f1c00dff	Coboara de pe scuter
-39b80dda	Bibani cu piept rosu
+39b80dda	Biban cu urechi rosii
 ead80e5b	@discerningadventuress
 b2e80e62	@Hurry.W8t
 5e380e08	Militar ~case_lower~din~case_end~ 1990
 32c00e3a	Vinde inelul Vangelico
-6f580e6f	~b~Sfat:~b~ Cand conduci o barca, apasa rapid de doua ori ~INPUT_VEH_EXIT~ ca sa lasi timona si sa mentii cursul.
+6f580e6f	~b~Sfat:~b~ Cand conduci o barca, apasa rapid de doua ori ~INPUT_VEH_EXIT~ ca sa lasi timona si sa mentii directia.
 aff80e9d	@MeMe718
 f1e00eca	@hoodrathoe
 4f700ef1	Mare
@@ -174,7 +174,7 @@ c1480f65	Australian
 38c00f30	Tasty Temaki
 0f200f71	Jolly Poke
 82a80f05	Navitrak
-f1080f00	Tine apasat si elibereaza ~INPUT_SHOW_SWITCH_CHARACTER~, apoi apasa ~INPUT_SCRIPT_RUP~ ca sa te intalnesti din nou cu partenerul tau.
+f1080f00	Tine apasat si elibereaza ~INPUT_SHOW_SWITCH_CHARACTER~, apoi apasa ~INPUT_SCRIPT_RUP~ ca sa te regrupezi cu partenerul tau.
 38a80f98	Implicit
 f6600fd8	@FreedomTattoo
 a3180fcc	Receptionist
@@ -187,8 +187,8 @@ f3b01042	Ferma Walker
 e1f81046	Dur, dar corect.
 e5981006	Magazin de electronice
 55d010c6	@ManicMule
-63d810d1	Fitness & Fizic
-50d010fc	Tomás
+63d810d1	Fitness si fizic
+50d010fc	Tomas
 bde010d8	Vice City Real Estate
 111810e9	[imita focuri de arma]
 ce98114e	@6inchsub6
@@ -200,12 +200,12 @@ f6c8110f	ianuarie
 cf2011cd	Beaumont Ave
 046811f1	@saras_unisex_salon
 2aa01198	Reynolds Kit Car
-c3b811cf	Progres poveste
+c3b811cf	Finalizare poveste
 ecd811bf	Arma dreapta
-bb101197	(~1$~) Foarte mare
+bb101197	(~1$~) Foarte ridicat
 d2281244	PIN
-c1d0124e	Ucideri cu pusca
-d2c0120f	Nivel de forta crescut
+c1d0124e	Victime cu pusca
+d2c0120f	Forta a crescut
 0b701215	Key Lento Mini-Mart
 3d401255	Terminalul VCIA
 24381258	A meritat...
@@ -257,7 +257,7 @@ c3881591	Nu
 12f81654	@Dee_OnDaTrack41
 96301634	Avarice Petroleum
 60881609	Ambrosia Raceway Park
-22381647	Gaseste arma recompensa
+22381647	Gaseste arma-recompensa
 84c0162a	Livrarile lui Pete
 b4201621	In asteptare...
 2a601615	Parcheaza in spatiul marcat ~BLIP_STYLE_PARKING_SPOT~ si coboara din vehicul ca sa il pastrezi temporar.
@@ -274,7 +274,7 @@ bd001708	@NicoleSellin
 1b501757	Tinuta salvata 2
 92001717	Emailul meu
 b7581777	Unde e Andy?
-e40817f4	Recunoasterea hainelor a fost stearsa
+e40817f4	Recunoastere haine eliminata
 4b1817af	Participa la petrecerea de lansare
 224817ef	Lu, ce se intampla?
 cc2817f5	Tractiuni la helcometru
@@ -287,7 +287,7 @@ bf481852	Lasa jos
 90f8189e	Bata Buntosaurus
 ddf818b0	Dre'Quan
 02b018e2	Iesire
-e76018ee	[sticlele zangane]
+e76018ee	[sticle zanganind]
 574018be	Tyrone
 1f2018e7	Etajul 11
 1f5018c9	Egreta mare
@@ -300,13 +300,13 @@ b25819d2	@mullah_mullah33
 74f8199b	XTWN
 8e9819d1	Profilul meu
 379019dc	Señorita Co.
-ec0819f2	Fata rosie de rusine
+ec0819f2	Fata imbujorata
 48b01986	Magazin non-stop
 a59819b0	Livreaza vanatul
 d2281996	Pelican brun estic mutant
-42081a61	Dulapul de arme al Luciei
+42081a61	Dulapul de arme al lui Lucia
 a7d81a24	Super Friki Inc.
-d6601a77	Comportamentul tau recent a afectat relatia cu partenerul tau ~BLIP_EMOJI_RELATIONSHIP_FROSTY~ Da-i putin timp si incearca din nou.
+d6601a77	Comportamentul tau recent a afectat relatia cu partenerul tau ~BLIP_EMOJI_RELATIONSHIP_FROSTY~ Da-i timp si incearca din nou.
 bef01a94	Arme
 d3681a86	@rheeqrake_xo
 40f01ab7	@People4animals
@@ -317,12 +317,12 @@ a3c81ae8	Mall-uri si piete
 62a81b50	'92 Mammoth Patriot
 cc181b78	Abonament sala Y Hotel
 e6001b17	Cascadorul necunoscut
-df501b51	Gata, sistemele mele de aparare sunt ACTIVE acum! Nu te mai apropii tu de buncarul meu. Da' tot treci pe aici sa-mi testezi draciile. Am niste $ pregatiti pentru tine ~BLIP_EMOJI_WINK~
+df501b51	Gata, apararea e pe POZITIE! Nu te mai apropii de buncarul meu. Dar treci pe aici sa-mi testezi marfa oricum. Am niste $ care te asteapta ~BLIP_EMOJI_WINK~
 11a81bed	Maibatsu Boomazoom
 db881bc0	Lopata
 3b901beb	Bucla lunga
 36001be2	Gata.
-ef181ba6	Ai deblocat autocolante noi pentru parbriz la anumite vehicule in Whisler Motorsport ~BLIP_STYLE_STORE_MOD_CAR_RACE~
+ef181ba6	Ai deblocat autocolante noi de parbriz pentru vehiculele selectate la Whisler Motorsport ~BLIP_STYLE_STORE_MOD_CAR_RACE~
 27a01bf3	Tot ma mai cauta? Am lipici la femei, ce sa fac ~BLIP_EMOJI_CRY~
 17401bc8	Tur cu barca
 56301bd8	Proba de urcare pe deal
@@ -340,11 +340,11 @@ c4881ce8	Exploreaza Leonida
 f1b81c8b	Era si timpul
 7a001ce0	Fridge 442 - Crosstown
 e4c81c84	Carcasa Capri Sound
-c6801c8e	[maimuta tipa]
+c6801c8e	[maimuta scoate sunete]
 90381ce2	[bufnituri]
 05681ce7	Relatie
 b3781cb1	Camera de securitate activa
-b7381ccd	Asteapta-ti ~o~insotitorul~s~
+b7381ccd	Asteapta-ti ~o~partenerul~s~
 0c181d5c	Cassie
 6a201dce	Delights~n~CABARET
 c6881dd7	Schimba fila
@@ -383,7 +383,7 @@ c70020bf	Ma intrec cu ei.
 2330208f	[planset de bebelus]
 a54820ea	Barul Básica Living
 963020f2	Iese la polish
-07782097	Dormi
+07782097	Somn
 23a820a3	Etajul 29
 50b0215a	Platforma
 dea02113	Momeala de mlastina Akulus
@@ -419,7 +419,7 @@ d13824e0	@TravelsWithStacey
 e08024af	Moneymaker W-10
 05d824f0	Camara Key Lento
 dd5024b4	Comision
-75d824f2	Centru, 5th St.
+75d824f2	Centru, Str. 5
 f370254b	Bottcher 020
 93a0256d	Souvenir City
 84d82573	Poftim, combinatorilooooor
@@ -440,7 +440,7 @@ e680268a	@SantiDale
 9c3026d3	Gasca canadiana
 b840268a	Abonament Dynamix Fitness
 51002680	Terenul de golf Leaf Links
-376826a1	Intalneste-te cu Raul
+376826a1	Intalneste-l pe Raul
 91502735	Cumpara o naluca de pescuit
 35382772	Suna-ma.
 09a8275a	[bipait constant]
@@ -450,13 +450,13 @@ b8a8279a	@TheDawgInMe
 42302781	@JusticeReed870
 1ed027ba	Admiral Dr - A
 be602783	Demario Richardson
-5e5027b5	Culege planta de iarba
+5e5027b5	Culege planta de canabis
 ae3827b4	Returneaza comoara
 1f302784	~BLIP_EMOJI_RELATIONSHIP_LOCKED_04_ANIMATED~ Hot Together (4/4)
 f60827c7	Aplicatia Galerie
 f2082835	Back Country Radio
 a6782868	Ia
-f698283f	Bunuri furate din operatiune
+f698283f	Bunuri furate in operatiune
 dcc8283f	Arma secundara
 89602855	Covgari
 961028be	Ochelari
@@ -470,15 +470,15 @@ a1d02887	@DebbieBrian55
 e6782964	Rialto Cswy - B
 2e60294f	Thompson Ave - L
 65c8292a	Regim cardio
-2b58294b	Niveluri Cautat de 1 stea evitate
+2b58294b	Niveluri de urmarire de 1 stea evitate
 2f582907	Arte martiale Phoenix
 b2c02973	Off-Road
-96582961	Panou publicitar Comitatul Mariana
+96582961	Panou publicitar Mariana County
 8af029d9	Malena
 aa8029a6	Salonul de tatuaje Black Spot
 47b8299c	F10
 cd4029a8	Tequesta Park In
-d70829b9	Oriola de livada
+d70829b9	Grangur de livada
 62802a66	Echilibrat
 da182a2e	Presedintele Blunt
 de282a3a	Experienta de navigare
@@ -1444,15 +1444,15 @@ df787f2f	@Im2RandyBaby
 a1b87f29	~BLIP_PICKER_JASON~ Toata munitia (~1$~)
 0aa07f43	Stadionul Courtland Park
 52407f53	Buck Creek Country Store
-12607f07	Tine apasat ~INPUT_SCRIPT_LT~ si ~INPUT_SCRIPT_RT~ ca sa ridici gantera kettlebell prin balans, apoi da-le drumul in punctul maxim ca sa o cobori.
+12607f07	Tine apasat ~INPUT_SCRIPT_LT~ si ~INPUT_SCRIPT_RT~ ca sa balansezi bila kettlebell, apoi elibereaza in punctul maxim ca sa o cobori.
 d0387f90	Stick & Poke
 90a87f89	@innocent_gyal
-b9587f95	Centrul de vizitatori Mount Kalaga
+b9587f95	Centrul de vizitatori de pe Muntele Kalaga
 ce487f95	Patrundere prin efractie
 0920804c	Rampant Stallion
 63b8805a	'61 Sirius Sungrazer
 f4c8802e	Se instaleaza
-17788058	Statie de incarcare vehicule electrice
+17788058	Incarcator vehicule electrice
 0448800a	Incalzire arma
 36a88076	Neutralizeaza toate ~e~tintele~s~
 2ba88075	Antisocial ~BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE~
@@ -1462,15 +1462,15 @@ ec508094	Golful Leonida
 493880f9	One Eyed Willie's
 f2a880ae	NUMPAD 8
 89308092	Big Shots
-bb7080d9	Nu mai poti cara bani lichizi. Vor fi mai in siguranta in contul tau BuckMe, printr-un bancomat ~BLIP_AMBIENT_ATM~
+bb7080d9	Nu mai poti transporta bani lichizi. Vor fi mai in siguranta in contul tau BuckMe, prin orice bancomat ~BLIP_AMBIENT_ATM~
 b0388175	Iubita
 c900811b	E AROMATERAPIE.
 8df8815e	Hei.
-8fb8811b	Adu rahatul ala la rulota mea si arunca-l in ascunzatoare ~BLIP_EMOJI_ROCK_HAND~
+8fb8811b	Adu marfa la rulota mea si las-o in ascunzatoare ~BLIP_EMOJI_ROCK_HAND~
 25508122	NUMPAD /
 f7c08128	Uragan
 3ec08179	Slushsquatch
-abe08134	Armele lungi sunt mutate in portbagaj ~BLIP_STYLE_PERSONAL_VEHICLE~ dupa ce mori intr-o zona populata.
+abe08134	Armele lungi sunt mutate in portbagaj ~BLIP_STYLE_PERSONAL_VEHICLE~ daca mori intr-o zona populata.
 e8d881cd	@BethDaOve
 234881b8	Waxman Island
 db6881bd	Adler Creek
@@ -1478,7 +1478,7 @@ db6881bd	Adler Creek
 920881d5	Drug Mule KZ-59
 592881d1	Aici
 22388181	[bufnituri, trosnet]
-45e081eb	Statie de incarcare vehicule electrice
+45e081eb	Incarcator vehicule electrice
 c5908276	East Royale St
 70608242	@brad.not_chad3
 85b08213	Shack Attack W-14
@@ -1488,17 +1488,17 @@ db588205	Selecteaza pistolul
 ab288294	Distanta parcursa
 d1f882e5	Sage
 0440829e	xo.
-403082b0	Te sun eu inapoi.
-a75082d4	Balansari cu kettlebell (40lbs)
-a38882f0	Unde ai disparut?
+403082b0	Te sun eu.
+a75082d4	Balansari cu kettlebell (18 kg)
+a38882f0	Unde ai plecat?
 224882c7	Extraterestru - Incepator
-5e60837c	Ascunzatoarea bikerilor
-7f288318	Apasa ~INPUT_MELEE_BLOCK~ chiar cand Bush e pe cale sa atace ca sa-l parezi, apoi apasa ~INPUT_MELEE_ATTACK~ ca sa contraataci.
+5e60837c	Ascunzatoarea motociclistilor
+7f288318	Apasa ~INPUT_MELEE_BLOCK~ cand Bush se pregateste sa atace pentru a-l para, apoi apasa ~INPUT_MELEE_ATTACK~ pentru a contraataca.
 df108349	Sofer Sahara
-7928834d	Yo, pe unde ai umblat? Am nevoie de acest Bravado Banshee. E in showroom la Sunrise Premium Autos, langa El Joven Boulevard in Southside. Crezi ca poti sa-l saltezi? ~BLIP_EMOJI_PRAYING~
+7928834d	Hei, pe unde ai umblat? Am nevoie de acest Bravado Banshee. E in showroom la Sunrise Premium Autos, langa Bulevardul El Joven in Southside. Crezi ca poti sa-l salti? ~BLIP_EMOJI_PRAYING~
 4d808342	Trebuie sa fie azi.
 b1388379	Nu stiu. Poate.
-44f0833e	Barul exterior Albany Hotel
+44f0833e	Barul exterior al Hotelului Albany
 f3608310	Endzone - Washington Beach
 fb988362	Mancare mexicana proaspata
 4ae083c9	Powerstation Rd
@@ -1796,7 +1796,7 @@ cac09aed	@TNnguyen
 22c09ae7	Ofiterul Cummings
 06389a90	Gestioneaza armele
 31e09aeb	San4San
-76b09aad	Te iubesc, iubire.
+76b09aad	Te iubesc, pui.
 4a689aef	Jeleuri FLAM
 09a89abc	Pollo Diablo - Millport
 52f89b7a	Futi, Te Casatoresti, Omori
@@ -1825,7 +1825,7 @@ a2d09ceb	Barul Riverbank Waterside
 5c989df7	Mediu
 3da09da7	Esecuri la nivel Cautat de 5 stele
 99b89df4	Mersi de ajutor
-22a89dbd	Tine apasat ~INPUT_ATTACK|PromptId=CTX_BACK,Gutter~ ca sa tragi undita inapoi
+22a89dbd	Tine apasat ~INPUT_ATTACK|PromptId=CTX_BACK,Gutter~ pentru a trage undita inapoi
 2ef89e46	Sanchez
 28289e3d	+1 Loc de parcare liber
 c3d09e49	@sincerlyabitch
@@ -2059,7 +2059,7 @@ a2a0b173	@DoctaFudge
 1bf0b128	Aimie
 9790b123	Vice Pass
 ec80b179	Super. Astept.
-e8e0b13d	[dispozitivul face clic]
+e8e0b13d	[dispozitivul face click]
 5d08b18f	@ThisNDat
 8538b1eb	Principal
 f058b1d7	Armas Imprenta
@@ -2090,12 +2090,12 @@ c2f8b35c	Rata mutanta
 c968b3dc	Etajul 7
 5870b3bb	Oceanariul Vice City
 2f50b3be	Foloseste aplicatia ~b~Scooter Bros~b~ ~BLIP_APP_VEHICLE_MANAGEMENT~ ca sa iti tractezi si sa iti repari vehiculul.
-cfa0b43a	Musculos
+cfa0b43a	Definit
 7f48b470	Vehicule furate
 3a28b428	Al 18-lea
 e068b475	~1~ mesaj nou
 1718b42c	[pisici mieunand]
-f0f8b439	Timp de referinta batut
+f0f8b439	Timp de referinta depasit
 b6d8b405	Pregateste-te de plecare
 6fc8b4ca	@ScaredShit!
 5f50b4fe	Rogue Alpha DRX
@@ -2103,12 +2103,12 @@ b6d8b405	Pregateste-te de plecare
 7d70b532	@Tuckers
 4f90b50d	Granforma Zorrusso
 c9f0b579	Locatia jafului
-aff0b55e	Zi-mi!
+aff0b55e	Anunta-ma!
 eb48b5ca	Cadence
-3648b5de	Supraponderal musculos
+3648b5de	Musculos supraponderal
 bcd8b5eb	Coupe-uri
 2a78b587	O sa dau lovitura la magazinul asta.
-e858b5e3	membrii echipei
+e858b5e3	membrii gastii
 d618b5e4	Animal descoperit
 20d8b5db	Curiozitati atemporale
 9180b5f5	4.5 - 11.5 kg
@@ -2209,7 +2209,7 @@ e638bee5	De altadata
 caa8bf39	Ochelari fantezie
 38a8bf23	Pistolar
 d340bf37	Han parasit
-8bf8bf7a	Mare de apa dulce
+8bf8bf7a	Peste mare de apa dulce
 5e40bfcc	Cursa de un tur
 1858bfae	Banca Sinfrontera
 3fa0bf9b	Ajusteaza
@@ -2234,7 +2234,7 @@ aee0c133	Brazzaville Bar
 bd20c15d	Rusty Anchor?
 3318c129	Distribuie
 2340c15d	Xero Gas - Rockridge
-8048c137	Bret nu cumpara carcase stricate ~BLIP_HUNTING_QUALITY_1~
+8048c137	Bret nu va cumpara carcase distruse ~BLIP_HUNTING_QUALITY_1~
 fe58c1aa	NE 19th St
 f090c1dd	Barnacle Ln
 eb98c182	@QueerJoshbosh
@@ -2243,7 +2243,7 @@ d828c250	@VisitLeonidaOfficial
 e370c22d	Cheltuit pe haine
 cfe8c212	Depozit vehicule ridicate
 be80c26a	BF Bandito
-f3b0c239	Reparatie chiuveta
+f3b0c239	Reparatii chiuveta
 9ee0c21a	Geanta
 4750c2dc	Ponturi de jaf finalizate
 87f8c287	Versant
@@ -2593,7 +2593,7 @@ b2e0e00e	Incaltaminte
 40e8e0e7	Jefuitor
 ab98e0da	Pay 'n' Spray
 f418e0b2	Chuck's Tackle & Shot
-5800e08f	Odihneste-te
+5800e08f	Odihna
 af28e16d	@TrentTroop9012
 8488e130	@mike.charleston309
 b078e11d	@ozziscookin
@@ -2958,47 +2958,47 @@ f660ff21	Pasajul Tequesta
 5308ffd7	Vehicul militar
 08a0ff98	@droning_on
 d080ff97	Ferma Walker
-b9b8ffd0	Statie de incarcare pentru vehicule electrice
-e5d8ffd8	Ai deblocat un model nou de tatuaj cu pescuit, disponibil la orice salon ~BLIP_STYLE_STORE_TATTOO~
-1ea9000a	esti retardat?
+b9b8ffd0	Incarcator vehicule electrice
+e5d8ffd8	Ai deblocat un model nou de tatuaj de pescar, disponibil la orice salon ~BLIP_STYLE_STORE_TATTOO~
+1ea9000a	esti batut in cap?
 4c690072	Cont curent
-d6910071	[pasarea croncane]
+d6910071	[pasarea croncanind]
 428100c5	Camion
 fd4900a9	Adept al Pamantului Gol
 74e900d6	Ascot Paragon
-b1b900a9	[sticla se sparge]
+b1b900a9	[sticla spargandu-se]
 780900fe	Scapa de politie ~BLIP_WANTED_STAR~ ascunzandu-te sau iesind din zona lor de cautare.
 2a890094	Necunoscut
 395900d7	Batjocoreste
 3f710121	@taco_nut_96
 02310156	S-a facut!!
-e6190139	sper ca esti ok iubire te purtai ciudat ~BLIP_EMOJI_FACE_HEARTS~ poti sa-mi iei romul.. salty squid. din spatele tejghelei de la 3 sheets XOXO
+e6190139	sper ca esti ok iubire, te purtai ciudat ~BLIP_EMOJI_FACE_HEARTS~ poti sa-mi iei romul Salty Squid din spatele tejghelei de la 3 Sheets? XOXO
 b7710128	A distribuit o imagine
 c9790135	Benzinaria Emilio's Auto Center
 13990103	Tine apasat si elibereaza ~INPUT_VEH_OPEN_VEHICLE_MENU~ ca sa accesezi radioul si comenzile vehiculului.
 42010164	Nu stiu...
 7f990184	@jjuanshlong
 7ae10192	Docuri
-7cb101bd	[respiratie salbatica]
+7cb101bd	[respiratie animalica]
 94f901cc	Barul de la piscina La Villette
 165901f7	Urs negru american
 59090277	Centrul de Arte Vice City
 f161024b	Cursor dreapta
 65a10264	Depozitat
-20d90212	Statie de incarcare pentru vehicule electrice
+20d90212	Incarcator vehicule electrice
 f3390297	Si eu la fel
 68e902f7	Am gasit altul.
 255902d0	Propulsie
 dab90288	Inchirieri auto Status (Stockyard)
-685902bd	[ventilatorul se sparge]
+685902bd	[ventilator zdrobit]
 54b90294	Shrimp & Save
 986902a5	Carene
 45990315	Ridgway
 e1b9032c	@HoleSunner69
 7fc1035e	@SadieSopp
-8fc90318	Niciunul
+8fc90318	Niciuna
 8af10312	Ai abandonat avionul.
-6de90305	[focul vuieste]
+6de90305	[vuiet de flacari]
 b8f10371	Big Pine Est
 f00903b1	Mitch
 7f4103cd	Politisti K9
@@ -3010,13 +3010,13 @@ df91041c	@BigBuud434
 62310471	Capitolul final
 8b690454	Bun venit in AudaCity!
 9851042d	Inchirieri barci Island Dreams
-3b89045f	A fost furat vreodata?
+3b89045f	A fost furata vreodata?
 468904bc	@douglasss
 0cf904e2	@gus_henson
 bb3104ea	Coduri
 a73904ed	Complexul M7
 954104c9	Cafeneaua Black Bear
-28c904a4	Ia cumparaturile din portbagaj ~BLIP_STYLE_PERSONAL_VEHICLE~ si adu-le inauntru.
+28c904a4	Ia cumparaturile din portbagajul tau ~BLIP_STYLE_PERSONAL_VEHICLE~ si adu-le inauntru.
 a46904cb	Etajul 56
 3c910496	Aligator american adult
 b0990525	Restaurante fast-food
@@ -3162,11 +3162,11 @@ b3390e91	Build ~1~
 deb90ebd	Schutzen-ul lui DWNPLY
 96390eb9	Cursa drag Mud Club
 f2110e8b	Apasa ~INPUT_QUICK_SWAP_WEAPON~ in timp ce tintesti ca sa schimbi pe alta arma fara sa deschizi arsenalul.~n~~n~~b~Sfat:~b~ Daca ramai fara munitie, sa schimbi arma poate fi mai rapid decat sa reincarci.
-ec310ebe	Curatat si lasat
+ec310ebe	Curatat si coborat
 93d90ed3	Mersi, Giorgio. Asa fac
 40e10ece	Weazel News
 44510ebc	Teatrul de conformare
-a8010eb9	Politistii te vor identifica mai repede cand ai o arma la vedere ~BLIP_STYLE_HEAT_WEAPON~ Arunc-o sau ascunde-o ca sa reduci suspiciunea.
+a8010eb9	Politistii te vor identifica mai repede cand porti o arma la vedere ~BLIP_STYLE_HEAT_WEAPON~ Ascunde-o sau renunta la ea ca sa reduci suspiciunea.
 ff310f37	Remorca
 c1790f1d	Infernus '96 al lui Giorgio
 41790f3f	Joaca Zombie Range
@@ -3178,7 +3178,7 @@ c1790f1d	Infernus '96 al lui Giorgio
 f9210fb0	@yeaaaabuddy
 d0c10fa2	Kenton cumpara meteoriti ~BLIP_STYLE_COLLECTIBLE_METEORITE~
 f9a10fbb	Serviciul auto Y Hotel
-82490ff2	Frontier Golf - 9 cupe
+82490ff2	Frontier Golf - 9 gauri
 03b11071	Masca salvata
 dc21104d	@samantha_martin_ty
 46091045	Camo Caddy
@@ -3186,7 +3186,7 @@ dc21104d	@samantha_martin_ty
 ebf1104f	Motocicleta sport ~BLIP_STYLE_STORE_MOD_BKE_RACE~
 cb191050	pupici.
 56091020	Brutaria lui Marianne
-05911067	Scz sunt pe drum
+05911067	Scuze, sunt pe drum
 02a91053	Extensii de picioare
 9f511054	Se salveaza
 726110d1	Berserker Sanchez
@@ -3195,7 +3195,7 @@ c84110fe	Jetoane
 f08110ea	Roti
 c8d110dc	STAKS~n~~n~IAN HARRIS~n~OCEAN BEACH~n~VEDETA
 9b2910f7	Etajul 18
-2039115e	Genti cu prada confiscate recuperate
+2039115e	Genti cu prada recuperate de la politie
 18391108	Spargem magazinul asta.
 71611173	Seif
 eff91128	Kingpin Bowling
@@ -3214,16 +3214,16 @@ c43111e3	E prea mult.
 1d0911a5	Crab de piatra de Leonida
 99391236	Comitatul Kelly
 4ca11212	Cheltuiti pe fast-food
-2de9122e	Plateste taxa de intrare ca sa deblochezi Dronele Top Fun ~BLIP_STYLE_ACT_RACING_DRONE~ in aceasta locatie.
+2de9122e	Plateste taxa de participare ca sa deblochezi Dronele Top Fun ~BLIP_STYLE_ACT_RACING_DRONE~ in aceasta locatie.
 20791264	stai, ce?
-45991241	nu mai adauga necunoscuti
+45991241	nu mai adauga straini
 51111213	Ai primit un pachet.
 2249126c	The Busty Spanker?
 29b912d2	@Wilburluvsboobs
 40e912ab	@JennBear728
 e1d112a6	Zugravii Keyline
 7f8912a6	Iiiooi ihuertt
-9ff112c1	Odihneste-te si recupereaza-te
+9ff112c1	Odihna si recuperare
 30f9130c	@CletusBirnsen00
 c5411328	Gaterul Stone Hills
 15c91306	~BLIP_EMOJI_TEMPERAMENT_04~ Profesionist
@@ -3546,7 +3546,7 @@ c2493035	Pauza
 d6393062	Phyllis
 88f93037	@Dr.Rubio
 e8493038	Panos Plaza
-c0313074	Apasa ~INPUT_REVEAL_HUD~ ca sa-ti verifici banii cash si soldul BuckMe si foloseste aplicatia ~BLIP_APP_PAYMENT~ ca sa-i trimiti bani Lorenei.
+c0313074	Apasa ~INPUT_REVEAL_HUD~ ca sa-ti verifici numerarul si soldul BuckMe si foloseste aplicatia ~BLIP_APP_PAYMENT~ ca sa-i trimiti bani Lorenei.
 81d1304c	Apasa ~INPUT_OPEN_WHEEL_MENU~ ca sa inchizi echipamentul
 2e21307c	Rottweiler
 a3713096	Independence Boomazoom
@@ -3648,7 +3648,7 @@ dca137c0	Da, s-a facut
 748137f5	Cowboy
 18f137bf	ABC
 8aa137ae	Hoteluri
-873937b6	Magazinele Ammu-Nation accepta doar bani cash ~BLIP_STYLE_CASH_TYPE_POCKET~ pentru cumparaturi mici.
+873937b6	Magazinele Ammu-Nation accepta doar numerar ~BLIP_STYLE_CASH_TYPE_POCKET~ pentru cumparaturi mici.
 d409387b	~BLIP_STYLE_HEAT_WEAPON~ Arma la vedere
 0e39385e	Annis Venturas BLVD Elegy si Garajul Caledonia Boulevard ~BLIP_STYLE_GARAGE~ sunt acum ale tale ca parte din ~b~GTA+~b~.
 c36138fb	Elicopter de politie
@@ -3714,7 +3714,7 @@ d2f13e62	LA COSTA
 bac93e31	Parcare B1
 2be13e0f	Bea
 64a93efe	Admiral Dr
-bf513eb9	Cheltuiti pe parasute
+bf513eb9	Cheltuit pe parasute
 2a013ec9	Abonament la sala Aichi
 9c293eb5	Jaluzele
 cbe13ecd	FARA SUNET
@@ -3729,7 +3729,7 @@ cd913f21	Pachet cu vopsea
 bbe13fca	Amaneteaza un cartonas de colectie
 44f13fa4	~BLIP_AMBIENT_WEAPON|COLOR_COLLECTIBLE_UNIQUE~ Variante unice de arme
 21b14035	Vapid Montagne Pickup
-aae14045	Am baut.
+aae14045	Am baut
 80f94026	Vice City
 420940e5	@IE_GLOCN
 af4140e5	@sighboys
@@ -3745,7 +3745,7 @@ fce14110	Tur cu trenul
 3129414d	Edin 99 Dollar Store
 86514167	Post de radio
 81d9414a	Putem conta pe Cal pentru asta?
-c791411e	Detinut
+c791411e	Detinuta
 3c614139	Masina rosie
 275941c4	@TridentsReach_ViceCity
 767941fe	Geografii ale gunoiului
@@ -3775,7 +3775,7 @@ abb9431b	Servicii Transfer Deseuri Sud
 599943ca	Dragut
 c1e143b8	Esti la zi!
 746143c9	Narcotice
-1d214386	Poti sa tii apasat ~INPUT_SHOW_SWITCH_CHARACTER~ ca sa-l chemi pe ~1~ ca intarire daca ai de gand sa jefuiesti acest loc.
+1d214386	Poti sa tii apasat ~INPUT_SHOW_SWITCH_CHARACTER~ ca sa il chemi pe ~1~ ca intarire daca ai de gand sa jefuiesti acest loc.
 c5b94479	Ascunde interfata
 2cd14432	Cadouri Sea Swell
 51194415	Punct de control ratat (+~1~s)
@@ -3924,7 +3924,7 @@ dba94f50	Bullion Gauntlet
 83c14f7b	Linie anonima de ponturi
 95494f9e	Sarpe coral estic
 3ab14fcd	Garajul lui Janjak
-0a014fc0	baieti!!! Manuel a murit ~BLIP_EMOJI_SAD~ din cauza unui rahat cu Guardia ~BLIP_EMOJI_SWEARING~~BLIP_EMOJI_SWEARING~
+0a014fc0	baieti!!! Manuel a murit ~BLIP_EMOJI_SAD~ din cauza unor mizerii cu Guardia ~BLIP_EMOJI_SWEARING~~BLIP_EMOJI_SWEARING~
 98c14fe3	Statie de incarcare vehicule electrice
 15e14f9b	Cafea salbatica A-Roamer
 3d694ff2	Mistret salbatic Snapmatic
@@ -3943,23 +3943,23 @@ a049511c	Aligator de mlastina unic
 79d1513c	Regim de forta
 c1415108	Cursa punct la punct
 65c9510c	Magazinul ¡Superprecios!
-cf215106	Daca politia iti poate recunoaste vehiculul, incearca o revopsire rapida sau fa rost de alta masina.~n~~n~~b~Sfat:~b~ Service-urile Pay 'n' Spray ~BLIP_STYLE_STORE_PAYNSPRAY~ s-ar putea sa nu accepte unele vehicule, in functie de trackerul instalat.
+cf215106	Daca politia iti poate recunoaste vehiculul, incearca o revopsire rapida sau cauta alta masina.~n~~n~~b~Sfat:~b~ Service-urile Pay 'n' Spray ~BLIP_STYLE_STORE_PAYNSPRAY~ s-ar putea sa nu accepte unele vehicule, in functie de trackerul instalat.
 b2895138	E trafic. Aproape am ajuns.
 48a95112	Taraba cu arahide fierte
 0b81511f	Benzinaria 247 - Belville
 9dd95182	Sunset Dr
 bae151ed	Cool Dog
 330951d1	Delicatesele cubaneze ale lui Toni
-94e9518e	Incarci jocul salvat?
+94e9518e	Incarci salvarea?
 4b2951f1	EZ Bar
-6a0951b8	Tine apasat ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ sau ~INPUT_ATTACK|PromptId=CTX_AIM,Gutter~ si tinteste in jur pana localizezi un semnal
+6a0951b8	Tine apasat ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ sau ~INPUT_ATTACK|PromptId=CTX_AIM,Gutter~ si cauta pana localizezi un semnal
 36995247	Service Rd
-8281523b	Bijuterii vandute prin intermediar
+8281523b	Bijuterii plasate
 ab11520a	~BLIP_AMBIENT_WARDROBE~ Garderoba
 d819521b	Fura
 564952bb	Gaseste drogurile pierdute
 3b1152db	Trebuia sa fug.
-ebf152eb	Rating de strada
+ebf152eb	Reputatie stradala
 bd1152f5	Foloseste ~INPUT_GAME_MENU_TAB_RIGHT~ ca sa selectezi Contacte
 2bc95358	@KikiHaha
 04f9535b	Parcare VCIA Gator
@@ -3980,7 +3980,7 @@ a001538a	Am reUSiTTT!!!?! ~BLIP_EMOJI_DROOL~~BLIP_EMOJI_THUMBS_UP~
 32615483	cadru
 fb0954f8	~BLIP_STYLE_ACTIVITY_GOLF~ Minigolf
 e86154c8	Mamba GT-ul lui Wyman
-9c2154ed	hei iubi, doar intrebam ce se mai aude cu sticla aia ~BLIP_EMOJI_FACE_KISS~ XOXO
+9c2154ed	hei iubi, doar te intrebam de sticla aia ~BLIP_EMOJI_FACE_KISS~ XOXO
 3d5954a4	[urale]
 2cc154c0	Fiecare saritura acrobatica are o provocare unica. Verifica sectiunea ~b~Explorare~b~ a hartii din meniul Pauza ~INPUT_FRONTEND_PAUSE~ pentru mai multe informatii.
 9989554b	Muckspreader Bandito
@@ -4258,66 +4258,66 @@ d7f96e71	[scartait sinistru]
 b3a16e35	Electronice En-Gros Gadget Jim
 b9696e72	Ferruccio Tucci - Capri
 b1696e56	ESTI O ANTICHITATE
-edc16e40	Asistenta la banda
-fb296e8e	Inel cu diamant (Cu partenerul)
+edc16e40	Asistenta banda
+fb296e8e	Inel cu diamant (Cu partener)
 6f316ec1	Asa, baiete.
 10f16ea3	Mami
 14616ef7	Parteneri in crima
 8fa16ec8	Apartamentele Archipelago
-19296edf	Apasa ~INPUT_SHOP_BUY~ ca sa incepi sa rasfoiesti hainele.
+19296edf	Apasa ~INPUT_SHOP_BUY~ ca sa rasfoiesti hainele.
 db816e9f	Pornit
-d2016eed	Impins pentru umeri
+d2016eed	Presa pentru umeri
 0be96f52	José Luis
 83316f53	@Andre_Howell
-13b16f3f	Jafuri din case de marcat
+13b16f3f	Jafuri case de marcat
 30416f12	Personalizeaza
 26d96f23	Marcaj
 a0296fab	3B
 1f596fd5	Windsor Drop ~BLIP_EMOJI_MONEY~
 3de16ff3	Gelateria Ice City
-c9216f81	Gaita de tufis
+c9216f81	Gaita albastra
 3b11704e	Camioane
-4bc17016	Arme mapate pe corp
+4bc17016	Arme atasate pe corp
 705170e1	Pixel Art
 2a59709e	Tidal Ave
 f891709b	@pigfarm
 9a21708c	Vapid Lowline
-c74170e0	Zombix luate
-858970b5	Lucia (telefonul Yolandei)
+c74170e0	Zombix consumat
+858970b5	Lucia (telefon Yolanda)
 e4b970ea	Hog House
 0c5970e0	Compass Marine
 05197088	Zbor
 f4a170bc	Nivel 1
 f3317174	@bigmextex
-74097121	Da-mi tot petrolul tau
+74097121	Da-mi tot uleiul tau
 8e6971d3	015A
 76d171dd	Paraseste ~o~zonele~s~
 10697239	@Cum_town_McBrown
 1e917239	@Craziitech
 51997235	@blindbackbobby
 69b9722d	Complexul Kingfishers
-95d1720a	Garajul Persistence Road
-a4f1724d	Permisie de zi
-7eb17244	Pilonul de antena de pe Key Lento
+95d1720a	Garajul din Persistence Road
+a4f1724d	Permisie de o zi
+7eb17244	Turnul de antena Key Lento
 d191726a	Uliu cu umeri rosii
 c5617284	Capitolul final
 141172e1	Bae-Luxe a murit.
-bf31729a	~BLIP_EMOJI_HEART~~BLIP_EMOJI_HEART~~BLIP_EMOJI_HEART~ Iti multumesc din suflet.
-371972a8	Marcator
+bf31729a	~BLIP_EMOJI_HEART~~BLIP_EMOJI_HEART~~BLIP_EMOJI_HEART~ Iti multumesc mult.
+371972a8	Marcaj
 e60972c1	Difuzor Drive-Thru
-76897281	Descuie ~o~seiful~s~
+76897281	Deschide ~o~seiful~s~
 d7c1737f	Bar de sucuri
-35297367	Ce iti datorez.
+35297367	Ce-ti datorez.
 684973d2	@PAWNandGUN
 31f173f0	Podul Port VC
 fbc97407	@crazyNscared111
-50617411	Inamici ucisi
-24417471	Urca in ~o~~1~~s~
+50617411	Inamici eliminati
+24417471	Intra in ~o~~1~~s~
 f569740f	El Encanto
 21f1741f	Cladire dubioasa
 55f1747b	Nava spion abandonata
 60397469	Duminica
-9709746d	[oblonul se deschide]
+9709746d	[se deschide oblonul]
 17197418	Fara cheie
 f2797454	Drive-Thru
 a77974d5	~BLIP_PICKER_JASON~ Toata munitia (Plin)
@@ -4461,13 +4461,13 @@ cc817ffa	~BLIP_AMBIENT_BED~ Somn si recuperare
 2229807d	Vezi in aplicatie
 a0e98027	@KillingItTyler
 6eb9802e	@Muscle4Money
-fe218030	Pastreaza-o decent
+fe218030	Pastreaza un limbaj decent
 3c998016	Nu degeaba.
 82a98071	PUTERE
 d7118077	Targ de vechituri Port Gellhorn
-38b9802c	Auto rulate Lewis
+38b9802c	Masini rulate Lewis
 9e218075	Lizzy's Glizzies
-c729806a	Pasajul de est Lummox County
+c729806a	Pasaj East Lummox County
 cb29801d	Deblocheaza
 f0e1808c	Total castigat
 a53180f1	Noapte buna, Lu :)
@@ -4480,7 +4480,7 @@ aa818094	Iesi din ~o~~1~~s~
 9c39812b	American
 9b31817a	@Gloria82Cats
 b729814a	Atentie, mi-e foame
-ba79815a	Lol, da-i dracului
+ba79815a	Lol, da-i in colo
 89a18130	Bancomat
 15998120	AXA 2 Stanga
 c4f1813a	Sold maxim atins
@@ -4492,7 +4492,7 @@ d0818144	Ocupa-te de ~o~multime~s~
 874981f1	Candyman Scorcher
 840981f4	Schimba pe Lucia
 54b181ac	Intoarce-te la ~o~Jason~s~
-166181c5	[bilele se ciocnesc]
+166181c5	[bilele se lovesc]
 4ca98241	~COLOR_METER_FILL_VEHICLE_LOW~Motor distrus~s~ ~BLIP_STYLE_VEH_STAT_ENG_BROKEN~
 1581821b	Esecuri la nivel de Cautat 2 stele
 9ac98235	Prinde un peste mai mare
@@ -4502,8 +4502,8 @@ ffd1822b	CAPITOLUL VI~n~SAPTAMANA TORTURII
 d6918248	100% atins! Treaba buna!
 2d198204	Marcaj misiune: Brian
 eb298297	Bifta
-f92182ec	in decor district a fost un mic show in seara asta ~BLIP_EMOJI_DEVIL_RED~
-c46982ae	[aplauda]
+f92182ec	Decor District a avut un mic show diseara ~BLIP_EMOJI_DEVIL_RED~
+c46982ae	[aplauze]
 4c618288	Ridica
 36118290	Odihna
 3e798340	Cursa cu mai multe tururi
@@ -4513,7 +4513,7 @@ c5018313	Coboara trenul de aterizare
 075183d8	Wetman Bay
 f1e183e3	Western Zombie Bobber
 182983ea	Benefactor Schafter S
-f2b1839b	Sper doar ca esti bine, iubire ~BLIP_EMOJI_HEART~
+f2b1839b	Sper doar ca esti bine, pui ~BLIP_EMOJI_HEART~
 c41983a5	Turul fermei
 cac983de	Suveniruri Shoreline
 7d1183c4	Heiii vreau sa ma apuc de actorie. Crezi ca ma poti face vedeta?? ~BLIP_EMOJI_MISCHIEVOUS~
@@ -4524,11 +4524,11 @@ d9d18435	@LogieBlan097
 abb1846d	@FreshNudesDaily
 3821846f	Urca in ~o~avion~s~
 0c0984ca	Shorebeach Rd - A
-c74184f3	Masina Hot Rod ~BLIP_STYLE_STORE_MOD_CAR_HOTROD~
+c74184f3	Hot Rod ~BLIP_STYLE_STORE_MOD_CAR_HOTROD~
 b59984cf	Arme
-cc6184d4	Narcotice vandute la intermediar
+cc6184d4	Narcotice plasate
 11b184b3	Mattia
-e3b184f3	Team building
+e3b184f3	Team Building
 93198485	Tantaroba
 bf0184f9	Laboratorul La Perle
 31598487	CONTACT VIZUAL PIERDUT
@@ -4537,11 +4537,11 @@ bf0184f9	Laboratorul La Perle
 a3198535	Sandblasted Cliffhanger
 dbf98548	Reteaua de droguri a insotitorilor de zbor
 93318502	Hotel
-0b3984ce	Cari multi bani la tine. Tine-i mai in siguranta punandu-i deoparte acasa ~BLIP_STYLE_SAFEHOUSE~
-ccd18527	Urca in ~COLOR_PERSONAL~masina~s~ ta
+0b3984ce	Ai multi bani la tine. Depoziteaza-i acasa ca sa fie in siguranta ~BLIP_STYLE_SAFEHOUSE~
+ccd18527	Urca in ~COLOR_PERSONAL~masina personala~s~
 47298596	~COLOR_COMPANION~~1~~s~ activ
-135985f9	SEARA FETELOR~n~Pachetul complet
-9fa185bf	B.A.M~n~NEBUNIE AMERICANA IN CURTE~n~~n~CATEGORIA SEMIGREA
+135985f9	SEARA FETELOR~n~Pachetul Complet
+9fa185bf	B.A.M~n~BACKYARD AMERICAN MANIA~n~~n~CATEGORIA SEMIGREA
 dd7985ed	[amandoi expira]
 45898591	Airgator
 e98985fd	Cod boxa de depozitare: 61484
@@ -4557,33 +4557,33 @@ bb5986a1	Vice City Flamingos
 350986b3	Ascunzatoare
 f89186c3	~BLIP_EMOJI_TEMPERAMENT_IRREDEEMABLE~ Irecuperabil
 f08986f7	Hog Stars
-7d7986ef	Calea ferata Saputka River Nord
+7d7986ef	Calea ferata Saputka River de Nord
 53798778	Joe Laurino
 5129872d	King of Swing Youga
-ee798702	Niciun vehicul personal curent
-ca61870e	Apartamentele VC Heights
-ce81873b	Sincer, chiar sunt surprins.
+ee798702	Niciun vehicul personal activ
+ca61870e	Apartamente VC Heights
+ce81873b	Sincer, sunt surprins.
 903987e0	Lance
-eaa187b3	O noua varianta unica de arma ~b~Ultimate Edition~b~ ~BLIP_STYLE_PICKUP_WEAP_COLLECT~ este disponibila in orice dulap de arme Ammu-Nation.
+eaa187b3	O noua varianta de arma unica ~b~Ultimate Edition~b~ ~BLIP_STYLE_PICKUP_WEAP_COLLECT~ este disponibila la orice rastel Ammu-Nation.
 c79987f5	Minimarketul lui Hugo
 178187cc	Lift
 f4b987bd	Coboara de pe barca
 a1718877	Bautura alcoolica
 7f91884b	Seara eleganta
 f8198862	Brutaria Torreri
-1631881c	Pleaca LOL baga-mi-as
+1631881c	Pleaca LOL dracu
 6d518877	Sparky, Jason, Lucia
 eca98834	~BLIP_EMOJI_HEART~ Multumesc pentru tot.
 4b2988a5	Casa de papusi
 c60988af	Pusca tactica
 50c188ec	Vireaza la dreapta
-4c4188c8	[tipa ascutit]
+4c4188c8	[chitait]
 444188b1	Cacadu cu creasta galbena
 6cd98932	Interdimensional Youga
 5939892c	@jenniferdoesit
 56798970	Curse de drone
 54b189a5	@ImSoberXD
-f86189e0	Shotgun custom
+f86189e0	Shotgun personalizat
 98118985	Te rugam sa incerci din nou.
 6f3189e2	Joaca
 77d989f1	 Reumple ~1~ (~2$~)
@@ -4723,11 +4723,11 @@ bf099600	@FlowerPower_67
 b5319619	Varan de Nil
 cea9961a	Iarba fumata
 b0b99634	Chirurgie plastica H. R.
-cbc19636	[bipait, usa se descuie]
+cbc19636	[sunet de bip, usa se descuie]
 af019646	Centrala electrica Nord
 c491966e	Dodo
 b37996bd	Gradina zoologica Wildland
-28399685	~1~ (Conduce catre intermediar ~2~)
+28399685	~1~ (Conduci catre intermediar ~2~)
 bc8196f6	Casa de credite rapide
 79e996de	Apartamentele Nauticus
 abb196be	Fara griji.
@@ -4784,7 +4784,7 @@ c4699a55	Tine apasat ~INPUT_SHOW_SWITCH_CHARACTER~ ca sa-l inviti pe Jason la ac
 f0799ac2	Alte sarcini finalizate
 36019a91	Detinut
 00a99ad8	Emailul meu
-56919abd	Ce faci
+56919abd	Ce mai zici
 b7519b45	Drifter Elegy
 a4d99b7d	Raiden
 e5419b21	@GloballsHang
@@ -4798,7 +4798,7 @@ e5f19b6b	Derwent Towers
 a2f99bc1	@BenDubby
 18799b99	@WowMan1000
 a3a99bce	Du-te-n pula mea.
-19919b8d	Politist rau
+19919b8d	Politist corupt
 2e319b8b	Tine apasat ~INPUT_AIM~ si roteste incet ~INPUTGROUP_MINIGAME_FISHING_RSTICK_ALL~ ca sa atragi pestele. Apasa ~INPUT_ATTACK~ cand simti ca musca.
 13919c74	WSK Real Estate
 ba699c70	Santier
@@ -4867,17 +4867,17 @@ f8e9a12b	Reseteaza vehiculul
 dc29a165	Callus - Capri
 2ee1a132	~b~Sfat:~b~ Poti pastra si accesa arme suplimentare in portbagajul vehiculului tau personal ~BLIP_STYLE_PERSONAL_VEHICLE~
 0a19a19f	Partener
-8571a1eb	Intalnire la fracturare
-f2b1a1fa	Arma indreptata spre stanga
+8571a1eb	Intalnire Fracking
+f2b1a1fa	Arma spre stanga
 7581a190	Pasarela Washington Beach
-1a01a182	Ruinat
+1a01a182	Distrus
 0fa1a214	Northbrook Dr - D
 30a1a25d	Pierderi
 bc09a269	Colecteaza chiria de la Mandy
 e289a252	Sigur.
 c771a226	Cinematic
 f1e1a233	Oprit
-3699a2e1	Pasajul Balsero Central
+3699a2e1	Pasajul Central Balsero
 7f09a289	~b~Codul seifului~b~ este uneori pastrat in locatie sau stiut de personal. Concentreaza-te ~INPUT_SPECIAL_ABILITY~ ca sa vezi ce angajati l-ar putea sti.
 8611a2eb	Apasa ~INPUT_SELECT_NEXT_WHEEL~ ca sa revii la armele si echipamentul tau
 8401a372	Om de stiinta
@@ -4900,7 +4900,7 @@ fb29a417	Semnalizatoare
 47e1a4b8	Ne vedem atunci
 e671a4a3	Gata cand esti si tu
 6b59a4e8	[zanganit]
-d9c1a4ee	[armare arma]
+d9c1a4ee	[armare]
 9309a504	GILF Windsor
 4bf9a509	C. S. Shipping Co.
 97e1a505	~BLIP_STYLE_CASH_TYPE_POCKET~ Bani in buzunar
@@ -5079,7 +5079,7 @@ a6c1b45c	Reglam conturile.
 d9a9b57c	Reparatie minora (~1$~)
 a879b546	Kolt & Associates
 bc19b55f	Xero Deli - Millport
-a971b578	Atelierele Pay 'n' Spray nu deservesc momentan vehiculele cu ~b~trackere avansate ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~
+a971b578	Atelierele Pay 'n' Spray nu accepta momentan vehicule cu ~b~trackere avansate ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~
 40f9b5f8	@Jimmikneeeeeee
 22f9b5d6	@L0uBac0n
 3059b583	Emerald River
@@ -5113,26 +5113,26 @@ cdf1b78c	Croaziera in port
 cc39b78f	[muget]
 81e9b7fd	LUN
 e791b84c	Emerald Springs
-7ec1b806	Naiba, nici macar un pa? ~BLIP_EMOJI_GRINNING~ Ne auzim mai tarziu atunci!
+7ec1b806	La naiba, niciun ramas bun? ~BLIP_EMOJI_GRINNING~ Ne vedem mai tarziu atunci!
 e409b818	Piton birmanez
 c001b8c1	Liliana
 e781b894	@CarltonEvans
-12d9b8c6	Valoare pierduta din geanta cu prada
+12d9b8c6	Valoare pierduta din geanta cu bani
 7591b8ff	Cazinoul Vice City
 c321b8bc	Munca din greu
-0ca9b8c6	Jaf impreuna
-a6d9b8e2	ASALT
-1689b8da	Sold cont scazut
+0ca9b8c6	Jaf in echipa
+a6d9b8e2	AGRESIUNE
+1689b8da	Sold insuficient
 bda9b892	Ajusteaza distanta (~1~m)
 a071b96c	Red Queen Dubsta
 4e11b979	@HankHanson
 f5e9b960	Maibatsu Mule
 3b31b96d	Iguana axantica albastra
-c559b930	Muscle
+c559b930	Musculatura
 c6e1b959	Biliard - Kowaachobee
 3311b915	Delicios
 4a51b933	Ok.
-3419b961	Dansatorii accepta doar numerar. Scoate bani de la un bancomat ~BLIP_AMBIENT_ATM~ ca sa platesti pentru servicii.
+3419b961	Dansatoarele accepta doar numerar. Retrage bani de la un bancomat ~BLIP_AMBIENT_ATM~ pentru a plati serviciile.
 9779b9ff	@soccersucca
 62f9b9f8	Lifta
 bc01b9ef	Scuter
@@ -5463,7 +5463,7 @@ bfd9d708	@bellybells
 7d31d733	@shawtyluv
 dcd1d702	Poti cara si accesa pana la doua arme secundare si doua arme lungi din echipamentul tau ~INPUT_OPEN_WHEEL_MENU~
 28e1d712	Lasa cumparaturile
-f499d70e	~BLIP_EMOJI_INTIMACY_ACTION_01_STATIC~ Dormi
+f499d70e	~BLIP_EMOJI_INTIMACY_ACTION_01_STATIC~ Odihna
 e1d9d7c3	Acid Youga
 6ec1d7e3	Musculos masiv
 93d9d7ea	@BigBaller225
@@ -5560,7 +5560,7 @@ ba29df9a	@CirqueDeCuisine
 7b91df81	Big Shot Baller-STD
 9009dfc6	Fa bani
 bcd1dfe6	Hanson Aviation Inc
-0119dfbc	Statie de incarcare pentru vehicule electrice
+0119dfbc	Incarcator vehicule electrice
 ab69dfc1	Calea ferata Kelly River Est
 2bd1dfa4	Nu
 4351dfe0	Snook comun
@@ -5587,7 +5587,7 @@ abd9e189	Gura raului Kalaga
 c189e231	'88 Comet
 b581e240	@lizards4lyf
 5ef9e222	Accelereaza ~1b~
-50a1e22d	Laborator de meth Farm Fix
+50a1e22d	Laborator de metamfetamina Farm Fix
 b4e9e27d	Ceasurile Lumii
 e079e220	Status Auto Imports
 2491e22d	Terminalul Draper Island
@@ -5618,7 +5618,7 @@ bcd9e455	Jefuieste seiful
 2f99e48c	Unisex
 3ed9e4c1	South Vice Ave
 31d9e4e0	Levi
-f141e4e0	~b~Dirt Merchants~b~ ofera configuratii exclusive ca sa-ti modifici si sa-ti tunezi motocicletele pentru off-road ~BLIP_STYLE_STORE_MOD_BKE_OFFRD~
+f141e4e0	~b~Dirt Merchants~b~ ofera configuratii exclusive pentru a modifica si tuna motociclete de off-road ~BLIP_STYLE_STORE_MOD_BKE_OFFRD~
 f199e487	Fabrica
 d689e4bc	NINE1NINE~n~VICE CITY
 c159e49d	Suntem pe drum.
@@ -5630,7 +5630,7 @@ d2c9e4e8	Rasarit printre palmieri
 6939e5d6	West Buckley Dr
 ba39e5c0	Garzi
 9701e5dc	Manevrabilitate off-road
-5b21e5bb	Jur pe inima mea
+5b21e5bb	Jur pe rosu
 f9f9e5a5	Toate
 a409e5c2	Ulei de corp
 2f71e611	Atonga Alaalatoa
@@ -5648,12 +5648,12 @@ ff79e6ec	Cap de afis
 1df9e6d8	SHIFT DREAPTA
 6499e757	@BirdWatcher000
 6dd1e766	Alatura-te initierii Cellerica
-0131e77d	Cred ca o sa conduc singur pana acasa, sper sa ajung cu bine ~BLIP_EMOJI_EXPRESSIONLESS~~BLIP_EMOJI_JOY~
+0131e77d	Cred ca ma duc singur acasa, sper sa ajung cu bine ~BLIP_EMOJI_EXPRESSIONLESS~~BLIP_EMOJI_JOY~
 c251e764	Vezi postarea recomandata
 0ec9e71f	+ Relatie
 b4e9e783	@bby_marta
-0a21e7ad	Modificator vehicule
-3c89e7af	Repara casa
+0a21e7ad	Atelier auto
+3c89e7af	Renovarea casei
 4419e78c	Taxa de livrare
 3639e78f	WIN DREAPTA
 abc1e7b4	Rampa Kalaga
@@ -5664,7 +5664,7 @@ d8d1e843	Zak's Liquor
 f419e84d	Genti cu bani
 8b81e831	Vrabie de casa
 aba9e884	SE 2nd St
-b579e8e7	Pune-ti sau da-ti jos costumul de baie din echipament ~INPUT_OPEN_WHEEL_MENU~ sau la cabana.
+b579e8e7	Schimba-ti costumul de baie din meniul de echipament ~INPUT_OPEN_WHEEL_MENU~ sau la cabana.
 dd89e8bf	Cerc de selfie
 a171e888	Florarie
 2ca9e89d	Parcare circuit
@@ -5672,7 +5672,7 @@ a171e888	Florarie
 b299e971	SE 2nd Ave
 bb61e904	LASA URME
 ba69e965	Nu-mi pasa
-0ee9e95d	Tine apasat ~INPUT_VEH_PUSHBIKE_PEDAL~ ca sa pedalezi.~n~Apasa repetat ~INPUT_VEH_PUSHBIKE_SPRINT~ ca sa accelerezi.
+0ee9e95d	Tine apasat ~INPUT_VEH_PUSHBIKE_PEDAL~ pentru a pedala.~n~Apasa repetat ~INPUT_VEH_PUSHBIKE_SPRINT~ pentru a accelera.
 0591e91d	Iepure
 4481e9be	Azuriu revolutionar
 9371e9bb	DriveShaft Journey
@@ -5754,7 +5754,7 @@ e5d9efe4	Grayson
 bbd9effa	Tarc pentru animale neidentificate (UAP)
 f409f001	Raul Nehrling
 af29f02c	Hauners Industries
-af41f043	Hotelul The Kimberley
+af41f043	Hotelul Kimberley
 c859f001	aveti grija de voi pe acolo ~BLIP_EMOJI_LIPS~
 ffd9f000	Cumpara
 9d21f05d	La Cabine
@@ -5765,7 +5765,7 @@ f321f0b0	Ajuta la salvarea cimpanzeilor
 f3b9f147	@SavyJ
 0c31f132	Draper Bay
 f079f12c	Immigrantasma
-2fe9f110	De cate ori ai fost Cautat
+2fe9f110	Nivel de urmarire atins
 0a19f121	Catel
 5129f11c	Jefuieste petrecerea
 3561f16a	Frizeria Cpt. Starlings
@@ -5778,7 +5778,7 @@ a2a9f189	JEMILA~n~~n~JOH
 e799f1ce	Grouper goliat de Atlantic
 05b1f20c	@StayceJanice376
 06d1f206	LCC Avarus
-1939f266	Fermier de lactate
+1939f266	Producator lactate
 c441f232	NINE1NINE
 1749f289	Compacte
 09e9f324	Indica
@@ -5789,7 +5789,7 @@ b349f375	ICEGEM Diamante si Ceasuri
 b251f312	Delta
 e521f310	~1b~ Vinde geanta cu marfa (+~2$~)
 d5e1f3df	Laboratoare distruse
-a841f391	Supraponderal puternic
+a841f391	Solid supraponderal
 b1f1f3d8	@BMatt
 1b41f3cd	@urmomsabitch
 4ba1f3c2	Rialto Cswy - G
@@ -5808,8 +5808,8 @@ d309f47e	Universul desenelor animate
 08a1f4ee	Medalii de aur la provocarile de curse
 33e1f547	Lupta
 d789f550	Branko Roncevic
-d1c1f56f	[pachetul fosneste]
-fda9f524	[banda rade]
+d1c1f56f	[fosnet de pachet]
+fda9f524	[gasca rade]
 b029f51f	Tine apasat si elibereaza ~INPUT_REVEAL_HUD~ ca sa vezi rapid sarcinile si locatiile din apropiere.
 14f1f582	@laurynBuyes438
 6031f58e	Turnul de telefonie Vest
@@ -6014,7 +6014,7 @@ c2f208ec	Pfister Growler
 059a0891	Carte
 aa2208f8	Casa nava spatiala
 3242088d	[tipete de panica]
-32ba0897	~b~Concentreaza-te ~INPUT_SPECIAL_ABILITY~~b~ langa punctul de lansare ca sa vezi un exemplu de cum se face saritura.
+32ba0897	~b~Foloseste Concentrarea ~INPUT_SPECIAL_ABILITY~~b~ langa punctul de lansare ca sa vezi un exemplu de cum se face saritura.
 203a0894	Hayon
 061208ec	Tine apasat
 91020896	Sticla
@@ -6035,19 +6035,19 @@ b12a0a24	Balsero
 4f120a70	Traseul Violet
 9a5a0a34	[portbagajul se deschide]
 71220ab6	Bancile Fleeca
-42820ab7	Depozite si Logistica Chatfield
+42820ab7	Depozitare si Logistica Chatfield
 ebc20a83	Freedom Tattoo
-88520ab2	REINCARCARE WEB
+88520ab2	REIMPROSPATARE WEB
 60d20b39	Granforma
 2d220b41	Incepator - ~1~, ~2~
 299a0b4f	Incaltaminte
 e60a0b3d	247 - Belville
 81220b96	Lucia
 a4420bcd	Zboruri pe o aripa
-9b520bb9	Foloseste ~INPUT_MOVE_UP_ONLY~ ca sa lovesti bila
+9b520bb9	Foloseste ~INPUT_MOVE_UP_ONLY~ ca sa lovesti mingea
 0a120c5f	Incuiat ~BLIP_STYLE_VEH_STAT_KEY_OFF~
 e4720c6a	Catifea
-defa0c23	[pescarus tipand]
+defa0c23	[croncanit de pescarus]
 0d820c07	Dinam
 5c1a0ce8	Sedan
 07120c82	I-297
@@ -6060,12 +6060,12 @@ e7620da9	DriveShaft Hustler
 38620ddd	Grubbies
 37920db6	Ura
 2a9a0dee	lol
-95320d87	**ne schimbam sexul
+95320d87	ne schimbam sexul
 44f20e63	Casa de Empeno
-d95a0e27	[cusca zangane]
+d95a0e27	[cusca zdrancane]
 9b920e80	Thrax-ul lui Andrew
 8f320eb6	NW 17th Ave
-9af20e84	Planta de iarba
+9af20e84	Planta de canabis
 0d1a0e95	Poligon cu foc liber
 51020f1e	REDUCERE 75%
 29320f42	@guapofever_inc
@@ -6073,7 +6073,7 @@ c2da0f0d	Kingpin Bowling
 7f720f51	Jaylen Taylor
 e6220f54	Gomez
 73920f8e	Masina de pompieri
-9caa0ff9	Niveluri de Cautat de 5 stele evitate
+9caa0ff9	Niveluri de urmarire de 5 stele evitate
 0b1a0fdc	Ginger
 78ea0fc6	Ricardo's
 74ea0fcd	Targ de vechituri
@@ -6295,7 +6295,7 @@ c2922259	@flameboydylan
 a10a222c	Cu parasuta
 f2922220	Raza carligului
 09322267	Jefuieste Paza de Coasta
-23ca223a	Frateeeee hai sa ne vedemmmmm ~BLIP_EMOJI_CHEERS~
+23ca223a	Frateeeee ne vedemmmmm ~BLIP_EMOJI_CHEERS~
 94122236	A distribuit un articol
 4b322233	Gardul aeroportului
 9ada2253	Apasa sau tine apasat ~INPUT_SPRINT~ ca sa inoti mai repede. Tine apasat ~INPUT_AIM~ ca sa te deplasezi lateral in apa sau sa inoti cu spatele.
@@ -6336,19 +6336,19 @@ a3ba2538	Little Cuba Hind
 6e32256b	Se apeleaza...
 d76a253f	South Isla Maldia
 23ca25f2	'32 Hustler
-612225c1	La prins de balena
+612225c1	Prinderea unei balene
 6ee225c8	Apartamentele Bayside
 6b62258a	Showroom auto
 512a25d1	ESTI TERMINAT...
 341225c5	Inregistrarile ~b~CCTV~b~ ~BLIP_STYLE_HEAT_CCTV_ACTIVE~ pot fi distruse daca sunt la fata locului. Sistemele ~b~CCTV Cloud ~BLIP_STYLE_HEAT_CCTV_CLOUD~~b~ nu pot fi distruse si vor declansa alarma in cele din urma.
 81aa2665	Cavalcade XL al lui Sexyy Red
-64222636	Baterie critic de descarcata ~BLIP_STYLE_VEHICLE_STAT_BAT_LOW~
+64222636	Baterie descarcata critic ~BLIP_STYLE_VEHICLE_STAT_BAT_LOW~
 2aba267c	Laborator distrus
 e7e2262c	Mallard-ul lui Kyle
 17c22661	ATV
 2c7a2651	UNIVERSUL ED COMICS
 efa22640	Casa de Empeno
-5e1a2656	Bagaaa-mi-as, RIP Yago.
+5e1a2656	La dracu... RIP Yago.
 25e22672	Mai vii?
 3f0a26eb	Client la sala
 98722688	Tatuaje din revista
@@ -6697,11 +6697,11 @@ f19a41c9	Debarcaderul Carter Mining
 56da41ab	Servicii
 681a418a	Loc de preluare
 f6d241f0	Kyle? Esti ok?
-3c0a41cc	Sobolan cenusiu
+3c0a41cc	Sobolan maro
 20924238	Extensii pentru picioare
 7c3a4207	Continua sa faci bani
 1c7a420b	Inima aurie cu sclipire
-10524272	Gaseste panourile Peewees
+10524272	Gaseste panourile publicitare Peewees
 5c5a42d5	@Patriot_Beer
 0dba42a8	@StayStrahpd1
 b1da42d8	CQB 556 al lui Raul
@@ -6757,7 +6757,7 @@ b9ba4664	~b~Avertisment final:~b~ Lucia ~BLIP_EMOJI_TEMPERAMENT_CRACK_02~ este f
 6c3a46bb	@WinnieDiMood
 d8ba46eb	@ptt_filmer
 41e24688	Vehicule distruse reparate
-f05a46ad	Fura ecstasy-ul
+f05a46ad	Fura pastilele de Ecstasy
 286a46e8	~1~ postare noua
 990246ed	Apollo Aggregates Sud
 848a46d2	Momeala
@@ -6852,7 +6852,7 @@ ebc24df2	Swift
 c6b24de5	@PettyPrince7924
 a3024da6	@iamawake1010
 aa8a4d8b	@JumpJackBax
-cf924de3	Da, chiar asa.
+cf924de3	Da, am.
 f8124daf	MID - Ocean Beach
 da9a4d9a	Permis
 790a4e3e	@JackOfHeartsStripClub
@@ -6867,7 +6867,7 @@ a03a4f63	Dr. Merle
 4b424f53	Pay 'n' Spray
 18024f37	Bea ~1~ (~2$~)
 a8ea4f04	Codul seifului?
-0d024f73	Iesi afara
+0d024f73	Iesi
 38ca4fe4	The Jamaica
 be3a5006	@KaseyPill99
 52925013	Insula de Nord
@@ -6893,7 +6893,7 @@ f11251d4	US-9 - B
 75f251a5	Localnici
 2c9251ad	Pauza de cafea
 d4d251cc	Intalneste-te cu Abe
-571251a5	Te rog introdu discul 2
+571251a5	Te rugam sa introduci discul 2
 b3fa51d2	Santajul agentului de pariuri
 ed6251e9	[usa se deschide, se inchide]
 a5325278	Manchez
@@ -7022,18 +7022,18 @@ b8ca5d23	Tare.
 2bb25d4d	Sigur, trec pe acolo.
 d8c25d31	Omul a fost un sfant.
 0cda5d56	Parc de rulote
-f79a5d4b	Timpul tinta depasit
+f79a5d4b	Timp tinta batut
 f7aa5da0	Vice City FM
 f5ea5d82	Leaf Links
 1a9a5d8a	Mezelarie
 adea5db5	Val oceanic
 290a5dba	Selecteaza doua
-63fa5e4d	Tulburare a linistii in zona
+63fa5e4d	Tulburare in zona
 955a5e5c	Raul Emerald
 3e1a5e7b	Subiect detectat in apropiere
 626a5e71	Buck Yourself
 9f5a5e59	~BLIP_STYLE_OBJECTIVE~ Selecteaza etajul
-27d25e3a	Tabby patata
+27d25e3a	Pisica tigrata patata
 f4325e81	NE 4th Ave
 b1f25eb2	Ridicat
 d3f25e89	Golful Fotheringham
@@ -7117,7 +7117,7 @@ dae2660a	@Bubble_Jam
 e61a6629	Elibereaza ~INPUT_OPEN_WHEEL_MENU~ ca sa inchizi echipamentul
 765a66e4	Meditatie in mlastina
 eb2a66e6	Bani
-204a66bf	june
+204a66bf	iunie
 dd5a66ab	CONVERTEAZA
 07c266d1	Lakeside Bar
 b2626769	Vehicul distrus
@@ -7125,7 +7125,7 @@ f68a6796	@SkinBySylvie
 55ea67ac	Manniken Stills
 6c32679d	Curaj din sticla
 deb26799	Vetiver Minimarket Deli
-7c4a67d5	Flip-uri: ~1~
+7c4a67d5	Rasturnari: ~1~
 deb267e6	Foloseste ~INPUT_MINIGAME_FISHING_LEFT_AXIS_X~ ca sa controlezi pestele cat timp se zbate.
 c93a6878	V-Rock
 e5ba6858	Street Blazer
@@ -7184,7 +7184,7 @@ c9ca6b92	Cel mai bun scor
 c4126bf8	Cargo H&L .38
 31626b86	Unitati K9 evitate
 e26a6bf7	Ce dracu, esti bine????
-318a6c43	Musculos
+318a6c43	Musculatura
 9d426c02	@CayBence
 3a0a6c1d	@GoldenHoooort
 9ed26c4f	Scuze, frate.
@@ -7212,12 +7212,12 @@ fc5a6dad	Timp si bani
 19ba6d91	Xero Gas - Belville
 121a6e68	@SpeedoPete56
 07f26e3f	Sofer Sahara
-3d326e1f	Bani gheataaa, babeeeee
+3d326e1f	Bani gheataaa, puiuleeee
 679a6e36	Apr
-63da6e17	[clic de arma]
+63da6e17	[arma face clic]
 6a226e4e	Benzinarie
 1d426e55	Marcaj misiune: Shirley
-96e26e3d	NAVIGATIE?
+96e26e3d	NAVIGAM?
 10726e92	Securitate
 bdda6ef4	@AsparagusPeel33
 c0626e97	@GroveStreet4LIFE
@@ -7225,7 +7225,7 @@ c0626e97	@GroveStreet4LIFE
 780a6eb1	Boone Speedway
 b7aa6efc	ATV-uri furate
 e15a6eb9	Hei... yo
-42da6eda	Despartiti-va ~BLIP_TAXI~
+42da6eda	Separati-va ~BLIP_TAXI~
 f80a6ecd	Raina Koleva
 e0aa6ee0	Ia uite! 0.9kg!
 8f626ecd	Oprit
@@ -7244,8 +7244,8 @@ df127083	Masina livrata
 1f6270eb	Transport public
 62aa7083	Keep Safe Storage
 bd3270c2	Ajung in 15.
-f93270ad	Tine-te de balustrada
-96ba70b8	picioare
+f93270ad	Tine balustrada
+96ba70b8	ft
 494270a8	FILTRU (~1~/~2~)
 192270bb	Keyline Painters
 9b82713a	@SafeSexBecks
@@ -7698,7 +7698,7 @@ ae5a994f	Curatator
 309a9958	Mediu
 95029907	Trimite-l pe Cal data viitoare
 261a992e	Suprascrie
-30d29968	~BLIP_STYLE_PICKER_MISSION_SIDE~ Hol
+30d29968	~BLIP_STYLE_PICKER_MISSION_SIDE~ Receptie
 c03299c7	Viteza maxima
 0bda9996	Restant la plati
 525299ad	~BLIP_STYLE_ACT_RACING_DRONE~ Plateste taxa de inscriere ($250)
@@ -7719,7 +7719,7 @@ cbca9aa8	Stergerea
 9d029b75	@whatfux
 a61a9b22	Tequesta Retreat
 75229b22	ANONIM
-220a9b2c	[aparatul bipaie]
+220a9b2c	[aparatul emite sunete]
 3eb29bc3	Depozitul politiei Port Gellhorn
 71129bd7	Tasty Temaki - Tequesta
 2e529b8b	Urca in ~o~vehiculul~s~ tau
@@ -7739,11 +7739,11 @@ e0b29c89	Christian Delgado
 5d929cdc	Palarie de cowboy
 fa5a9cc8	Pronto Art
 d0629c8b	Tine apasat ~INPUT_VEH_BRAKE~ ca sa dai cu spatele.
-879a9caa	Acest vehicul are un tracker standard ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~ si nu poate fi parcat.
+879a9caa	Acest vehicul are un sistem de urmarire standard ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~ si nu poate fi parcat.
 f3329d64	@GruntGrand45623
 7ee29d1a	Curse pierdute
 a9729d34	Cheltuit pe mancare
-21029d22	Bijuteria Caliber
+21029d22	Bijuterii Caliber
 e85a9d4d	Kenton
 16829d42	Eden Grove
 26ea9da5	Limitat
@@ -7910,9 +7910,9 @@ f042ab2a	Gaura 5
 776aab47	Ascunzatori
 819aab6b	~BLIP_PICKER_JASON~ Schimba
 a542ab81	@alexsito34
-7ad2abe7	Narcotice vandute la intermediar
+7ad2abe7	Narcotice plasate
 7462abeb	Vino sa-l iei.
-c92aabc8	[clic]
+c92aabc8	[click]
 3ac2abe4	Magazin de haine
 9972ac7c	Capri Sound
 d19aac7f	Cimpanzeul Clive
@@ -7937,7 +7937,7 @@ edf2ad30	Jackals Sanchez
 f4eaad93	Port Gellhorn
 b8e2ae18	APOC
 a0d2ae35	Munitie maxima
-749aae73	Cautat evitat pe ambarcatiune
+749aae73	Scapat de urmarire cu ambarcatiunea
 b70aae6d	Magazin de vape si tutun
 049aae4d	Raionul Deli RON
 63caae00	Mattia, Jason, Lucia
@@ -7955,7 +7955,7 @@ c792aee0	Vibratie
 2892af0e	Repara casa
 f352af25	@DavidDowns
 d5c2af54	Narcotice
-a292af53	21
+a292af53	21.
 8a62af04	F2
 b10aaf50	ZOOM (X~1~.0)
 34c2afdd	AudaCity Sanchez
@@ -7973,7 +7973,7 @@ db52b04e	Depozitul Leonida Carrier
 b0eab057	Oct
 adeab07b	Mattia
 00cab041	Calypso's Crab House
-3f2ab074	Ringul de dans al clubului
+3f2ab074	Ring de dans
 5d02b0f6	Fabrica de hartie Lawton Co.
 7d9ab0b9	VEHICUL DAT IN URMARIRE
 3b82b0c7	Magazin de haine
@@ -7994,27 +7994,27 @@ a82ab263	Cluburi de striptease
 f7d2b25a	Taraba cu flori
 7dbab22f	Sigma
 e2bab2e4	'50 Albany Hermes
-11b2b2fc	Despartiti-va si distrageti atentia politiei ~BLIP_EMOJI_POLICE_OFFICER~
-f89ab2d9	Complex criminal
+11b2b2fc	Despartiti-va si distrageti politia ~BLIP_EMOJI_POLICE_OFFICER~
+f89ab2d9	Baza criminala
 cbd2b2cd	Lovitura VCIA
-81eab295	Te rog, ma stii.
+81eab295	Te rog, ma cunosti.
 806ab2f2	Cauta
 7352b327	Thompson Ave - K
-1caab337	Narcotice luate
+1caab337	Narcotice confiscate
 8ee2b33a	Asociat Kolt
 4adab3ad	Coupe
 4942b3ae	Inapoi
 f9eab3bc	Salonul de tatuaje Dawghouse
 7b8ab45f	Carbonizzare
-3f5ab424	Scoala veche
+3f5ab424	Stil vechi
 012ab42f	@derek_of_the_west
 7e7ab41a	Violent
 c3e2b4cb	@MRfancams
 3c6ab4b0	Dinamic
 5852b4d8	Spec Ops Boomazoom
-273ab4b3	Filmare cinematica
+273ab4b3	Tragere cinematica
 c3eab4fd	Coiot argintiu nordic
-ad62b54c	Creste nivelul de Urmarire
+ad62b54c	Creste nivelul de urmarire
 3f8ab538	Revolver
 5d1ab55b	@MargeInCharge
 bebab551	@turntimmy
@@ -8639,7 +8639,7 @@ efeae61e	Capitolul 56
 551ae649	Trage
 fb6ae6b1	Obiecte de valoare cheie
 8352e6ee	@hilary_fluff
-8472e6d9	Federal
+8472e6d9	Hranit
 c102e68d	Bacania Cane
 def2e6df	TV (~1~)
 394ae6e1	Depozitul lui Brian
@@ -9420,7 +9420,7 @@ d2032728	Bomboane
 366327d8	@SlyGuy
 bbb327dc	@rideordieryleigh
 228327b1	Laboratorul Tequesta
-07ab27a5	Provocari de sarituri cascadorie
+07ab27a5	Provocari sarituri cascadorie
 462b2873	@angelfrank
 dc03282c	@VCcustomTEES
 69eb284d	Mami
@@ -9428,9 +9428,9 @@ ea9328db	NW 3rd St
 2fa328eb	Gallery Pl
 58bb28c1	Borrachero Sound
 553b28bc	[sirene de ambulanta]
-41c328d9	Port turistic
+41c328d9	Marina
 929328bb	Jason
-85f3293e	Timp par
+85f3293e	Timp de referinta
 e0e32915	@JerroldCarols
 c04b2901	@GurthyGeorge76
 27c3293f	@Lady_of_Mother_Earth
@@ -9440,15 +9440,15 @@ e6532926	Rialto Cswy - T
 aa332928	Bine ati venit!
 3763291a	Amuzant
 817b2949	Iesire
-f6532945	Genti cu marfa
-bf9b297c	Urca in ~o~masina~s~ ta
+f6532945	Saci cu marfa
+bf9b297c	Urca in ~o~masina~s~
 d51b293c	Narcotice
 11f329cb	Valoare de vanzare
 395329db	Inscriptie
 840b29d6	@leonidababes
 5d8b29ec	Maroon Key
 a54b29eb	'80 Interstate Yankee
-8edb29d2	Apasa ~INPUT_WEAPON_SPECIAL~ in timp ce tintesti ca sa pornesti sau sa opresti lanterna tactica.
+8edb29d2	Apasa ~INPUT_WEAPON_SPECIAL~ in timp ce tintesti pentru a comuta lanterna tactica.
 118b2a5a	@CryBabe4389
 d6532a3a	Party Girl Penumbra
 709b2a07	Laboratorul de metamfetamina Farm Fix
@@ -9477,7 +9477,7 @@ c7bb2bf0	Suna
 eb432c59	alo?
 5c3b2c09	Gellhorn Raceway - Introducere
 51232c3b	N/A
-27432c79	Bine. ok. Ai dreptate.
+27432c79	Asa este. Ai dreptate.
 30a32c6c	Casa experimentala din Bobcat Key
 d8532c1e	Statie de incarcare vehicule electrice
 eb3b2c7b	Taraba cu arahide fierte
@@ -9489,10 +9489,10 @@ afbb2ca4	'98 Burrito
 d1532cad	Pruna
 4e8b2cb4	Biliard - Isla Tropical
 075b2cde	GTA+
-9efb2cfe	[motorul merge]
-2b632ca9	~BLIP_STYLE_PICKER_MISSION_STORY_OPTIONAL~ Hol
+9efb2cfe	[motor pornit]
+2b632ca9	~BLIP_STYLE_PICKER_MISSION_STORY_OPTIONAL~ Receptie
 08532d0d	Ichiro Yamada
-3b7b2d52	Antichitate
+3b7b2d52	Obiect vechi
 d3a32d71	Homar albastru
 b38b2d3c	Viata - Nivel ~1~
 9a0b2d5d	[batai in usa]
@@ -9505,13 +9505,13 @@ f36b2d9e	3P%
 f1e32dc0	Depozitul de pescuit Palmer
 d6db2d97	Biliard - Delights
 2ffb2dd0	The Lusty Skanker
-32632d99	Poligon de tragere - Multi-nivel
+32632d99	Poligon de tragere - Mai multe nivele
 1cbb2e58	Joaca
 97d32e48	Shorefront Ave
 a7cb2e22	Motociclete
-08f32e5d	Fata razand
+08f32e5d	Fata care rade
 d1db2e62	Marcaj misiune: Kordell
-45532ed5	Cultura de iarba
+45532ed5	Cultura de cannabis
 78532ec2	Jefuieste seiful
 a1f32ef6	Nicio problema
 d1f32e91	Uhuuuuuu!
@@ -9522,7 +9522,7 @@ f6db2e94	Cal
 23932f7a	Typhoon Squalo
 340b2f30	Cireasa
 d6e32f09	Fonduri BuckMe insuficiente
-15632f5b	Hard disk criptat
+15632f5b	Unitate de stocare criptata
 4f032f06	Garajul lui Janjak
 b0632f65	International
 a0732f76	Ce dracu'...
@@ -9535,10 +9535,10 @@ c0db2f81	Chester
 7bd32f86	Bar
 d1332fa9	NINE1NINE~n~VICE CITY
 e12b2f98	Verifica aici.
-18d32fbe	Desprinde
+18d32fbe	Dezancoreaza
 cebb2f84	Jeremy Sim
 36132fd6	Asta e...
-47033030	Terminalul de marfuri Saber
+47033030	Santierul naval Saber
 c8b33010	Ia-o pe Shayna
 d9233040	WRATH (DE)~n~~n~TAYSON BRIGGS
 055b3032	Radio
@@ -11001,7 +11001,7 @@ baabab35	De asemenea, poti tine apasat si elibera ~INPUT_REVEAL_HUD~ ca sa vezi 
 c68babf5	Bucla completa antiorar
 aacbabae	Te-am prins!
 b4a3abc5	Yasmin Delgado
-c62babeb	[pixul scrie grabit]
+c62babeb	[penicul zgarie]
 d4fbabc6	Zotico's
 a22bac7b	@btichmadebidness
 8cdbac58	Washington Beach
@@ -11062,11 +11062,11 @@ bb6bb128	AudaCity Stunts
 9ab3b1b1	Vehicul
 69d3b1a5	Urca de Santa Sierra
 8b0bb1db	Intoarce-te la ~o~banca~s~
-c4f3b19f	~BLIP_CASH_BAG|COLOR_PERSONAL~Ia si depoziteaza gentile
+c4f3b19f	~BLIP_CASH_BAG|COLOR_PERSONAL~Goleste si depoziteaza gentile
 8de3b215	Bourbon Windsor
 cb2bb212	Lonely Creek
 9683b24a	Cheie franceza
-f8a3b24e	Arma high-tech
+f8a3b24e	Arma de inalta tehnologie
 507bb273	Chatfield Storage & Logistics
 6bcbb20e	Recente
 cc93b279	Peewees
@@ -11085,7 +11085,7 @@ e803b343	Robusta Coffee House
 51b3b30c	Ameninta
 3a1bb393	Intermediar
 2fa3b382	Springtime Sungrazer
-5513b386	arma secundara
+5513b386	Arma secundara
 f59bb3a1	Stai! Hai sa ne intalnim.
 133bb3fa	Accelereaza
 d8a3b3cb	Alpha Deli - Gellhorn
@@ -11101,9 +11101,9 @@ e313b447	@Lonely_Tony_9
 0443b4f4	'55 Bobcat 500
 6a13b4c2	Ashley
 4b8bb4f4	@radassbentley
-e3c3b4ce	motocicleta
+e3c3b4ce	Motocicleta
 2993b49e	Dale's Shopwell
-3da3b4cc	Dormi
+3da3b4cc	Somn
 a8cbb4ce	Du-te-n pula mea
 916bb57d	Ei
 3d63b534	@LeroyRanksDem
@@ -11112,7 +11112,7 @@ e69bb57b	Lustrous Toros
 84ebb51e	Bianca
 7df3b53a	Vrei ceva?
 ed3bb534	Big Mud
-580bb572	Raspunde la apel
+580bb572	Raspunde
 291bb5f6	Bohemia Zbraň Industries
 5a23b5d0	Val de infractiuni
 6443b59b	Gabriella
@@ -11481,7 +11481,7 @@ fdfbd5ed	Tine apasat ~INPUT_SCRIPT_LT~ si ~INPUT_SCRIPT_RT~ si apasa ~INPUT_SCRI
 6d5bd657	Yellowfin Way
 5393d60c	Brutaria Robinsons
 70fbd625	Stand cu arahide fierte
-1cc3d694	Urmarirea armei a fost stearsa ~BLIP_STYLE_HEAT_WEAPON~
+1cc3d694	Nivelul de cautare al armei a fost sters ~BLIP_STYLE_HEAT_WEAPON~
 cfd3d699	@PeterPeeps
 6ff3d687	Incuiat
 9ddbd6b8	Magazin de bunuri ilegale
@@ -11522,18 +11522,18 @@ e74bd94c	@XxStunnaA
 7363d940	Millport
 da0bd96d	Ocelot Jugular
 242bd978	Brooks Boatworks
-2553d92a	Asta e locul
+2553d92a	Aici e locul
 c55bd936	Gara
 57fbd9c0	@dandymover
-804bd9a2	Vezi toate creditele
+804bd9a2	Vezi lista completa a autorilor
 de33d9af	[dubele se apropie]
 0e43d9b9	Black Eagle
 af6bda09	'07 Bravado Buffalo
 a273da0b	Lucia a fost arestata.
 63b3da16	Cladire neidentificata
-4b4bda51	Fizic schimbat
+4b4bda51	Aspect fizic modificat
 3333da38	Minim
-956bda10	[gemete]
+956bda10	[gemand]
 010bda73	Baterie
 b5b3dac0	~BLIP_CASH|COLOR_GREY~ Niciun obiect de colectie de vandut
 3573dac8	Pacient
@@ -11752,14 +11752,14 @@ a553ebf1	trebuie sa urc pe apa.
 76e3eb9c	Greseala mea.
 6b33ebc0	Aralia Court
 f45beb96	Slot gol
-45dbebd7	A distribuit o nota vocala
+45dbebd7	Ti-a trimis un mesaj vocal
 f9f3ebb1	~BLIP_STYLE_CASH_TYPE_PAY_APP~ Chirie (~1$~ - Doar BuckMe)
 c92bebbd	Tine apasat ~INPUT_DANCE|UrgentPulse~ ca sa incepi sa dansezi
 e403ec02	NE 9th St
 32ebec61	Bijuterii Personalizate Legendare
 591bec5a	Parcarea Depoului DTH
 a99becf8	@MarkeNit
-5fc3ecf1	Timp in sa
+5fc3ecf1	Timp calarit
 41c3ecf0	Saritor
 b1b3eceb	Reparatiile casei sunt gata.
 a90becc2	Carena C0-B8
@@ -11780,11 +11780,11 @@ f0b3ede7	@tinacoinfang
 2b03ee1b	Paznic
 6073ee69	Echipament
 3c4bee50	Intoarce-te la Kirk
-3443ee1c	Apasa rapid si repetat ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ ca sa tragi pestele la mal cat e obosit
-29b3ee46	Apasa ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ ca sa atragi pestele, apoi apasa ~INPUT_ATTACK|PromptId=CTX_HOOK~ cand simti ca musca
+3443ee1c	Apasa rapid ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ ca sa mulinezi pestele cat e obosit
+29b3ee46	Apasa ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ ca sa atragi pestele, apoi apasa ~INPUT_ATTACK|PromptId=CTX_HOOK~ cand simti ca trage
 c6abee2b	Ia ~1~
 8cabeee7	Setaria Way
-6fb3eed2	Fortune & Fiul
+6fb3eed2	Fortune & Son
 770beec7	Fura ceasul Crowex
 d503eea9	Endzone
 661beee9	Sunt pe drum!
@@ -11792,7 +11792,7 @@ d503eea9	Endzone
 622bef50	@TheBlondePatch
 83bbef4c	Relatie
 709bef6d	The Ripe Guys
-fd0bef4e	Unghii roz care sunt date cu oja
+fd0bef4e	Unghii roz date cu oja
 ef43efd5	@sightassgia
 6bb3efca	@BurgerShot
 3aabef92	Sprint
@@ -11804,11 +11804,11 @@ c03bf001	~BLIP_STYLE_STORE_OFFER~ Exclusiv pentru Ultimate Edition
 e02bf00d	Wild Hog Inlet
 8783f075	Oceanul Atlantic
 5a8bf010	Pesti prinsi
-25c3f014	Membru al personalului
+25c3f014	Angajat
 105bf018	Hotelul Annabelle
 60dbf062	Iconite urmarire
 6d4bf018	Bun sau rau?
-0a9bf03b	Coboara de pe barca
+0a9bf03b	Coboara din barca
 c393f0d3	Beer Buggy Bandito
 2903f0f5	~BLIP_CASH|COLOR_CURRENCY_POCKET~ Bani de colectat
 3d1bf171	Player media
@@ -12454,9 +12454,9 @@ d92c2a81	VICTORIE STANGA
 22ac2b7b	Phil Jr.
 85742b07	Viraj
 49042b7f	Ce se intampla?
-46842b1c	Cacatcacatcacatcacatcacatcacat
+46842b1c	Cacat cacat cacat cacat cacat cacat
 59f42b2f	Hai odataaa
-952c2b0d	Vehicul de la ascunzatoare
+952c2b0d	Vehicul ascunzatoare
 19642be5	@cliifbrown
 f4a42b89	Bea
 d2442bb8	Neutralizari silentioase
@@ -12478,14 +12478,14 @@ bf7c2cd8	Ia-o pe Lucia
 b11c2cd1	Gallery 84
 c5d42cb9	La naiba, abia astept. Ma bucur ca ati scapat amandoi teferi ~BLIP_EMOJI_KISS~
 34a42ccf	Ma ocup eu.
-0e0c2ceb	Vorbeste urat
-1d6c2cd9	Echipeaza o parasuta ca sa incerci acest base jump ~BLIP_AMBIENT_ACTIVITY_BASE_JUMP~ ~b~Concentreaza-te ~INPUT_SPECIAL_ABILITY~~b~ ca sa vezi conurile care marcheaza punctul de saritura.
-a9b42ce4	Apa sarata medie
+0e0c2ceb	Provoaca
+1d6c2cd9	Echipeaza o parasuta pentru a incerca acest base jump ~BLIP_AMBIENT_ACTIVITY_BASE_JUMP~. ~b~Focalizeaza ~INPUT_SPECIAL_ABILITY~~b~ pentru a vedea conurile care marcheaza punctul de saritura.
+a9b42ce4	Apa sarata (medie)
 813c2d5f	Spa Y Relax
 deac2d5e	Barul Tides
 8e842d5c	Mana indreptata spre stanga
 679c2d71	Meditatie la malul marii
-08e42d6e	Tine apasat ~INPUT_REVEAL_HUD~ ca sa vezi locatiile din apropiere si sa setezi o noua destinatie.
+08e42d6e	Tine apasat ~INPUT_REVEAL_HUD~ pentru a vedea locatiile din apropiere si a seta o noua destinatie.
 27bc2d61	Zombi - Intermediar
 be8c2df8	ANON
 edd42de0	Culture Skateboards
@@ -12493,8 +12493,8 @@ edd42de0	Culture Skateboards
 79742daf	Oportunitati foto, ChatBot, Jason
 12dc2dc8	Mi-e dor de el.
 52542dd3	Fura ~COLOR_MISSION_SIDE~~1~~s~
-f6dc2dfd	[scartait de roti, impact]
-8c442db2	Poti salva tinute personalizate ~BLIP_STYLE_WARNING_UNREGISTERED~ si sa le adaugi in portbagaj ~BLIP_STYLE_PERSONAL_VEHICLE~ din garderoba.
+f6dc2dfd	[scartait de roti, izbitura]
+8c442db2	Poti salva tinute personalizate ~BLIP_STYLE_WARNING_UNREGISTERED~ si le poti adauga in portbagaj ~BLIP_STYLE_PERSONAL_VEHICLE~ din garderoba.
 c9442e3c	Party Girl Penumbra
 c7ec2e4a	@KarenBaker
 c8e42e65	Aeroport
@@ -12512,14 +12512,14 @@ cb6c2fbe	Paleti
 f2242fec	Tine apasat ~INPUT_SCRIPT_LT~ si ~INPUT_SCRIPT_RT~ ca sa impingi manerele si elibereaza treptat ca sa revii.
 302c307a	Agenti NOOSE neutralizati
 a164307f	Poligoane de tragere
-3bf43059	[clic, usa se descuie]
+3bf43059	[clic, usa se deblocheaza]
 2c343063	Boxe de depozitare
 b41430d5	Troy
-5c9c3087	[stomacul se rascoleste]
+5c9c3087	[ghioraieli de stomac]
 bc543104	@Dreadie_Yeti
 797c3157	Blood Moon Bandito
 d364317e	Maximus Goldbart
-054c3169	Retea de furt de supercar-uri?
+054c3169	Retea de furturi de masini sport?
 31043138	Paun indian
 887c31b6	@JerrodMichael4782
 86043181	@FisherFace
@@ -12530,7 +12530,7 @@ c59431fd	@ericaplanter
 dc1431ac	Ia-l pe Scout
 716c327c	FB
 a51c3201	Iguana Super Red
-0b7c3239	Ba, mergem pana la Ranchers sa facem o cursa daca vrei sa vii, am nevoie de bani de bere pe weekend ~BLIP_EMOJI_CASH_BAG~~BLIP_EMOJI_CASH_BAG~
+0b7c3239	Ba, mergem la Ranchers la o cursa, daca vrei sa vii. Am nevoie de bani de bere pentru weekend ~BLIP_EMOJI_CASH_BAG~~BLIP_EMOJI_CASH_BAG~
 429c3211	Inspectat ~1~
 574c325f	Tine apasat ~INPUT_CINEMATIC_CAM_EXIT~ ca sa iesi din ~b~camera cinematica~b~.
 bad432ce	@windelisinhell
@@ -12551,7 +12551,7 @@ b15c3402	Prima Doamna
 0f2c3445	Mirimar Dr - A
 d50c3463	Manifest Canyon
 9e54343a	Cutit de explorator
-259c3434	Nu porti ~1~ gasit
+259c3434	Nu porti obiectul gasit: ~1~
 fed43438	Benzinaria 247
 e77c344c	Nimic special.
 80e43468	Profil infractional
@@ -12584,7 +12584,7 @@ aad43749	@MadPants_2
 bcbc3704	@laisquintana
 e6743760	LOS SANTOS PANIC~n~~n~LLOYD ROBINSON
 81ec3755	Gestioneaza echipamentul
-8fcc3743	Sali de sport si biliard
+8fcc3743	Sali de sport si piscine
 52ec37fa	Jamal
 9b4c3794	@BiffsGunSupply
 6b2c37d4	Reporneste
@@ -12602,12 +12602,12 @@ aa9438f3	Proba de ciclism Kalaga
 549c3890	Urland
 31bc38a3	Vehicul urmarit
 c3fc38e7	Spalatorie auto
-d66438c3	Pasajul West Kalaga Vest
+d66438c3	Pasajul West Kalaga West
 2c8c3913	@BragaBots
 7e2c3970	Vanzator
 7bf43935	Indeparteaza folia
 a76c395b	Piese de schimb
-0274393b	MISCA-TE DRACULUI, COLBY
+0274393b	FAZA DE RAHAT, COLBY
 2e5c392b	Tine apasat ~INPUT_AIM|PromptId=CTX_AIM,Gutter,UrgentPulse~ ca sa tintesti cand esti langa masa
 b5ac3907	~BLIP_HUNTING_QUALITY_3~ Ia ~1~
 6ab439d8	@illsuckit
@@ -12620,11 +12620,11 @@ d0cc398c	Statie de incarcare vehicule electrice
 257c3a4f	Vapid Stanier G2 Taxi
 acc43a68	Dr. Ortega
 75043a09	Sammy Woodsworth
-be0c3a02	1960~case_lower~s~case_end~ Restaurat
+be0c3a02	Anii 1960~case_lower~s~case_end~ Restaurat
 377c3a4e	Cafea
 24c43a05	CHIAR TOTI BANII???
 0f243a03	Ce crezi?
-6dbc3a4e	[clipocit de lichid]
+6dbc3a4e	[clipocit]
 4d943a08	Sconcs
 1ebc3a8e	Crawler-ul lui Nancy
 7f443aa5	Terminalul de marfa Saber
@@ -12894,7 +12894,7 @@ bcf4513f	CUFARUL COMUNITATII
 58dc51af	Drone
 4abc51d3	Suntem in regula.
 3a2c519b	Scanner de politie
-1e9c5182	[pocnit]
+1e9c5182	[clancanit]
 f8b45269	Cuban Hermes
 ee34523f	@Rico2Flyyyy
 2d545273	Vapid Dominator Buggy '67
@@ -12902,7 +12902,7 @@ dc9c5223	Gerry Northgate
 746c5244	Pulover
 4e44520a	Adauga un efect vizual creativ.
 f50c5205	Striga americana
-615c529d	Timp in stealth
+615c529d	Timp pe furis
 4a5452e8	DJ
 2bcc52d0	Capitan
 e4645281	Marfa!
@@ -12913,13 +12913,13 @@ ff8c52c8	Lapte
 4fd4530a	Activitati finalizate impreuna
 d8b45328	Sapca de baseball Vice Vinyl
 f15c536f	Exploreaza Hotelul La Costa
-23f45372	[arma zornaieste]
+23f45372	[arma troncane]
 f97c536a	Cumperi pontul? ($3,000)
 a7ec53d9	@GrassriverQueen
 7b1c5396	@MerkJohn478
-f1f453dd	O moneda de aur uzata.
+f1f453dd	O piesa de aur uzata.
 c9fc5394	Lovituri mari la banci
-5af453ea	Statie incarcare vehicule electrice
+5af453ea	Statie de incarcare vehicule electrice
 3dd4546d	@KingGatorGolf
 4244543b	@DelilahandFrankTillDeath
 4cec5455	Insula Draper
@@ -12927,7 +12927,7 @@ c9fc5394	Lovituri mari la banci
 958c542f	Persoana disparuta
 4e3c5423	Investigheaza afirmatiile lui Jose
 173c54b6	@CocoRay
-e714549e	[cainele latra]
+e714549e	[caine latrand]
 903454c4	Targ de vechituri Key Lento
 d3a454c4	Urca in ~o~tren~s~
 497c54a9	Fotografie
@@ -12936,7 +12936,7 @@ d3a454c4	Urca in ~o~tren~s~
 56ec552a	LVL ~1~/~2~ ~BLIP_STYLE_PSI_SPECIAL_ABILITY~
 24545560	Pornit
 8a7c5522	Cangjie Rapid
-4cb4552d	Caseta de numerar
+4cb4552d	Caseta de bani
 404c5502	Delfin cu bot gros
 3af4559b	Vehicule deosebite gasite
 9ce455e0	Jason ~BLIP_EMOJI_POLICE_OFFICER~ (cautat)
@@ -12946,7 +12946,7 @@ d68c5598	The Cheeky Mutineer
 8904567e	Comitatul Mariana de Nord-Vest
 61d45635	Pistol-mitraliera
 cc14565b	Waning Sands
-dcec561c	[portbagajul se deschide, bufnitura]
+dcec561c	[portbagajul se deschide, zgomot infundat]
 83ec567e	Brandy Carmine
 71bc564d	Interactioneaza
 8fb456d8	@TwillaDThumbs
@@ -12954,20 +12954,20 @@ fa945697	@OfficialDripDrop
 d124569b	Animale ucise
 f4d45687	Adidasi clasici second-hand
 a55456d0	COLTUL COLECTIONARILOR
-7f2456a3	Belvederele Indragostitilor
+7f2456a3	Belvedere Indragostitilor
 959456db	Taraba cu suc de portocale
 33145697	Marcaj misiune: Vicki
 2a4456bd	Etajul 5
-852456d7	Tine apasat si elibereaza ~INPUT_OPEN_WHEEL_MENU|UrgentPulse~ ca sa-ti deschizi echipamentul
+852456d7	Tine apasat si elibereaza ~INPUT_OPEN_WHEEL_MENU|UrgentPulse~ pentru a deschide inventarul
 b2945721	Pachet livrat!
-cf445772	[explozie, prabusire]
+cf445772	[explozie, impact]
 032c57b9	@ViceBeachPD
 477457b4	Seabell Ave - B
 2a845780	Descoperit
-ed4c57bb	Nu poti inregistra acest vehicul
+ed4c57bb	Acest vehicul nu poate fi inregistrat
 1394579c	Aerodromul privat Sundown
-eae457b1	[sunete de vietati din mlastina]
-345c5788	[incuietoarea seifului caraie]
+eae457b1	[sunete de mlastina]
+345c5788	[mecanismul seifului ticaie]
 e2fc57d9	Marcaj misiune: AudaCity Stunts
 f2fc57b2	Asista
 450c57fd	Tinteste
@@ -12976,7 +12976,7 @@ f2fc57b2	Asista
 c63c5811	Miniharta si busola (Dinamic)
 a6045805	Meditatii solo
 d54c587f	SWAT
-c24c5876	Ofera gustarea
+c24c5876	Da gustarea
 53745859	Minimarketul Prince
 55fc5818	Totul e bine
 0a64580c	Mersi?
@@ -13463,7 +13463,7 @@ fe7c85e5	Raul Saputka Vest
 375c8661	@cigarknowitall
 038c8625	Ambarcatiuni
 85748606	Royale
-810c8620	Masina kit a lui Wyman
+810c8620	Masina de kit a lui Wyman
 5984865f	Da, da
 fc2c8634	Joac-o cu cap.
 e4148635	Abia astept.
@@ -13482,7 +13482,7 @@ d48c8788	Atlantic Ave - H
 137c87a4	Depozitul de barci Carter Mining
 464487b8	Erin Nowak
 75248811	Santino
-e4fc8839	Lucreaza la paza personala
+e4fc8839	Lucreaza in paza personala
 307c885a	Starlet Motel
 d7b48840	OBIECTIV:
 7d7c88c0	Sea Enchantress
@@ -13491,7 +13491,7 @@ d5e48897	@justbobperiod
 e68488c8	Oluwa Mohammed
 ada488a5	Masini sport
 e87c88fb	Concentrarea domina
-8b0c88c2	Oh, ce dragut, iubi. Nu esti cam mare pentru asta?? ~BLIP_EMOJI_WINK~
+8b0c88c2	O, ce dragut, iubi. Nu esti cam batran pentru asta?? ~BLIP_EMOJI_WINK~
 2c1c8946	Arma preferata
 ebe48941	Lovitura pentru colierul lui Yasmani
 e6348929	In uz
@@ -13506,11 +13506,11 @@ c3848a59	Rider Butler
 abec8a72	Kat
 e2448a6d	Turisti gasiti
 b4548a45	Inot
-7dc48acb	~BLIP_AMBIENT_CAR_RENTAL~~1~ confiscat
+7dc48acb	~BLIP_AMBIENT_CAR_RENTAL~~1~ se afla la depozit
 b42c8aba	Barbat
 18048ab3	Culoare 4
 937c8b06	Bollokan
-6fcc8b40	Brand
+6fcc8b40	Marca
 b6cc8b52	Bauturi alcoolice consumate
 81c48b30	Chacey's
 d0b48b3f	Recupereaza livrarea lui Donnie
@@ -13533,7 +13533,7 @@ a6bc8c2f	Three Sheets Liquor
 60cc8c9f	DriveShaft Sovereign
 eb5c8cea	@GolfBros
 68ac8c98	Thien Trinh
-d3cc8caa	AI PRIMIT URMARIRE
+d3cc8caa	NIVEL DE URMARIRE CRESCUT
 75dc8ca6	Adauga efectele curente ale jocului.
 ba3c8d37	Emory Ave
 18f48d4f	@Oracle1
@@ -13544,7 +13544,7 @@ e2cc8d63	Profesionist
 e38c8dfe	@Pfister_Official
 8c4c8db1	Comitatul Vice-Dale
 d1f48de3	Salvamar
-e1348df2	Culege planta de iarba
+e1348df2	Culege planta de canabis
 82848d99	Punct Tech
 b9bc8da1	~BLIP_AMBIENT_ACTIVITY_POOL~ Biliard
 745c8dc3	Tires 311 - Downtown
@@ -13556,14 +13556,14 @@ be648e14	SW 4th Ave
 e9848e3d	@rudygonzalez_reloaded
 3e4c8e4d	Alan
 a3a48e37	Vezi pe harta
-28548e5e	Foloseste cutia releu
+28548e5e	Foloseste cutia de relee
 52ac8efe	@fatrocco
 5a6c8ee5	Dingus Nepa
 fbfc8eaa	Jimmy
 40848eaf	Zona de 3 puncte
 79748eb0	AXA LY
 8b2c8eaf	Avertisment
-c5048ec0	Timpul tinta batut
+c5048ec0	Timp tinta depasit
 be6c8ed2	Camera
 683c8f2e	Vapor fluvial
 a7ac8f33	@alcinoo00oo00
@@ -13577,14 +13577,14 @@ bcbc8f73	@jontonasty
 31ec8fa8	Obiective
 96e48fb2	Mersi, frate
 0bb48f9d	DEL
-6d448fa3	~b~Sfat:~b~ Neutralizarea unui vehicul de politie care te urmareste fara victime va contribui la un profil criminal ~b~calit ~BLIP_EMOJI_TEMPERAMENT_03~~b~.
+6d448fa3	~b~Sfat:~b~ Neutralizarea unui vehicul de politie fara victime va contribui la un profil de criminal ~b~calit ~BLIP_EMOJI_TEMPERAMENT_03~~b~.
 07cc8fb1	Bengal
 98fc906c	Papa Audacity
 36ac903a	~1~ RAPORTAT
-2e349059	[artificiile explodeaza]
+2e349059	[explodeaza artificii]
 4f8c903f	Casa de marcat
 0a549088	JUDELINE
-eef490f3	Salvarea este indisponibila momentan
+eef490f3	Salvare indisponibila momentan
 aee49097	Donk Boomazoom
 a2cc90a9	Piata de vechituri
 c66c90bb	~BLIP_AMBIENT_ACTIVITY_BASE_JUMP~ Sarituri BASE
@@ -14169,20 +14169,20 @@ dc0cc140	Sport-casual
 bee4c113	Parcare G
 3814c187	@cookedcrooks
 55ccc19a	Westbrook Dr - C
-88bcc1cb	Intalneste-te cu Brian
+88bcc1cb	Intalneste-l pe Brian
 1c5cc19e	Autograph Aviation Vice City
 b194c1e0	~s~Se incarca continutul
 b1ecc27f	Urca de Cinco Torres
 af94c27f	Bonanza Giant
 254cc26e	Ianuarie
-7d0cc265	[clicuri de aparat foto]
+7d0cc265	[se aud declansatoarele camerelor]
 db5cc21a	LAMANTIN
-98f4c231	Neutralizarea unei masini de politie care te urmareste fara victime va contribui la un profil criminal ~b~calit ~BLIP_EMOJI_TEMPERAMENT_03~~b~.
+98f4c231	Scoaterea din uz a unei masini de politie fara victime va contribui la un profil criminal ~b~calit ~BLIP_EMOJI_TEMPERAMENT_03~~b~.
 33bcc265	Bombay
 d4ccc280	Renata Vasquez
 e964c2b2	Maiou
 423cc295	Nifty Threads
-c36cc2d4	orice ar fi, ma ocup eu. ~BLIP_EMOJI_SUNGLASSES~
+c36cc2d4	orice ar fi, te rezolv. ~BLIP_EMOJI_SUNGLASSES~
 e4a4c2c7	Antrenament cardio
 c3e4c28d	Porneste
 2e74c2b9	Hamlet Speedway
@@ -14202,7 +14202,7 @@ b18cc403	Ecluzele Lake Leonida
 bbecc433	Punct de control anterior ratat (+~1~s)
 7f64c470	Feribot
 c0bcc480	@ViceCityRealtor
-9c1cc48d	Ridicat
+9c1cc48d	Ridicata
 49d4c487	ANON
 a1c4c511	Casual de zi cu zi
 0094c57a	Livrarea lui Donnie
@@ -14210,7 +14210,7 @@ a1c4c511	Casual de zi cu zi
 1814c565	Grand Majestic Aparthotel
 8e4cc5b2	Broasca testoasa aligator
 cf04c5b9	Ceas Blanc & Giroux
-40bcc58f	Elimina culorile
+40bcc58f	Sterge culorile
 b58cc5b5	Barul lui Nate
 89d4c5f3	Am inteles.
 3314c5aa	Caseta cu bani
@@ -14441,7 +14441,7 @@ b8fcd7a9	Vela Rota Dr
 2f14d7d8	Killtelligence Provisions
 46f4d7cf	Peste-domnisoara cu coada galbena
 03dcd865	Moses
-808cd82f	Fii tare, fratioru!! ~BLIP_EMOJI_FLEX~
+808cd82f	Fii tare, frate!! ~BLIP_EMOJI_FLEX~
 9e7cd853	Incarcator pentru vehicule electrice
 999cd8aa	@RodgersRanchandShootingRange
 21d4d8a8	Vinny, Jason, Lucia
@@ -14451,7 +14451,7 @@ b8dcd9ea	Zirconium
 d6ccd9c8	aparatoare de mana
 66f4d998	Intervino
 1754da43	Arma lunga
-770cda33	Vizualizare in curs
+770cda33	Vizualizare progres
 c06cda65	Abonament Dynamix Fitness
 03ccda72	Iesirea dintr-un vehicul
 3accda9d	@Amanduhhhhh_Addy
@@ -14460,17 +14460,17 @@ c3bcdae3	Xero Gas + 247
 627cdad6	Safarul lui Swampy Sal
 7d4cda88	Activitati
 eb7cdada	[♪ incepe muzica ♪]
-1abcda92	[motoarele vuiesc]
+1abcda92	[motoare turate]
 054cdb47	@PoblanoPaul
 5f9cdb01	AXIS LRY
 214cdb4a	Scari
-ff9cdb30	Poti sa dormi la casa ta ~BLIP_STYLE_SAFEHOUSE~ ca sa-ti refaci energia si sa astepti pana maine, cand e eliberata Lucia.
+ff9cdb30	Poti sa dormi acasa ~BLIP_STYLE_SAFEHOUSE~ ca sa-ti refaci energia si sa astepti pana maine, cand va fi eliberata Lucia.
 1524db0d	Profesionist ~BLIP_EMOJI_TEMPERAMENT_VERY_POSITIVE~
 d934dbb0	@sharonstale
 660cdbf6	Buckets 304 - Salton
 185cdbea	Par
 cb4cdc1d	@DaniElPirata
-f774dc51	~1$~ Solicitati
+f774dc51	~1$~ solicitati
 a09cdc81	Costume de baie
 3404dcfc	Drip Drops
 6f8cdd0f	@PhillipeFland370
@@ -14478,15 +14478,15 @@ e45cdd23	Nagasaki Carbon RS
 eb04dd30	Anthony Poke II
 605cdd44	O gramada de chestii...
 a50cdd12	Barul de la piscina Hotel Valetta
-3104ddb5	m-am prabu sit... sos
-9bccdd82	Tine apasat ~INPUT_AIM~ si apasa ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ ca sa atragi pestii. Apasa ~INPUT_ATTACK~ cand simti ca musca.
+3104ddb5	m-am prafuit... sos
+9bccdd82	Tine apasat ~INPUT_AIM~ si apasa ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ ca sa atragi pestii. Apasa ~INPUT_ATTACK~ cand simti ca trage.
 5974ddb3	Yorkshire Terrier
 5f1cde43	Spritz
 914cde4b	~1~ ~2~ a fost livrat
 d9ccde69	@Dickjuice
 1b9cde01	Exploziv puternic
 f6d4de5e	duba
-705cde18	Apasa rapid ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ ca sa tragi pestele la mal cat timp e obosit.
+705cde18	Apasa rapid ~INPUT_MINIGAME_FISHING_MANUAL_REEL_IN~ ca sa mulinezi pestele cat timp e obosit.
 3624de9c	Seashell Boomazoom
 37bcde83	[scartait]
 6facdf31	Rat Bike
@@ -14497,7 +14497,7 @@ b1ecdf64	Sarcini
 b694df7e	Super, tinem legatura.
 aa24df40	Minimarket Vetiver
 963cdfd9	Ulei de hasis
-fbfcdfd5	nimic, doar muncesc.
+fbfcdfd5	nmc, doar muncesc.
 96bcdfdc	Repara balustrada
 996cdfb9	Jefuieste banca
 5d1ce012	Insula Sharktooth
@@ -14512,7 +14512,7 @@ a0c4e0a9	Seiful de la etaj
 93d4e0e0	Ce?
 bef4e15f	Puternic si greu
 39ace10d	@CrossMyHeartTattoos
-e204e15f	Militar ~case_lower~anii~case_end~ 1940
+e204e15f	Militar anii 1940 ~case_lower~s~case_end~
 9d2ce105	Intalnire cu Raul
 5be4e105	Echipament si pachete
 979ce1f4	Disponibil mai tarziu
@@ -14542,13 +14542,13 @@ ba14e2fe	Parcarea Status Auto Imports
 7174e29e	Impinge
 1704e31f	Paradiso Cir
 12b4e350	@HappyHeller32
-aa94e365	Golful Watson de Est
+aa94e365	East Watson Bay
 7b64e353	Groapa de gunoi Central West
 b344e359	Card
 7324e3d9	Erodeaza
 8e1ce39d	@PenelopeBright
 5444e394	Prima mentiune pe care am gasit-o e asta, de acum vreo zece ani ~BLIP_EMOJI_EYES~
-a2ece3e2	Pune banii in plus in ascunzatoare ~BLIP_STYLE_CASH_TYPE_STASH~ ca sa-i pastrezi in siguranta in caz ca esti arestat sau ucis.
+a2ece3e2	Pune banii extra in ascunzatoare ~BLIP_STYLE_CASH_TYPE_STASH~ ca sa fie in siguranta daca esti arestat sau ucis.
 6684e3e7	Zombi - Incepator
 a4a4e453	Riata
 1144e465	@BigBruh22
@@ -14571,7 +14571,7 @@ c93ce5ec	TEN MUCHO CUIDADO. LPN.
 90ace5a3	Inca nu.
 995ce59a	Sala in aer liber Aichi Condominiums
 3444e5da	Barul de la piscina Hotel Sapphire
-188ce614	Arunca
+188ce614	Abandoneaza
 2e9ce65b	Vice Vinyl Coquette
 46ace665	ESTI ENERVANT
 537ce61c	Inducerea in eroare si distragerea inamicilor
@@ -14582,7 +14582,7 @@ c4a4e6bf	Chatfield Storage & Logistics
 a83ce6f1	Substanta intriganta
 6614e77e	Vintage ~case_lower~anii~case_end~ 1970
 4edce76b	Inflorire
-829ce7b1	Niveluri de Cautat de 3 stele evitate
+829ce7b1	Niveluri de urmarire cu 3 stele evitate
 bdfce7c1	Apa dulce
 a8ace7ee	Totul e gata.
 2514e7c6	Progres pierdut ~BLIP_EMOJI_SAD~
@@ -14601,7 +14601,7 @@ c1d4e895	Turnurile Arcadia
 ea2ce88b	Nu-ti face griji, asa o sa fac.
 146ce8b7	Sari peste
 d2a4e8f7	Ascot
-7a84e8e6	Grouper tigrat
+7a84e8e6	Peste-lup dungat
 a5dce948	Proba Gellhorn Dragway
 35a4e90b	Hai sa o facem
 cc3ce918	LTD Gas - Capri
@@ -14623,7 +14623,7 @@ cc9ceae2	Salturi BASE
 c394eb3c	@BitchItchX
 caf4eb67	Whiffler Bus
 cb0ceb13	[izbucnesc tipete]
-0964eb17	 Dus
+0964eb17	Dus
 b09ceb9b	@BluegillRiot
 9324eb8a	@shootinupdale
 cfacebd2	@jimbobobby
@@ -14645,7 +14645,7 @@ b43cecf4	Data viitoare, amice.
 69e4ed52	Plata necesara
 5604ed35	Zona
 8acced29	Dispute maritime
-e194ed32	Bafta sa iesi de acolo!! ~BLIP_EMOJI_HEART~
+e194ed32	Bafta sa iesi!! ~BLIP_EMOJI_HEART~
 4334ed58	Fara conexiune la internet
 e7dced57	STANGA CASTIGA
 a33ced58	Card
@@ -14663,7 +14663,7 @@ e0f4eebe	Debarcaderul Carter Mining
 fb5ceefe	Frumusete continentala
 177ceec9	Al 12-lea
 4c8ceea5	Doua halbe de bere ciocnindu-se
-8034eeb1	~b~Sfat:~b~ Du vehiculele la un Pay 'n' Spray ca sa le vinzi sau sa le inregistrezi ca vehicule personale ~BLIP_STYLE_PERSONAL_VEHICLE~
+8034eeb1	~b~Sfat:~b~ Du vehiculele la un Pay 'n' Spray pentru a le vinde sau inregistra ca vehicul personal ~BLIP_STYLE_PERSONAL_VEHICLE~
 fea4eec6	Tupeist
 c69cef01	Chopper ~BLIP_STYLE_STORE_MOD_BIKE_AMR~
 35bcef55	@H8rMan
@@ -14679,15 +14679,15 @@ ed64eff0	@ViceCityInquirer
 edecefb5	MEDIE
 e224efe5	Apasa ~INPUT_COVER~ ca sa te adapostesti.
 be04efbb	Sigur. Ajung imediat.
-5edcefa0	Te gandesti vreodata la mine cand nu sunt prin preajma? Suna-ma, iubire. Stii ca sunt mereu gata. De vorba si de orice altceva ~BLIP_EMOJI_HAPPY~
-df44efc4	[usile se inchid, motorul vuieste]
+5edcefa0	Te gandesti vreodata la mine cand nu sunt acolo? Suna-ma, puiule. Stii ca sunt mereu gata. De vorba si de orice ~BLIP_EMOJI_HAPPY~
+df44efc4	[usile se inchid, motorul tureaza]
 abfcefd1	Mina de aur MacAlister
-3b6cefcb	~BLIP_CASH|COLOR_STORE_FENCE_DELIVERY~ Cutie ascunzatoare
-4d84ef95	Semnalele trackerului avansat ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~ vor fi blocate in apropierea showroom-ului lui Randy.
+3b6cefcb	~BLIP_CASH|COLOR_STORE_FENCE_DELIVERY~ Ascunzatoare
+4d84ef95	Semnalele trackerului avansat ~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~ vor fi blocate langa showroom-ul lui Randy.
 cc0cf02e	@FISSSSHTASH
 baacf07d	@Ryciantt
 9d84f005	@PaleGal
-7524f036	Portul de agrement Cpt. O'Malley
+7524f036	Marina Cpt. O'Malley
 039cf071	PAZA DE INCENDII LUMMOX COUNTY
 9694f01f	Fa-ti treaba, Lu
 d034f061	Ameninta
@@ -14697,9 +14697,9 @@ afecf08b	Barul de pe plaja Tipsy Palms
 e3d4f136	Circoloco Records Radio
 6754f11c	Tanc Rhino Hauners
 9ed4f110	Laboratorul Rockridge
-cfbcf159	Am luat lantul cu bivol.
+cfbcf159	Am lantul cu bivol.
 29fcf103	Casa parasita
-e014f138	[stropi de apa]
+e014f138	[balaceala]
 f2d4f14e	O versiune mai buna a ta
 6c94f124	Broasca testoasa cu carapace moale
 1504f171	Cadavrul?
@@ -14781,7 +14781,7 @@ bb2cf786	Schimbi limba?
 ac4cf85f	@blakebeedy
 fa14f83c	@crosstowncutz
 1884f867	Camp Moonflower
-133cf846	Colecteaza banii din joburile finalizate din cutia postala ~BLIP_STYLE_MAILBOX_COLLECT_MONEY~
+133cf846	Ridica banii pentru joburile finalizate din cutia postala ~BLIP_STYLE_MAILBOX_COLLECT_MONEY~
 1204f8ee	Colantare noua disponibila ~BLIP_ITEM_UNLOCKED~
 f05cf882	Nagasaki Nimbe
 aa34f8b5	Ne vedem curand!
@@ -14795,12 +14795,12 @@ b034f93c	Meditatie la Red Rocks
 394cf939	Red Apple Orchard
 9b54f95a	Shrimp and Save
 f2b4f959	Omul Flamingo
-4274f9b1	Musculos
+4274f9b1	Musculatura
 a87cf9e1	@BelleBail
 c2fcf989	Peacock Bay
 11acf992	Brittney
 f90cf985	Ai timp pana te suna Raul. Verifica ~b~harta~b~ ~INPUT_MAP~ pentru alte sarcini disponibile.
-989cf9c3	Tine apasat ~INPUT_REVEAL_HUD~ ca sa vezi rapid sarcinile si locatiile din apropiere.
+989cf9c3	Tine apasat ~INPUT_REVEAL_HUD~ pentru a vedea rapid activitatile si locatiile din apropiere.
 45acfa31	Bullshark Ln
 82c4fa43	@marizah.adi2
 d1b4fa13	@PopOutPTT
@@ -14815,11 +14815,11 @@ ad3cfad4	Decese si pierderi
 f5c4fab2	Gemini Tower
 49b4fa95	Practic totul.
 b8acfa82	ACCES INTERZIS
-1b24faf8	Apasa ~INPUT_OPEN_WHEEL_MENU~ ca sa echipezi arma
+1b24faf8	Apasa ~INPUT_OPEN_WHEEL_MENU~ pentru a echipa arma
 495cfb25	Midsummer Erode
 ab74fb7e	Vapid Stanier G2
 6a1cfb13	Depozitul de pescuit Palmer
-4e9cfb6a	Vehiculul actual este eligibil
+4e9cfb6a	Vehiculul actual este compatibil
 0984fb30	Ai luat calmantele?
 d744fb4f	Papi
 1d1cfb1e	Vice Ink Tattoos
@@ -14833,19 +14833,19 @@ af44fbf8	~BLIP_STYLE_SAFEHOUSE_MISSION_SIDE~ Etajul 2
 cf3cfc3d	SR-25 - C
 710cfc13	Supercaruri
 236cfc48	Service Auto Nova
-a2fcfc57	Ti-am trimis si eu ceva inapoi.
+a2fcfc57	Ti-am trimis ceva inapoi prin posta.
 6204fc25	Anuleaza
 162cfc75	Cutie de trabucuri
 9e9cfc9d	Taci
 c6d4fcf6	Submersibil
 577cfc80	Ofiterul Buttski
 579cfcc8	Violent
-e2c4fce5	~BLIP_HUNTING_QUALITY_2~ Depoziteaza ~1~
+e2c4fce5	~BLIP_HUNTING_QUALITY_2~ Pune ~1~
 9ae4fd25	Pusley Ln
 f074fd4d	@goonlord6969
 d0bcfd4d	@anyavulgar
-42ccfd62	Paravan criminal
-fb54fd73	Atelierul de la parter are un dulap de arme ~BLIP_STYLE_PERSON_WEAPON_LOCKER~ pe care il poti folosi sa-ti gestionezi echipamentul.
+42ccfd62	Paravan pentru infractiuni
+fb54fd73	Atelierul de la parter are un dulap de arme ~BLIP_STYLE_PERSON_WEAPON_LOCKER~ pe care il poti folosi pentru a-ti gestiona echipamentul.
 072cfdbe	Sarituri cascadorie
 f854fd85	Ayyyy, o sa incep sa-ti aleg cateva ~BLIP_EMOJI_HAPPY~
 ea5cfd90	Wheel 429 - Rockridge
@@ -15989,7 +15989,7 @@ b5fd57df	Dubsta lui Freddie
 5f1d57a4	Marina lui Brian
 138557ca	Vanatoare buna
 628557f0	Captura
-35555836	Federal
+35555836	Hranit
 88cd5855	@StoneyYerrr
 ad155836	Comentarii
 4a355801	Barul exterior Y Hotel
@@ -16247,7 +16247,7 @@ dafd6e67	Bravado Bison
 53bd6e03	Prea jos
 62b56e1c	[bufnitura usoara]
 dd1d6ee2	Donk-uri
-008d6ea3	Agent federal
+008d6ea3	Hranit
 16ed6eaf	@dudekyle
 85fd6eb7	Esecuri
 faed6eb2	Detinuti
@@ -16389,7 +16389,7 @@ dc2d7b4f	Varful dealului
 06257b26	Kalaga Ridge
 2d957be8	@CreekCrayy
 42257bde	Cutit blestemat
-d0657b9c	Contrabanda penala din inchisoare
+d0657b9c	Contrabanda penitenciara
 fe0d7bd2	Intalneste-te cu Mia
 a1457bb1	The Rusy A?
 b44d7bc9	[urlete de coiot]
@@ -16404,7 +16404,7 @@ db7d7cc7	@NacyHanson
 ab857cce	@4K_choppalite
 21a57c80	@HoneyJane8943
 464d7c8b	Pacient
-68fd7c97	Fugind de politie
+68fd7c97	Evadarea de politie
 a42d7cb5	Da, doua secunde
 7d6d7ca6	[impacturi de gloante]
 3cad7cb8	Barul Fin & Farm
@@ -16426,7 +16426,7 @@ d4957e5c	@BigHunts
 4f057e0c	Gorse 425 de contrabandist
 b2ad7e36	Recupereaza cocaina ascunsa
 756d7e28	Sigur...?
-79657e76	Desprinde de la chei
+79657e76	Dezlegare
 ffed7e4e	Jenny Chen
 0b257e21	Multe victime ~BLIP_EMOJI_TEMPERAMENT_SMALL_NEGATIVE~
 64957eea	Suvenir
@@ -16441,10 +16441,10 @@ e6757f1d	Urmareste ~o~~1~~s~
 2cfd7fd9	Seif
 780d7f99	Centrul Comunitar Kamar Devon
 027d7f9f	Deplasare
-0d457f9f	ANGAJARE IN LUPTA
+0d457f9f	ATAC
 f28d7fca	Apasa ~INPUT_FRONTEND_LB~ ca sa ridici arma.
 2e957fe4	Jefuieste clubul
-5b65804a	Gaura 11
+5b65804a	Runda 11
 c8a58017	Rocky
 5db58051	Ador!
 7ffd8032	Service auto
@@ -17127,7 +17127,7 @@ c67dbb93	Mersi
 de3dbbdb	Trage in jos ~INPUT_MINIGAME_FISHING_RIGHT_AXIS_DOWN_ONLY~ ca sa mulinezi pestele cat timp e obosit.
 58adbc49	Cellerica Caddy
 9b15bc7a	Vanessa
-a085bc29	DORMI
+a085bc29	SOMN
 a065bc67	Pista RC Leonida
 8125bcf9	Sacou
 e39dbcf2	Velo Fino Dr
@@ -17147,7 +17147,7 @@ b73dbe2b	Ascunde masina
 7965be20	Maxim
 0845be70	Depozitul Black Eagle
 8f6dbe1c	Apropie-te de difuzor ~BLIP_AMBIENT_INTERCOM~ ca sa comanzi la drive-thru.
-85bdbeff	REVENDICA
+85bdbeff	Revendica
 d87dbe82	NE 19th St Ext
 dacdbec2	Elegant
 4615beef	Incearca dictarea vocala.
@@ -17161,7 +17161,7 @@ c1edbf71	@monilinn
 02bdbfe7	Arma lunga principala
 1bedbf91	Growler Bubblegum
 043dbfd7	@BrotherBron
-a375bfb0	Esecuri la nivel Cautat de 3 stele
+a375bfb0	Esecuri la nivelul de cautare de 3 stele
 7d5dbff4	Terenul de golf Mount Hailes
 88bdbfd9	Barul de pe acoperis Calique
 1635c007	Vigero ZX Decapotabil
@@ -17174,7 +17174,7 @@ db85c012	Nitro nelimitat
 9925c067	Palarie
 75c5c017	ms
 d325c000	Canalul Belville Sud
-5155c056	Bate la usa
+5155c056	Bate
 ce7dc0cb	Finalizat
 76fdc0b3	Go Postal
 8c0dc086	MWAUAHAHAHA!!!
@@ -17196,7 +17196,7 @@ fd55c20d	Locatii WA~case_lower~i~case_end~NK
 810dc23c	Bine, s-a facut.
 52d5c2c4	Symphony FM
 1965c297	Doar in misiune
-ad1dc286	Nah, ma descurc
+ad1dc286	Lasa ca ma descurc
 5f15c2cd	Fa-ti de cap
 45edc333	Vezi cursele off-road
 7ed5c36f	Intalneste-te cu Raul
@@ -17206,7 +17206,7 @@ d6e5c34f	Endzone - Downtown
 613dc328	Chiosc
 725dc3d1	@NaturalWondersOfLeonida
 76fdc3c5	@camculture
-9fa5c3d4	O urma digitala pe hartie!
+9fa5c3d4	O urma digitala!
 8c4dc382	ALT STANGA
 473dc3de	Fotbal
 2f25c412	@GraceBree028
@@ -17357,7 +17357,7 @@ cafdd0eb	Coquette '64 al lui Raul
 88add0b6	@BratesGame478
 67bdd0a8	Traseul de cascadorii BMX Hamlet
 3fa5d0c4	Incarcator
-dc6dd0ec	[clinchet de gloante]
+dc6dd0ec	[clinchet de tuburi de cartus]
 787dd0e1	Macrou spaniol de Atlantic
 848dd134	@Jeremiah_Parson_
 c8cdd151	noiembrie
@@ -17372,7 +17372,7 @@ cdc5d148	Biban cu gura mare
 8fadd1d1	Condus automat
 a3d5d25f	Bravado Banshee
 5025d218	Cumparat ~BLIP_ITEM_EQUIPPED~
-ba85d260	Ia Transgressor-ul
+ba85d260	Ia-l pe Transgressor
 8305d25e	Rang ~1~: ~2~
 b8a5d2b2	Echipament de scufundari
 bf55d2fd	@gustav_mckinsey5
@@ -17385,7 +17385,7 @@ debdd378	@BraverThanUrDad
 7b65d396	Omega Pkwy
 d3fdd3be	Provenienta dubioasa
 0125d3d9	Thorpe Adventures
-eee5d3d1	N-o s-o fac
+eee5d3d1	N-o fac
 3fc5d440	'84 Bobcat XL
 ef95d42a	@patriotpaul51
 9a35d45b	@growin&showin
@@ -17398,7 +17398,7 @@ bdddd45b	Donnie
 0dfdd48d	Meditatie in mlastina
 1a15d4af	L-ai abandonat pe Jason.
 887dd4fb	Sport
-2825d4a5	[stivuitorul bipuie]
+2825d4a5	[bipait de stivuitor]
 6d85d561	Repara vehiculul
 eb3dd546	@KennyShines
 348dd51a	Sofer
@@ -17412,12 +17412,12 @@ e1c5d595	~1b~ Nu e interesat de ~2~ ~3~
 965dd59b	Anvelope 186 - Rockridge
 2ccdd638	Carti citite
 558dd634	Zombix luate
-8575d64d	Am inteles, frate
+8575d64d	Te-am rezolvat, frate
 c69dd688	Remorca
 d5a5d692	@peterep
 29c5d6f8	Orson Keele
 6e8dd6f2	Echipament - Arme
-9695d6cd	Pista de curse a clubului de noroi.
+9695d6cd	Pista de curse din mlastina.
 5c3dd6f1	Boneyard Tattoo
 8175d72f	@WASTELAND_OFFROAD
 2badd727	Medalii de aur la poligon
@@ -17850,7 +17850,7 @@ c255f9c1	@xaviergonzales
 4a6df9b6	Pop Art Cypher
 9635f9f8	Dintr-odata!
 f4f5f9fa	Podul MacAlister
-9a3df9b2	Aceste vehicule apartin de ~b~Service-ul Auto One-Eyed Willie ~BLIP_STYLE_STORE_MOD_CAR_VINYL~~b~ si nu pot fi furate.
+9a3df9b2	Aceste vehicule apartin ~b~Service-ului Auto One-Eyed Willie ~BLIP_STYLE_STORE_MOD_CAR_VINYL~~b~ si nu pot fi furate.
 0bbdfa47	REVENDICA
 ed3dfa0a	@The_Manhunter_
 27e5fa03	@KevDatMan
@@ -17888,7 +17888,7 @@ a935fbc2	Lampedusa
 6115fc44	APROAPE GATA. ~BLIP_EMOJI_EYES~ Inca 2 opere de arta asteapta sa fie gasite.
 7aadfc03	Cursele din Leonida necesita un vehicul cu un anumit ~b~scor~b~ de strada ~BLIP_STYLE_RACING_CLASS_STREET~ sau off-road ~BLIP_STYLE_RACING_CLASS_OFFROAD~. Verifica motorul ca sa ii vezi scorurile.
 50adfc02	Etajul 10
-4975fc05	Elibereaza ~INPUT_OPEN_WHEEL_MENU~ ca sa echipezi detectorul de metale
+4975fc05	Elibereaza tasta ~INPUT_OPEN_WHEEL_MENU~ ca sa echipezi detectorul de metale
 d3c5fcfb	Emerus Rubin Regal
 77a5fcce	Jason si Lucia
 988dfcf0	Intalneste-te cu Karim
@@ -17902,7 +17902,7 @@ aa6dfd06	AmLoco
 8555fd03	Tare.
 b305fd09	Asistenta banda: Dinamica
 0f75fd72	Woodhatch
-ff0dfd7b	Dormi
+ff0dfd7b	Somn
 ccedfdbc	Youga Cercurile Iadului
 4aedfdbd	Tomberon K17 MCD
 6145fde7	Dubios
@@ -18335,7 +18335,7 @@ b0162463	CONT BLOCAT
 4556248b	@ChattyBro
 ced624da	Vapid Dominator
 4d9624b7	Spalatorie auto
-44a62528	Federal
+44a62528	Hranit
 96ce2544	@spyguy
 a89e2559	Minigolful Frontier Adventure
 a81e2579	DOAR JDLD
@@ -18548,25 +18548,25 @@ d66e367e	MonaLi$a
 4df637b3	Halifax
 fe2e379d	Super. E randul tau. ~BLIP_EMOJI_WINK~
 585e37d9	Sultan
-1c6e3786	[torta suiera]
+1c6e3786	[torta vajaie]
 8a3e3843	Editia Ultimate
 c6ee3819	AJUTOR
 cc3638e0	@dailywithbailey
 f60638ec	Kyle
-fc16389f	Tocmai sunt in drum spre Ajax.
+fc16389f	Sunt pe drum spre Ajax.
 b85638a4	Reincearca
-e84638a1	[uleiul picura]
-3b263887	[patul scartaie]
-cc06388d	Bufet receptie minigolf de aventura
+e84638a1	[picaturi de ulei]
+3b263887	[pat care scartaie]
+cc06388d	Bufet de la receptia de minigolf
 6d8e3978	@roadkiller85
-c6ae3921	manson
+c6ae3921	culisa
 acae3931	Da lovitura la amanetul lui Buck
 49463908	Undita
 3ca6395f	Biscuiti cu animale - Grayson
 2bde3918	Japoneza
 c8363932	Selecteaza marcajul
 ddce3918	Nivelul 2
-f29e3959	Pune la loc
+f29e3959	Aranjeaza bilele
 a1c6399f	Tenebrae Lux
 556e39f1	Cumparaturi
 269639ee	[sonerie, poarta se deschide]
@@ -18576,43 +18576,43 @@ c9f639bb	Barul de sampanie Grand Majestic
 eb563a77	Honky Tonk Mustang .357
 e8963a03	Focuri de arma
 b81e3a69	Dr. Bill
-cbee3a06	Mersi, mersi
+cbee3a06	Mersi frumos
 582e3afc	ATV
 f2f63adf	@donniepickles56
 2ac63ae1	Seif
 14fe3aed	Plateste taxa Cellerica
 22e63acb	Apartamentele Eternity
 413e3af9	Broasca-taur americana
-acfe3b49	Te-am tras la apa, frate.
+acfe3b49	Te-ai dus pe apa sambetei, frate.
 be7e3b2f	Hamlet
 138e3b90	@Boone_Speedway
 af063b9d	~BLIP_STYLE_STORE_CLOTHES~ Magazine de haine
 ca0e3bf1	Mika Chavez
-3d363be4	Statie de incarcare auto electrica
+3d363be4	Incarcator pentru vehicule electrice
 772e3bde	Profesionist
-eb663b97	Avertizeaza
+eb663b97	Avertisment
 b9463bf5	Luminozitatea generala.
 6e063c74	VCIA
 414e3c76	La fel!
 faae3c53	Elimina destinatia
-635e3c1f	Supervizor valet
-0a963c4a	Magazinul de arme Biff's
+635e3c1f	Sef de valet
+0a963c4a	Armele lui Biff
 26c63c26	Expert audio
 f0463c89	@InnyMeanie
 58063cf0	Snappy Snaps
-dd3e3d50	Jefuit anterior
+dd3e3d50	Jefuit deja
 f07e3d06	@GrumpyBoi_23
 90be3d45	Obiecte de valoare
 83263d6d	Violent
 f10e3dc1	@BrixStax14
 8b563d84	G. Gemstone Plaza
 ee0e3da8	Rhonda
-c89e3dba	BAGA MARE, FRATE!!
+c89e3dba	ASA-I, FRATE!!
 64ee3dc3	~BLIP_STYLE_SAFEHOUSE_MISSION_SIDE~ Etajul 7
 055e3e79	~BLIP_STYLE_WANTED_HEAT_UNKNOWN~ Urmarire si suspect necunoscut
 ca7e3e57	NUMPAD =
 581e3e79	Pasajul Raceway Sud
-4ad63e19	Balinez
+4ad63e19	Balineza
 49863e9c	Marshall
 7d8e3e85	Dock Coal Co.
 800e3e87	Peewees Drive-Thru
@@ -18929,7 +18929,7 @@ db5e5a92	@LoreyMills578
 b4765aa4	JOH~n~JACK OF HEARTS
 41e65aa9	Capitolul final
 c88e5aa7	Marcaj misiune: Danny
-81be5ac7	Paseaza mingea de fotbal american
+81be5ac7	Paseaza mingea
 06765b5c	@BarrBtute367
 1ad65b48	Centrul comunitar Kamar Devon
 4fbe5b29	Incarcator vehicule electrice
@@ -18938,7 +18938,7 @@ e5065b44	~BLIP_AMBIENT_INFO~ Introdu codul
 e4665bae	Dolce Vita RSX
 6b4e5b9f	@TitsGalore
 669e5bd1	Drifter Elegy
-16565bad	Bancnote marcate vandute la intermediar
+16565bad	Bancnote marcate valorificate
 92b65bca	kaCHING $$$
 d1fe5bad	Unde estiiii?
 4ebe5bb1	Capri
@@ -23515,7 +23515,7 @@ fa17dc8e	@Thatno_Z_neighbor
 35a7dcba	Difuzor Drive-Thru
 ae9fdce7	Apel: ~1~
 88dfdcf6	Deschide BuckMe ~BLIP_APP_PAYMENT~
-977fdca6	Punga de gunoi
+977fdca6	Punga pentru excremente
 8127dd49	Mina de aur MacAlister
 659fdd1e	Dre'Quan, Jason, Lucia
 22dfdd58	Super super super ~BLIP_EMOJI_ANNOYED_LOW~
@@ -23527,7 +23527,7 @@ bbffddfa	Abonament Sala Vice Seven
 d0f7ddbd	Valentín's Cuisine
 f4a7dd81	~BLIP_APP_SETTINGS~ Setari
 fd37dda2	Depune (~1$~)
-6a77de3c	Police Rhode
+6a77de3c	Politia Rhode
 0df7de53	Autobuz de inchiriat
 d327de78	Sirop de tuse
 535fde7a	In regula
@@ -23546,7 +23546,7 @@ c01fdf5c	Waning Sands Central
 8b9fdf9e	Timp jucat cu Jason
 36c7dfb2	La Cascara Motel
 b377df8f	Stare de bine
-e4b7dfcf	[bate tare la usa]
+e4b7dfcf	[bate in usa]
 8f37dfc4	Punga cu narcotice
 06ffdfcd	Sticla
 3c6fe065	@hatibaby
@@ -23570,7 +23570,7 @@ e157e214	@carryberry
 c1d7e21f	Atlantic Ave - G
 c877e23b	Copperheads Gauntlet
 883fe265	Varianta unica
-15cfe27a	Jaf la seiful biroului
+15cfe27a	Jefuieste seiful biroului
 482fe210	Transport
 4ac7e236	Sarpe de porumb
 de2fe2a6	@0sc4r

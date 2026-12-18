@@ -1,5 +1,5 @@
 param(
-    [string]$Version = "v1.19",
+    [string]$Version = "v1.20",
     [string]$PrebuiltDll = ""
 )
 
