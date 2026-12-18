@@ -1,6 +1,10 @@
+[workspace]
+members = [".", "installer"]
+resolver = "3"
+
 [package]
 name = "gta6-ro"
-version = "1.1.0"
+version = "1.18.0"
 edition = "2024"
 description = "GTA VI (VODKA, VODKA-RDNA, VIctory-Bogdy, LarpCity, MiniXS) offline Romanian localization mod (winmm.dll proxy & native mods DLL)"
 license = "MIT"

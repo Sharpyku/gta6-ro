@@ -1,33 +1,39 @@
 # GTA VI in Limba Romana (PC)
 
-Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572.131 de texte** (meniuri, harti, mesaje, misiuni, articole, subtitrari si replici), fara modificarea fisierelor originale ale jocului.
+Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572.131 de texte** (meniuri, harti, mesaje telefon, misiuni, articole, subtitrari si replici), fara modificarea fisierelor originale ale jocului.
 
 > **Live-uri GTA VI in Romana, update-uri noi si ajutor la instalare pe TikTok:**
 > **[Urmareste @cipriansimi pe TikTok](https://www.tiktok.com/@cipriansimi)**
 
 ---
 
-## Descarcare
+## Descarcare Rapida (1 singur fisier)
 
-> ### [DESCARCA ULTIMA VERSIUNE DE AICI (GTA6-RO.zip)](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest)
-> *(Apasa pe linkul de mai sus, apoi descarca fisierul `GTA6-RO-v*.zip` din sectiunea **Assets**.)*
+> ### [DESCARCA GTA6-RO-Setup.exe (ULTIMA VERSIUNE)](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest)
+>
+> **IMPORTANT (pentru a evita eroarea "lipseste DLL"):**
+> - Intra pe linkul de mai sus si, in josul paginii la **Assets**, descarca **`GTA6-RO-Setup.exe`** *(recomandat, nu trebuie dezarhivat!)* sau `GTA6-RO-v*.zip`.
+> - **NU descarca din butonul verde `<> Code -> Download ZIP`** din partea de sus a paginii — acela contine doar codul sursa, fara instalator compilat!
 
 ---
 
-## Cum se instaleaza (3 pasi simpli)
+## Cum se instaleaza (in 10 secunde, cu 1 click)
 
-1. **Dezarhiveaza** fisierul `GTA6-RO-v*.zip` descarcat (click dreapta pe el -> **Extract All...** / **Extrage tot**).
-2. Intra in folderul extras si da **dublu click** pe **`INSTALEAZA.cmd`**.
+1. Da **dublu click** pe **`GTA6-RO-Setup.exe`**.
    - *(Daca apare fereastra albastra **Windows protected your PC / SmartScreen**, apasa **More info** / **Mai multe informatii** -> **Run anyway** / **Ruleaza oricum**.)*
-   - Se va deschide o fereastra simpla: alege cu mouse-ul **folderul PORTULUI / launcher-ului** si apasa **OK**:
-     - **Alege corect:** `victory-bogdy`, `VODKA-RDNA`, `VODKA`, `clancy-larp`, `Larp` sau `MiniXS` *(folderul in care se afla `victory-amd.exe`, `vodka.exe`, `Clancy Launcher.exe`, `larp.exe` sau `MiniXS.exe`)*.
-     - **NU alege:** folderul `Grand Theft Auto VI` cu fisierele brute ale jocului!
-   - Installer-ul recunoaste singur varianta ta si copiaza automat fisierele corecte.
-3. **Porneste jocul normal** — totul este deja in limba romana!
+2. Instalatorul **scaneaza automat PC-ul** si iti afiseaza in lista portul tau (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity` sau `MiniXS`).
+   - *(Daca nu apare automat, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `vodka.exe`, `larp.exe`, `clancy.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`!)*
+3. Apasa butonul albastru **`INSTALEAZA / ACTUALIZEAZA`** si porneste jocul normal!
 
-> **Ai deja o versiune mai veche instalata?** Pentru **actualizare (update)**, descarca noua arhiva si ruleaza din nou **`INSTALEAZA.cmd`** — fisierele de traducere se actualizeaza automat, fara sa iti atinga salvarile.
+> **Nu ti-a mers din prima?** Deschide din nou `GTA6-RO-Setup.exe` si apasa **`Diagnoza (De ce nu merge?)`** — verifica automat in 1 secunda daca Windows Defender a blocat `winmm.dll` / `gta6_ro.dll`, daca ai toate cele 7 fisiere de traducere si ce scrie in `tr_yama.log`.
 >
-> **Folosesti VODKA sau VODKA-RDNA?** Daca pornesti din *VODKA Launcher*, intra o singura data in tab-ul **Mods** si verifica sa fie bifat **`gta6_ro.dll`**.
+> **Ai deja o versiune mai veche?** Ruleaza noul `GTA6-RO-Setup.exe` si apasa **`INSTALEAZA / ACTUALIZEAZA`** — iti actualizeaza instant traducerile fara sa iti atinga salvarile.
+
+---
+
+## Nu ai inca un port instalat? (Pachet gata configurat)
+
+> **Vrei totul gata pregatit (plug & play)?** Descarca **[VIctory Bogdy V2.4 + GTA VI in Romana](https://github.com/cipriansimion2584-cmyk/gta6-victory-bogdy-ro/releases/latest)** — are deja traducerea inclusa si cauta automat jocul la pornire.
 
 ---
 
@@ -35,13 +41,13 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 | Varianta de joc | Recomandare & Status |
 | :--- | :--- |
-| **VIctory-Bogdy** *(v2.4+)* | **Recomandat #1** — cel mai stabil si fluid *(pachet gata de jucat cu RO inclus: **[gta6-victory-bogdy-ro](https://github.com/cipriansimion2584-cmyk/gta6-victory-bogdy-ro)**)* |
+| **VIctory-Bogdy** *(v2.4+)* | **Recomandat #1** — cel mai stabil si fluid *(pachet plug & play: **[gta6-victory-bogdy-ro](https://github.com/cipriansimion2584-cmyk/gta6-victory-bogdy-ro)**)* |
 | **[VODKA](https://github.com/skuza-oss/vodka)** *(v0.7.7+)* | Testat si confirmat live |
 | **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** *(v1.4+)* | Testat si confirmat live |
 | **[Clancy / LarpCity](https://github.com/ka1qux/clancy-larp)** *(v1.9.7+)* | Testat si confirmat live |
 | **MiniXS 2.2** | Testat si confirmat live |
 
-> **Vrei un pachet complet plug & play (fara configurare separata)?** Descarca **[VIctory Bogdy V2.4 + GTA VI in Romana](https://github.com/cipriansimion2584-cmyk/gta6-victory-bogdy-ro/releases/latest)**. Statisticile si progresul porturilor pot fi urmarite pe **[PortWatch VI](https://portwatch-vi.xyz/)**.
+Statisticile si progresul porturilor pot fi urmarite pe **[PortWatch VI](https://portwatch-vi.xyz/)**.
 
 ---
 
@@ -49,14 +55,16 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 - **Imi strica fisierele jocului sau scade FPS-ul?**
   Nu. Modul nu modifica niciun fisier `.exe` sau `.rpf`, ruleaza 100% offline si nu afecteaza performanta.
+- **Am ales `game_scarlett_master.exe` si imi spune ca nu e bun.**
+  Acela este folderul brut al jocului. Traducerea se instaleaza in folderul **portului / launcher-ului** (`victory-bogdy`, `VODKA`, `VODKA-RDNA`, `clancy-larp`, `Larp` sau `MiniXS`).
+- **Imi apar inca texte in engleza dupa instalare. Ce fac?**
+  1. Ruleaza **`Diagnoza (De ce nu merge?)`** din `GTA6-RO-Setup.exe` — iti spune exact cauza (de obicei Windows Defender a sters DLL-ul).
+  2. La **VODKA / VODKA-RDNA**, deschide **VODKA Launcher -> Mods** si verifica sa fie bifat `gta6_ro.dll`.
+  3. La **LarpCity**, dezactiveaza optiunea *MFG Unlocker* din meniul `F10`.
 - **De ce nu au diacritice (ă, â, î, ș, ț) textele?**
   Fonturile jocului nu contin aceste caractere si ar afisa patratele goale (`[]`) in locul lor. Folosind `a, i, s, t`, textele se citesc curat in toate meniurile si subtitrarile.
-- **Imi apar inca texte in engleza dupa instalare. Ce fac?**
-  1. Verifica sa fi selectat folderul principal unde se afla `victory-amd.exe` / `vodka.exe` (nu un subfolder gol).
-  2. La **VODKA / VODKA-RDNA**, verifica in **VODKA Launcher -> Mods** ca `gta6_ro.dll` este bifat.
-  3. La **LarpCity**, dezactiveaza optiunea *MFG Unlocker* din meniul `F10`.
 - **Cum sterg modul?**
-  Sterge `winmm.dll` (sau `mods\gta6_ro.dll`) si folderul `tr_yama` din folderul jocului.
+  Apasa **`Dezinstaleaza`** in `GTA6-RO-Setup.exe` (sau sterge manual `winmm.dll` / `mods\gta6_ro.dll` si `tr_yama\`). Salvarile jocului raman intacte.
 
 ---
 
@@ -77,34 +85,32 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 </details>
 
 <details>
-<summary><strong>Instalare manuala, partajare salvari si verificare log (pentru avansati)</strong></summary>
+<summary><strong>Instalare manuala (ZIP), linie de comanda si verificare log (pentru avansati)</strong></summary>
 
-### Instalare manuala per port
+### Instalare din arhiva ZIP (`INSTALEAZA.cmd`)
+Daca preferi arhiva `GTA6-RO-v*.zip` (sau esti pe Linux/Proton):
 - **VIctory-Bogdy:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` langa `victory-amd.exe` si `SDL3.dll`.
 - **VODKA / VODKA-RDNA:** copiaza `VODKA_si_VODKA-RDNA\mods\gta6_ro.dll` si `tr_yama\` in `mods\`.
 - **LarpCity / Clancy:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` in `bin\` (la Clancy) sau `Larp\bin\` (la LarpCity).
 - **MiniXS 2.2:** copiaza `LarpCity_MiniXS_VictoryBogdy\winmm.dll` si `tr_yama\` langa `MiniXS.exe`.
 
-### Instalare din PowerShell
+### Mod linie de comanda pentru `GTA6-RO-Setup.exe`
 ```powershell
-.\scripts\install.ps1 -TargetDir "D:\Games\victory-bogdy"
+.\GTA6-RO-Setup.exe --scan --out scan.txt
+.\GTA6-RO-Setup.exe --install "D:\Games\victory-bogdy" --out result.txt
+.\GTA6-RO-Setup.exe --diag "D:\Games\victory-bogdy" --out diag.txt
+.\GTA6-RO-Setup.exe --uninstall "D:\Games\victory-bogdy"
 ```
 
 ### Partajarea unei singure copii de `tr_yama\` si salvari intre porturi
-- Cu installer-ul:
+- Cu scriptul PowerShell:
   ```powershell
   .\scripts\install.ps1 -Variant VODKA-RDNA -TargetDir "D:\Games\VODKA-RDNA" -JunctionSource "D:\Games\victory-bogdy\tr_yama"
   ```
 - Sau prin variabila de mediu `GTA6_RO_DIR=D:\Calea\Catre\tr_yama`.
-- Pentru a folosi aceleasi salvari intre porturi (dupa backup), leaga folderul `7952987A\saves` prin NTFS Junction:
-  ```cmd
-  mklink /J "D:\Games\VODKA\data\7952987A\saves" "D:\Games\Larp\data\7952987A\saves"
-  mklink /J "D:\Games\VODKA-RDNA\data\7952987A\saves" "D:\Games\Larp\data\7952987A\saves"
-  mklink /J "%LOCALAPPDATA%\VIctoryBogdy\data\7952987A\saves" "D:\Games\Larp\data\7952987A\saves"
-  ```
 
 ### Verificare in log
-Dupa prima pornire a jocului, deschide `tr_yama\tr_yama.log`. Instalarea e activa cand apar:
+Dupa prima pornire a jocului, deschide `tr_yama\tr_yama.log` (sau apasa **Diagnoza** in `GTA6-RO-Setup.exe`). Instalarea e activa cand apar:
 ```text
 [gta6-ro] hook installed | base=0x... size=0xb06d000 call_site=+0x3758453 trampoline=0x...
 [gta6-ro] active | dir=...\tr_yama | enabled=true | safe_font=true | files=7 | entries=572131 | dump_en=false | dump_banks=false

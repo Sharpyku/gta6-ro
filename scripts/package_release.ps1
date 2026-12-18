@@ -1,5 +1,5 @@
 param(
-    [string]$Version = "v1.1",
+    [string]$Version = "v1.18",
     [string]$PrebuiltDll = ""
 )
 
@@ -8,22 +8,55 @@ $RepoRoot = Split-Path -Parent $PSScriptRoot
 $DistDir = Join-Path $RepoRoot "dist"
 $StageDir = Join-Path $DistDir "stage_$Version"
 $ZipPath = Join-Path $DistDir "GTA6-RO-$Version.zip"
+$SetupOutPath = Join-Path $DistDir "GTA6-RO-Setup.exe"
 
-if ($PrebuiltDll -and (Test-Path -LiteralPath $PrebuiltDll)) {
-    $DllSrc = $PrebuiltDll
-} else {
-    Push-Location $RepoRoot
-    try {
-        cargo test --release
-        if ($LASTEXITCODE -ne 0) { throw "cargo test --release failed" }
-        cargo build --release
-        if ($LASTEXITCODE -ne 0) { throw "cargo build --release failed" }
-    } finally {
-        Pop-Location
+New-Item -ItemType Directory -Force -Path $DistDir | Out-Null
+
+# Ensure MSVC linker is available if run from a bare shell
+$needVcvars = -not (Get-Command "link.exe" -ErrorAction SilentlyContinue)
+$vcvars = "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars64.bat"
+
+function Invoke-Cargo {
+    param([string]$CargoCmd)
+    if ($needVcvars -and (Test-Path -LiteralPath $vcvars)) {
+        cmd /c "call `"$vcvars`" >nul && $CargoCmd"
+    } else {
+        cmd /c $CargoCmd
     }
-    $DllSrc = Join-Path $RepoRoot "target\release\winmm.dll"
+    if ($LASTEXITCODE -ne 0) {
+        throw "Cargo command failed: $CargoCmd"
+    }
 }
 
+Push-Location $RepoRoot
+try {
+    if ($PrebuiltDll -and (Test-Path -LiteralPath $PrebuiltDll)) {
+        $DllSrc = $PrebuiltDll
+    } else {
+        Invoke-Cargo "cargo test --offline --release -p gta6-ro"
+        Invoke-Cargo "cargo build --offline --release -p gta6-ro"
+        $DllSrc = Join-Path $RepoRoot "target\release\winmm.dll"
+    }
+
+    $env:GTA6_RO_DLL = $DllSrc
+    Invoke-Cargo "cargo test --offline --release -p gta6-ro-setup"
+    Invoke-Cargo "cargo build --offline --release -p gta6-ro-setup"
+    Remove-Item Env:GTA6_RO_DLL -ErrorAction SilentlyContinue
+} finally {
+    Pop-Location
+}
+
+$SetupBuilt = Join-Path $RepoRoot "target\release\GTA6-RO-Setup.exe"
+if (-not (Test-Path -LiteralPath $SetupBuilt -PathType Leaf)) {
+    throw "Nu am gasit executabilul compilat: $SetupBuilt"
+}
+Copy-Item -LiteralPath $SetupBuilt -Destination $SetupOutPath -Force
+
+$setupHash = (Get-FileHash -LiteralPath $SetupOutPath -Algorithm SHA256).Hash.ToLower()
+"$setupHash  GTA6-RO-Setup.exe" | Set-Content -LiteralPath "$SetupOutPath.sha256" -Encoding ascii
+$setupSizeMB = [math]::Round((Get-Item -LiteralPath $SetupOutPath).Length / 1MB, 2)
+
+# Build portable ZIP fallback as well (for Linux/Proton/manual power users)
 if (Test-Path -LiteralPath $StageDir) { Remove-Item -LiteralPath $StageDir -Recurse -Force }
 if (Test-Path -LiteralPath $ZipPath) { Remove-Item -LiteralPath $ZipPath -Force }
 
@@ -39,6 +72,7 @@ Copy-Item -Path "$RepoRoot\tr_yama\[0-9][0-9]_*.tsv" -Destination "$StageDir\tr_
 Copy-Item -LiteralPath "$RepoRoot\tr_yama\tr_yama.ini" -Destination "$StageDir\tr_yama\tr_yama.ini" -Force
 Copy-Item -LiteralPath "$RepoRoot\scripts\install.ps1" -Destination "$StageDir\scripts\install.ps1" -Force
 Copy-Item -LiteralPath "$RepoRoot\INSTALEAZA.cmd" -Destination "$StageDir\INSTALEAZA.cmd" -Force
+Copy-Item -LiteralPath "$SetupOutPath" -Destination "$StageDir\GTA6-RO-Setup.exe" -Force
 Copy-Item -LiteralPath "$RepoRoot\README.md" -Destination "$StageDir\README.md" -Force
 Copy-Item -LiteralPath "$RepoRoot\LICENSE" -Destination "$StageDir\LICENSE" -Force
 
@@ -64,6 +98,8 @@ Compress-Archive -Path "$StageDir\*" -DestinationPath $ZipPath -CompressionLevel
 Remove-Item -LiteralPath $StageDir -Recurse -Force
 
 $zipHash = (Get-FileHash -LiteralPath $ZipPath -Algorithm SHA256).Hash.ToLower()
+"$zipHash  GTA6-RO-$Version.zip" | Set-Content -LiteralPath "$ZipPath.sha256" -Encoding ascii
 $zipSizeMB = [math]::Round((Get-Item -LiteralPath $ZipPath).Length / 1MB, 2)
-Write-Host "Built: $ZipPath ($zipSizeMB MB)"
-Write-Host "SHA256: $zipHash"
+
+Write-Host "Built Setup EXE : $SetupOutPath ($setupSizeMB MB) | SHA256: $setupHash"
+Write-Host "Built Portable ZIP: $ZipPath ($zipSizeMB MB) | SHA256: $zipHash"

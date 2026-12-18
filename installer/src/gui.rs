@@ -1,0 +1,1183 @@
+//! Pure Win32 Light Theme GUI for GTA6-RO Setup, Updater & Diagnostics.
+#![allow(non_camel_case_types, non_snake_case)]
+
+use std::cell::RefCell;
+use std::ffi::c_void;
+use std::mem::{size_of, zeroed};
+use std::path::PathBuf;
+use std::ptr;
+
+use crate::payload;
+use crate::ports::{
+    CheckLevel, PortTarget, diagnose_port, install_to_port, resolve_user_selection, scan_for_ports,
+    uninstall_from_port,
+};
+
+type HWND = *mut c_void;
+type HINSTANCE = *mut c_void;
+type HBRUSH = *mut c_void;
+type HFONT = *mut c_void;
+type HDC = *mut c_void;
+type HPEN = *mut c_void;
+type HGDIOBJ = *mut c_void;
+type LRESULT = isize;
+type WPARAM = usize;
+type LPARAM = isize;
+
+const WS_OVERLAPPED: u32 = 0x0000_0000;
+const WS_CAPTION: u32 = 0x00C0_0000;
+const WS_SYSMENU: u32 = 0x0008_0000;
+const WS_MINIMIZEBOX: u32 = 0x0002_0000;
+const WS_VISIBLE: u32 = 0x1000_0000;
+const WS_CHILD: u32 = 0x4000_0000;
+const WS_TABSTOP: u32 = 0x0001_0000;
+const WS_BORDER: u32 = 0x0080_0000;
+const WS_VSCROLL: u32 = 0x0020_0000;
+
+const LBS_NOTIFY: u32 = 0x0001;
+const LBS_NOINTEGRALHEIGHT: u32 = 0x0100;
+const ES_MULTILINE: u32 = 0x0004;
+const ES_READONLY: u32 = 0x0800;
+const ES_AUTOVSCROLL: u32 = 0x0040;
+const BS_PUSHBUTTON: u32 = 0x0000;
+const BS_OWNERDRAW: u32 = 0x000B;
+
+const WM_CREATE: u32 = 0x0001;
+const WM_DESTROY: u32 = 0x0002;
+const WM_PAINT: u32 = 0x000F;
+const WM_SETFONT: u32 = 0x0030;
+const WM_COMMAND: u32 = 0x0111;
+const WM_CTLCOLOREDIT: u32 = 0x0133;
+const WM_CTLCOLORLISTBOX: u32 = 0x0134;
+const WM_CTLCOLORBTN: u32 = 0x0135;
+const WM_CTLCOLORSTATIC: u32 = 0x0138;
+const WM_DRAWITEM: u32 = 0x002B;
+
+const LB_ADDSTRING: u32 = 0x0180;
+const LB_RESETCONTENT: u32 = 0x0184;
+const LB_GETCURSEL: u32 = 0x0188;
+const LB_SETCURSEL: u32 = 0x0186;
+const LBN_SELCHANGE: u16 = 1;
+const BN_CLICKED: u16 = 0;
+
+const SW_SHOW: i32 = 5;
+const TRANSPARENT: i32 = 1;
+const PS_SOLID: i32 = 0;
+const DT_CENTER: u32 = 0x0001;
+const DT_VCENTER: u32 = 0x0004;
+const DT_SINGLELINE: u32 = 0x0020;
+
+const MB_OK: u32 = 0x0000_0000;
+const MB_YESNO: u32 = 0x0000_0004;
+const MB_ICONINFORMATION: u32 = 0x0000_0040;
+const MB_ICONWARNING: u32 = 0x0000_0030;
+const MB_ICONERROR: u32 = 0x0000_0010;
+const IDYES: i32 = 6;
+
+const OFN_FILEMUSTEXIST: u32 = 0x0000_1000;
+const OFN_PATHMUSTEXIST: u32 = 0x0000_0800;
+const OFN_NOCHANGEDIR: u32 = 0x0000_0008;
+
+const IDC_ARROW: usize = 32512;
+const CS_HREDRAW: u32 = 0x0002;
+const CS_VREDRAW: u32 = 0x0001;
+
+const ID_LIST_PORTS: isize = 101;
+const ID_BTN_RESCAN: isize = 102;
+const ID_BTN_BROWSE: isize = 103;
+const ID_BTN_INSTALL: isize = 104;
+const ID_BTN_DIAG: isize = 105;
+const ID_BTN_UNINSTALL: isize = 106;
+const ID_EDIT_LOG: isize = 107;
+const ID_BTN_TIKTOK: isize = 108;
+const ID_BTN_GITHUB: isize = 109;
+const ID_LBL_TITLE: isize = 110;
+const ID_LBL_SUB: isize = 111;
+const ID_LBL_SEC1: isize = 112;
+const ID_LBL_SEC2: isize = 113;
+const ID_LBL_STATUS: isize = 114;
+
+const fn rgb(r: u8, g: u8, b: u8) -> u32 {
+    (r as u32) | ((g as u32) << 8) | ((b as u32) << 16)
+}
+
+// Light Theme Enterprise Palette (strictly light mode)
+const COL_BG_WINDOW: u32 = rgb(248, 250, 252); // #f8fafc Slate-50
+const COL_BG_CARD: u32 = rgb(255, 255, 255); // #ffffff
+const COL_BORDER: u32 = rgb(203, 213, 225); // #cbd5e1
+const COL_TEXT_PRIMARY: u32 = rgb(15, 23, 42); // #0f172a
+const COL_TEXT_MUTED: u32 = rgb(71, 85, 105); // #475569
+const COL_ACCENT: u32 = rgb(37, 99, 235); // #2563eb
+const COL_ACCENT_DARK: u32 = rgb(29, 78, 216); // #1d4ed8
+const COL_OK: u32 = rgb(4, 120, 87); // #047857
+const COL_WARN: u32 = rgb(180, 83, 9); // #b45309
+const COL_ERR: u32 = rgb(185, 28, 28); // #b91c1c
+
+#[repr(C)]
+struct WNDCLASSEXW {
+    cbSize: u32,
+    style: u32,
+    lpfnWndProc: unsafe extern "system" fn(HWND, u32, WPARAM, LPARAM) -> LRESULT,
+    cbClsExtra: i32,
+    cbWndExtra: i32,
+    hInstance: HINSTANCE,
+    hIcon: *mut c_void,
+    hCursor: *mut c_void,
+    hbrBackground: HBRUSH,
+    lpszMenuName: *const u16,
+    lpszClassName: *const u16,
+    hIconSm: *mut c_void,
+}
+
+#[repr(C)]
+struct POINT {
+    x: i32,
+    y: i32,
+}
+
+#[repr(C)]
+struct MSG {
+    hwnd: HWND,
+    message: u32,
+    wParam: WPARAM,
+    lParam: LPARAM,
+    time: u32,
+    pt: POINT,
+}
+
+#[repr(C)]
+struct RECT {
+    left: i32,
+    top: i32,
+    right: i32,
+    bottom: i32,
+}
+
+#[repr(C)]
+struct PAINTSTRUCT {
+    hdc: HDC,
+    fErase: i32,
+    rcPaint: RECT,
+    fRestore: i32,
+    fIncUpdate: i32,
+    rgbReserved: [u8; 32],
+}
+
+#[repr(C)]
+struct DRAWITEMSTRUCT {
+    CtlType: u32,
+    CtlID: u32,
+    itemID: u32,
+    itemAction: u32,
+    itemState: u32,
+    hwndItem: HWND,
+    hDC: HDC,
+    rcItem: RECT,
+    itemData: usize,
+}
+
+#[repr(C)]
+struct OPENFILENAMEW {
+    lStructSize: u32,
+    hwndOwner: HWND,
+    hInstance: HINSTANCE,
+    lpstrFilter: *const u16,
+    lpstrCustomFilter: *mut u16,
+    nMaxCustFilter: u32,
+    nFilterIndex: u32,
+    lpstrFile: *mut u16,
+    nMaxFile: u32,
+    lpstrFileTitle: *mut u16,
+    nMaxFileTitle: u32,
+    lpstrInitialDir: *const u16,
+    lpstrTitle: *const u16,
+    Flags: u32,
+    nFileOffset: u16,
+    nFileExtension: u16,
+    lpstrDefExt: *const u16,
+    lCustData: isize,
+    lpfnHook: *const c_void,
+    lpTemplateName: *const u16,
+    pvReserved: *mut c_void,
+    dwReserved: u32,
+    FlagsEx: u32,
+}
+
+const _: () = assert!(size_of::<OPENFILENAMEW>() == 152);
+
+#[link(name = "kernel32")]
+unsafe extern "system" {
+    fn GetModuleHandleW(lpModuleName: *const u16) -> HINSTANCE;
+    fn MulDiv(nNumber: i32, nNumerator: i32, nDenominator: i32) -> i32;
+}
+
+#[link(name = "user32")]
+unsafe extern "system" {
+    fn RegisterClassExW(lpwcx: *const WNDCLASSEXW) -> u16;
+    fn CreateWindowExW(
+        dwExStyle: u32,
+        lpClassName: *const u16,
+        lpWindowName: *const u16,
+        dwStyle: u32,
+        X: i32,
+        Y: i32,
+        nWidth: i32,
+        nHeight: i32,
+        hWndParent: HWND,
+        hMenu: *mut c_void,
+        hInstance: HINSTANCE,
+        lpParam: *mut c_void,
+    ) -> HWND;
+    fn ShowWindow(hWnd: HWND, nCmdShow: i32) -> i32;
+    fn UpdateWindow(hWnd: HWND) -> i32;
+    fn GetMessageW(lpMsg: *mut MSG, hWnd: HWND, wMsgFilterMin: u32, wMsgFilterMax: u32) -> i32;
+    fn TranslateMessage(lpMsg: *const MSG) -> i32;
+    fn DispatchMessageW(lpMsg: *const MSG) -> LRESULT;
+    fn PostQuitMessage(nExitCode: i32);
+    fn DefWindowProcW(hWnd: HWND, Msg: u32, wParam: WPARAM, lParam: LPARAM) -> LRESULT;
+    fn SendMessageW(hWnd: HWND, Msg: u32, wParam: WPARAM, lParam: LPARAM) -> LRESULT;
+    fn SetWindowTextW(hWnd: HWND, lpString: *const u16) -> i32;
+    fn GetDlgItem(hDlg: HWND, nIDDlgItem: i32) -> HWND;
+    fn LoadCursorW(hInstance: HINSTANCE, lpCursorName: *const u16) -> *mut c_void;
+    fn GetSystemMetrics(nIndex: i32) -> i32;
+    fn BeginPaint(hWnd: HWND, lpPaint: *mut PAINTSTRUCT) -> HDC;
+    fn EndPaint(hWnd: HWND, lpPaint: *const PAINTSTRUCT) -> i32;
+    fn FillRect(hDC: HDC, lprc: *const RECT, hbr: HBRUSH) -> i32;
+    fn DrawTextW(hdc: HDC, lpchText: *const u16, cchText: i32, lprc: *mut RECT, format: u32) -> i32;
+    fn MessageBoxW(hWnd: HWND, lpText: *const u16, lpCaption: *const u16, uType: u32) -> i32;
+    fn EnableWindow(hWnd: HWND, bEnable: i32) -> i32;
+    fn InvalidateRect(hWnd: HWND, lpRect: *const RECT, bErase: i32) -> i32;
+    fn GetDpiForSystem() -> u32;
+}
+
+#[link(name = "gdi32")]
+unsafe extern "system" {
+    fn CreateSolidBrush(color: u32) -> HBRUSH;
+    fn CreatePen(iStyle: i32, cWidth: i32, color: u32) -> HPEN;
+    fn SelectObject(hdc: HDC, h: HGDIOBJ) -> HGDIOBJ;
+    fn DeleteObject(ho: HGDIOBJ) -> i32;
+    fn RoundRect(hdc: HDC, left: i32, top: i32, right: i32, bottom: i32, width: i32, height: i32) -> i32;
+    fn SetTextColor(hdc: HDC, color: u32) -> u32;
+    fn SetBkColor(hdc: HDC, color: u32) -> u32;
+    fn SetBkMode(hdc: HDC, mode: i32) -> i32;
+    fn CreateFontW(
+        cHeight: i32,
+        cWidth: i32,
+        cEscapement: i32,
+        cOrientation: i32,
+        cWeight: i32,
+        bItalic: u32,
+        bUnderline: u32,
+        bStrikeOut: u32,
+        iCharSet: u32,
+        iOutPrecision: u32,
+        iClipPrecision: u32,
+        iQuality: u32,
+        iPitchAndFamily: u32,
+        pszFaceName: *const u16,
+    ) -> HFONT;
+}
+
+#[link(name = "comctl32")]
+unsafe extern "system" {
+    fn InitCommonControlsEx(picce: *const u64) -> i32;
+}
+
+#[link(name = "comdlg32")]
+unsafe extern "system" {
+    fn GetOpenFileNameW(lpofn: *mut OPENFILENAMEW) -> i32;
+}
+
+#[link(name = "shell32")]
+unsafe extern "system" {
+    fn ShellExecuteW(
+        hwnd: HWND,
+        lpOperation: *const u16,
+        lpFile: *const u16,
+        lpParameters: *const u16,
+        lpDirectory: *const u16,
+        nShowCmd: i32,
+    ) -> isize;
+}
+
+fn wide(s: &str) -> Vec<u16> {
+    s.encode_utf16().chain(std::iter::once(0)).collect()
+}
+
+struct AppState {
+    dpi: i32,
+    ports: Vec<PortTarget>,
+    selected_idx: Option<usize>,
+    status_color: u32,
+    br_bg: HBRUSH,
+    br_card: HBRUSH,
+    br_accent: HBRUSH,
+    br_accent_dark: HBRUSH,
+    pen_border: HPEN,
+    font_title: HFONT,
+    font_bold: HFONT,
+    font_body: HFONT,
+    font_mono: HFONT,
+}
+
+thread_local! {
+    static STATE: RefCell<Option<AppState>> = const { RefCell::new(None) };
+}
+
+fn px(v: i32, dpi: i32) -> i32 {
+    unsafe { MulDiv(v, dpi, 96) }
+}
+
+fn make_font(dpi: i32, pt: i32, weight: i32, face: &str) -> HFONT {
+    let height = -px(pt, dpi);
+    let f = wide(face);
+    unsafe {
+        CreateFontW(
+            height,
+            0,
+            0,
+            0,
+            weight,
+            0,
+            0,
+            0,
+            1, // DEFAULT_CHARSET
+            0,
+            0,
+            5, // CLEARTYPE_QUALITY
+            0,
+            f.as_ptr(),
+        )
+    }
+}
+
+fn create_ctrl(
+    parent: HWND,
+    class: &str,
+    text: &str,
+    style: u32,
+    x: i32,
+    y: i32,
+    w: i32,
+    h: i32,
+    id: isize,
+    font: HFONT,
+    dpi: i32,
+) -> HWND {
+    let cls = wide(class);
+    let txt = wide(text);
+    unsafe {
+        let h = CreateWindowExW(
+            0,
+            cls.as_ptr(),
+            txt.as_ptr(),
+            WS_CHILD | WS_VISIBLE | style,
+            px(x, dpi),
+            px(y, dpi),
+            px(w, dpi),
+            px(h, dpi),
+            parent,
+            id as *mut c_void,
+            GetModuleHandleW(ptr::null()),
+            ptr::null_mut(),
+        );
+        if !h.is_null() && !font.is_null() {
+            SendMessageW(h, WM_SETFONT, font as usize, 1);
+        }
+        h
+    }
+}
+
+fn msgbox(hwnd: HWND, title: &str, body: &str, flags: u32) -> i32 {
+    let t = wide(title);
+    let b = wide(body);
+    unsafe { MessageBoxW(hwnd, b.as_ptr(), t.as_ptr(), flags) }
+}
+
+fn set_log_text(hwnd: HWND, text: &str) {
+    let w = wide(text);
+    unsafe {
+        let h = GetDlgItem(hwnd, ID_EDIT_LOG as i32);
+        SetWindowTextW(h, w.as_ptr());
+    }
+}
+
+fn refresh_ui_selection(hwnd: HWND) {
+    STATE.with(|cell| {
+        let mut guard = cell.borrow_mut();
+        let Some(st) = guard.as_mut() else {
+            return;
+        };
+
+        let status_hwnd = unsafe { GetDlgItem(hwnd, ID_LBL_STATUS as i32) };
+        let install_hwnd = unsafe { GetDlgItem(hwnd, ID_BTN_INSTALL as i32) };
+        let diag_hwnd = unsafe { GetDlgItem(hwnd, ID_BTN_DIAG as i32) };
+        let uninst_hwnd = unsafe { GetDlgItem(hwnd, ID_BTN_UNINSTALL as i32) };
+
+        if let Some(idx) = st.selected_idx.and_then(|i| st.ports.get(i)) {
+            let dll_ok = idx.dll_path().is_file();
+            let tsv_n = idx.tsv_count();
+            let (status_txt, col) = if dll_ok && tsv_n == 7 {
+                (
+                    format!(
+                        "Port: {}  |  Status: INSTALAT ({}/7 fisiere RO + {})",
+                        idx.variant.display_name(),
+                        tsv_n,
+                        idx.dll_name
+                    ),
+                    COL_OK,
+                )
+            } else if dll_ok || tsv_n > 0 {
+                (
+                    format!(
+                        "Port: {}  |  Status: INCOMPLET ({}/7 fisiere RO, DLL {})",
+                        idx.variant.display_name(),
+                        tsv_n,
+                        if dll_ok { "OK" } else { "LIPSESTE" }
+                    ),
+                    if !dll_ok { COL_ERR } else { COL_WARN },
+                )
+            } else {
+                (
+                    format!(
+                        "Port: {}  |  Status: NEINSTALAT (gata de instalare)",
+                        idx.variant.display_name()
+                    ),
+                    COL_ACCENT,
+                )
+            };
+            st.status_color = col;
+            let sw = wide(&status_txt);
+            unsafe {
+                SetWindowTextW(status_hwnd, sw.as_ptr());
+                EnableWindow(install_hwnd, 1);
+                EnableWindow(diag_hwnd, 1);
+                EnableWindow(uninst_hwnd, if dll_ok || tsv_n > 0 { 1 } else { 0 });
+                InvalidateRect(status_hwnd, ptr::null(), 1);
+            }
+        } else {
+            st.status_color = COL_WARN;
+            let sw = wide("Nu a fost detectat automat niciun port. Apasa 'Alege manual (.exe)...'.");
+            unsafe {
+                SetWindowTextW(status_hwnd, sw.as_ptr());
+                EnableWindow(install_hwnd, 0);
+                EnableWindow(diag_hwnd, 0);
+                EnableWindow(uninst_hwnd, 0);
+                InvalidateRect(status_hwnd, ptr::null(), 1);
+            }
+        }
+    });
+}
+
+fn populate_ports_list(hwnd: HWND, new_ports: Vec<PortTarget>, select_root: Option<&PathBuf>) {
+    STATE.with(|cell| {
+        let mut guard = cell.borrow_mut();
+        let Some(st) = guard.as_mut() else {
+            return;
+        };
+        st.ports = new_ports;
+        let list_hwnd = unsafe { GetDlgItem(hwnd, ID_LIST_PORTS as i32) };
+        unsafe { SendMessageW(list_hwnd, LB_RESETCONTENT, 0, 0) };
+
+        let mut pick_idx = None;
+        for (i, p) in st.ports.iter().enumerate() {
+            let tag = if p.is_installed() {
+                "[INSTALAT RO]"
+            } else {
+                "[Neinstalat]"
+            };
+            let label = format!("{}  {} — {}", tag, p.variant.display_name(), p.root_dir.display());
+            let lw = wide(&label);
+            unsafe { SendMessageW(list_hwnd, LB_ADDSTRING, 0, lw.as_ptr() as LPARAM) };
+            if select_root.is_some_and(|r| r == &p.root_dir) {
+                pick_idx = Some(i);
+            }
+        }
+        if pick_idx.is_none() && !st.ports.is_empty() {
+            pick_idx = Some(0);
+        }
+        st.selected_idx = pick_idx;
+        if let Some(i) = pick_idx {
+            unsafe { SendMessageW(list_hwnd, LB_SETCURSEL, i, 0) };
+        }
+    });
+
+    refresh_ui_selection(hwnd);
+}
+
+fn run_scan(hwnd: HWND, initial: bool) {
+    let ports = scan_for_ports();
+    let count = ports.len();
+    populate_ports_list(hwnd, ports, None);
+    let msg = if count == 0 {
+        "Nu am gasit automat niciun port pe discuri.\r\n\
+         Apasa butonul 'Alege manual (.exe)...' si selecteaza victory-amd.exe, vodka.exe, larp.exe, clancy.exe sau MiniXS.exe."
+            .to_string()
+    } else {
+        format!(
+            "Scanare completa: am gasit {count} port(uri) GTA VI pe PC.\r\n\
+             Selecteaza portul din lista de mai sus si apasa butonul albastru INSTALEAZA / ACTUALIZEAZA."
+        )
+    };
+    if initial || count == 0 || count > 0 {
+        set_log_text(hwnd, &msg);
+    }
+}
+
+fn browse_for_port(hwnd: HWND) {
+    let mut file_buf = vec![0u16; 1024];
+    let filter = wide(
+        "Port GTA VI (*.exe)\0victory-amd.exe;victory.exe;vodka.exe;Clancy Launcher.exe;clancy.exe;larp.exe;MiniXS.exe;*.exe\0Toate fisierele (*.*)\0*.*\0\0",
+    );
+    let title = wide("Selecteaza executabilul portului (ex: victory-amd.exe, vodka.exe, larp.exe)");
+
+    let mut ofn: OPENFILENAMEW = unsafe { zeroed() };
+    ofn.lStructSize = size_of::<OPENFILENAMEW>() as u32;
+    ofn.hwndOwner = hwnd;
+    ofn.lpstrFilter = filter.as_ptr();
+    ofn.nFilterIndex = 1;
+    ofn.lpstrFile = file_buf.as_mut_ptr();
+    ofn.nMaxFile = file_buf.len() as u32;
+    ofn.lpstrTitle = title.as_ptr();
+    ofn.Flags = OFN_FILEMUSTEXIST | OFN_PATHMUSTEXIST | OFN_NOCHANGEDIR;
+
+    let ok = unsafe { GetOpenFileNameW(&mut ofn) };
+    if ok == 0 {
+        return;
+    }
+
+    let end = file_buf.iter().position(|&c| c == 0).unwrap_or(file_buf.len());
+    let path_str = String::from_utf16_lossy(&file_buf[..end]);
+    let picked = PathBuf::from(path_str);
+
+    match resolve_user_selection(&picked) {
+        Ok(target) => {
+            let root = target.root_dir.clone();
+            STATE.with(|cell| {
+                let mut guard = cell.borrow_mut();
+                if let Some(st) = guard.as_mut() {
+                    if !st.ports.iter().any(|p| p.root_dir == root) {
+                        st.ports.push(target);
+                    }
+                    let updated = st.ports.clone();
+                    drop(guard);
+                    populate_ports_list(hwnd, updated, Some(&root));
+                }
+            });
+            set_log_text(
+                hwnd,
+                &format!(
+                    "Port adaugat din selectia manuala: {}\r\nApasa INSTALEAZA / ACTUALIZEAZA pentru a instala traducerea.",
+                    root.display()
+                ),
+            );
+        }
+        Err(err) => {
+            let msg = err.to_ro_message();
+            set_log_text(hwnd, &msg);
+            msgbox(hwnd, "Folder incorect selectat", &msg, MB_OK | MB_ICONWARNING);
+        }
+    }
+}
+
+fn do_install(hwnd: HWND) {
+    let target = STATE.with(|cell| {
+        let guard = cell.borrow();
+        guard
+            .as_ref()
+            .and_then(|st| st.selected_idx.and_then(|i| st.ports.get(i)).cloned())
+    });
+    let Some(target) = target else {
+        return;
+    };
+
+    let entries = match payload::get_payload() {
+        Ok(e) => e,
+        Err(e) => {
+            set_log_text(hwnd, &e);
+            msgbox(hwnd, "Eroare pachet intern", &e, MB_OK | MB_ICONERROR);
+            return;
+        }
+    };
+
+    set_log_text(hwnd, "Se instaleaza fisierele si se verifica integritatea SHA-256...");
+    match install_to_port(&target, entries) {
+        Ok(rep) => {
+            let updated_ports = STATE.with(|cell| cell.borrow().as_ref().map(|s| s.ports.clone()).unwrap_or_default());
+            populate_ports_list(hwnd, updated_ports, Some(&target.root_dir));
+
+            if rep.defender_blocked {
+                let alert = format!(
+                    "ATENTIE — WINDOWS DEFENDER / ANTIVIRUS!\r\n\r\n\
+                     Fisierul {} a fost blocat sau sters imediat dupa copiere de antivirus.\r\n\
+                     Traducerea a copiat toate cele {}/7 fisiere TSV, dar fara DLL jocul va porni in engleza.\r\n\r\
+                     Solutie: Deschide Windows Security -> Virus & threat protection -> Exclusions -> adauga folderul:\r\n{}\r\n\
+                     Apoi apasa din nou INSTALEAZA / ACTUALIZEAZA.",
+                    rep.dll_path.display(),
+                    rep.tsv_written,
+                    target.dll_dir.display()
+                );
+                set_log_text(hwnd, &alert);
+                msgbox(hwnd, "Actiune necesara: Antivirus", &alert, MB_OK | MB_ICONWARNING);
+            } else {
+                let ini_note = if rep.ini_preserved {
+                    "Configuratia tr_yama.ini existenta a fost pastrata."
+                } else {
+                    "Configuratia implicita tr_yama.ini a fost instalata."
+                };
+                let ok_msg = format!(
+                    "INSTALARE REUSITA!\r\n\r\n\
+                     • Port: {}\r\n\
+                     • DLL verificat (SHA-256): {}\r\n\
+                     • Traduceri copiate: {}/7 fisiere TSV (572.131 intrari) in {}\r\n\
+                     • {}\r\n\
+                     • Salvarile jocului nu au fost atinse.\r\n\r\n\
+                     PAS URMATOR:\r\n{}",
+                    rep.variant.display_name(),
+                    rep.dll_path.display(),
+                    rep.tsv_written,
+                    rep.tr_dir.display(),
+                    ini_note,
+                    rep.note
+                );
+                set_log_text(hwnd, &ok_msg);
+                msgbox(hwnd, "GATA — GTA VI in Limba Romana", &ok_msg, MB_OK | MB_ICONINFORMATION);
+            }
+        }
+        Err(err) => {
+            set_log_text(hwnd, &err);
+            msgbox(hwnd, "Eroare la instalare", &err, MB_OK | MB_ICONERROR);
+        }
+    }
+}
+
+fn do_diagnose(hwnd: HWND) {
+    let target = STATE.with(|cell| {
+        let guard = cell.borrow();
+        guard
+            .as_ref()
+            .and_then(|st| st.selected_idx.and_then(|i| st.ports.get(i)).cloned())
+    });
+    let Some(target) = target else {
+        return;
+    };
+
+    let rep = diagnose_port(&target, payload::expected_dll_sha256());
+    let text = format!("{}\r\n\r\n{}", rep.summary, rep.details);
+    set_log_text(hwnd, &text);
+    let icon = match rep.overall {
+        CheckLevel::Ok => MB_ICONINFORMATION,
+        CheckLevel::Warn => MB_ICONWARNING,
+        CheckLevel::Error => MB_ICONERROR,
+    };
+    msgbox(hwnd, "Raport Diagnoza GTA6-RO", &text, MB_OK | icon);
+}
+
+fn do_uninstall(hwnd: HWND) {
+    let target = STATE.with(|cell| {
+        let guard = cell.borrow();
+        guard
+            .as_ref()
+            .and_then(|st| st.selected_idx.and_then(|i| st.ports.get(i)).cloned())
+    });
+    let Some(target) = target else {
+        return;
+    };
+
+    let q = format!(
+        "Sigur vrei sa dezinstalezi traducerea GTA6-RO din:\r\n{}\r\n\r\n(Salvarile si fisierele jocului NU vor fi sterse.)",
+        target.root_dir.display()
+    );
+    if msgbox(hwnd, "Confirmare dezinstalare", &q, MB_YESNO | MB_ICONWARNING) != IDYES {
+        return;
+    }
+
+    match uninstall_from_port(&target) {
+        Ok(info) => {
+            let updated_ports = STATE.with(|cell| cell.borrow().as_ref().map(|s| s.ports.clone()).unwrap_or_default());
+            populate_ports_list(hwnd, updated_ports, Some(&target.root_dir));
+            set_log_text(hwnd, &format!("Dezinstalare completa:\r\n{info}"));
+        }
+        Err(err) => {
+            set_log_text(hwnd, &err);
+            msgbox(hwnd, "Eroare la dezinstalare", &err, MB_OK | MB_ICONERROR);
+        }
+    }
+}
+
+fn open_url(hwnd: HWND, url: &str) {
+    let op = wide("open");
+    let u = wide(url);
+    unsafe {
+        ShellExecuteW(hwnd, op.as_ptr(), u.as_ptr(), ptr::null(), ptr::null(), SW_SHOW);
+    }
+}
+
+unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: LPARAM) -> LRESULT {
+    match msg {
+        WM_CREATE => {
+            let dpi = unsafe { GetDpiForSystem() as i32 }.max(96);
+            let br_bg = unsafe { CreateSolidBrush(COL_BG_WINDOW) };
+            let br_card = unsafe { CreateSolidBrush(COL_BG_CARD) };
+            let br_accent = unsafe { CreateSolidBrush(COL_ACCENT) };
+            let br_accent_dark = unsafe { CreateSolidBrush(COL_ACCENT_DARK) };
+            let pen_border = unsafe { CreatePen(PS_SOLID, 1, COL_BORDER) };
+            let font_title = make_font(dpi, 18, 700, "Segoe UI");
+            let font_bold = make_font(dpi, 13, 600, "Segoe UI");
+            let font_body = make_font(dpi, 12, 400, "Segoe UI");
+            let font_mono = make_font(dpi, 12, 400, "Consolas");
+
+            // Header labels
+            create_ctrl(
+                hwnd,
+                "STATIC",
+                "GTA VI in Limba Romana (v1.18)",
+                0,
+                24,
+                16,
+                520,
+                24,
+                ID_LBL_TITLE,
+                font_title,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "STATIC",
+                "Instalator automat, update si diagnoza  •  572.131 texte offline  •  by Ciprian Simion",
+                0,
+                24,
+                42,
+                660,
+                18,
+                ID_LBL_SUB,
+                font_body,
+                dpi,
+            );
+
+            // Section 1: Port list card area
+            create_ctrl(
+                hwnd,
+                "STATIC",
+                "1. Selecteaza portul GTA VI detectat pe PC:",
+                0,
+                24,
+                84,
+                420,
+                20,
+                ID_LBL_SEC1,
+                font_bold,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "LISTBOX",
+                "",
+                WS_BORDER | WS_VSCROLL | WS_TABSTOP | LBS_NOTIFY | LBS_NOINTEGRALHEIGHT,
+                24,
+                108,
+                668,
+                110,
+                ID_LIST_PORTS,
+                font_body,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "Scaneaza din nou",
+                WS_TABSTOP | BS_PUSHBUTTON,
+                24,
+                226,
+                150,
+                32,
+                ID_BTN_RESCAN,
+                font_body,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "Alege manual (.exe)...",
+                WS_TABSTOP | BS_PUSHBUTTON,
+                184,
+                226,
+                185,
+                32,
+                ID_BTN_BROWSE,
+                font_body,
+                dpi,
+            );
+
+            // Section 2: Status & Action buttons
+            create_ctrl(
+                hwnd,
+                "STATIC",
+                "Se cauta porturile...",
+                0,
+                24,
+                274,
+                668,
+                20,
+                ID_LBL_STATUS,
+                font_bold,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "INSTALEAZA / ACTUALIZEAZA",
+                WS_TABSTOP | BS_OWNERDRAW,
+                24,
+                302,
+                260,
+                40,
+                ID_BTN_INSTALL,
+                font_bold,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "Diagnoza (De ce nu merge?)",
+                WS_TABSTOP | BS_PUSHBUTTON,
+                296,
+                302,
+                215,
+                40,
+                ID_BTN_DIAG,
+                font_body,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "Dezinstaleaza",
+                WS_TABSTOP | BS_PUSHBUTTON,
+                523,
+                302,
+                169,
+                40,
+                ID_BTN_UNINSTALL,
+                font_body,
+                dpi,
+            );
+
+            // Section 3: Detailed log / report
+            create_ctrl(
+                hwnd,
+                "STATIC",
+                "2. Jurnal & Detalii Diagnoza:",
+                0,
+                24,
+                356,
+                320,
+                20,
+                ID_LBL_SEC2,
+                font_bold,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "EDIT",
+                "",
+                WS_BORDER | WS_VSCROLL | ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL,
+                24,
+                380,
+                668,
+                138,
+                ID_EDIT_LOG,
+                font_mono,
+                dpi,
+            );
+
+            // Footer buttons
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "TikTok @cipriansimi (Ghid & Suport)",
+                WS_TABSTOP | BS_PUSHBUTTON,
+                24,
+                530,
+                245,
+                30,
+                ID_BTN_TIKTOK,
+                font_body,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "GitHub Releases (Versiuni noi)",
+                WS_TABSTOP | BS_PUSHBUTTON,
+                280,
+                530,
+                225,
+                30,
+                ID_BTN_GITHUB,
+                font_body,
+                dpi,
+            );
+
+            STATE.with(|cell| {
+                *cell.borrow_mut() = Some(AppState {
+                    dpi,
+                    ports: Vec::new(),
+                    selected_idx: None,
+                    status_color: COL_TEXT_PRIMARY,
+                    br_bg,
+                    br_card,
+                    br_accent,
+                    br_accent_dark,
+                    pen_border,
+                    font_title,
+                    font_bold,
+                    font_body,
+                    font_mono,
+                });
+            });
+
+            run_scan(hwnd, true);
+            0
+        }
+        WM_PAINT => {
+            let mut ps: PAINTSTRUCT = unsafe { zeroed() };
+            let hdc = unsafe { BeginPaint(hwnd, &mut ps) };
+            STATE.with(|cell| {
+                if let Some(st) = cell.borrow().as_ref() {
+                    let dpi = st.dpi;
+                    // Top white header strip
+                    let header_rc = RECT {
+                        left: 0,
+                        top: 0,
+                        right: px(720, dpi),
+                        bottom: px(72, dpi),
+                    };
+                    unsafe { FillRect(hdc, &header_rc, st.br_card) };
+
+                    // Subtle border below header + card behind buttons
+                    let old_pen = unsafe { SelectObject(hdc, st.pen_border) };
+                    let old_br = unsafe { SelectObject(hdc, st.br_card) };
+                    unsafe {
+                        RoundRect(
+                            hdc,
+                            px(14, dpi),
+                            px(78, dpi),
+                            px(702, dpi),
+                            px(522, dpi),
+                            px(8, dpi),
+                            px(8, dpi),
+                        );
+                        SelectObject(hdc, old_br);
+                        SelectObject(hdc, old_pen);
+                    }
+                }
+            });
+            unsafe { EndPaint(hwnd, &ps) };
+            0
+        }
+        WM_DRAWITEM => {
+            let dis = unsafe { &*(lparam as *const DRAWITEMSTRUCT) };
+            if dis.CtlID == ID_BTN_INSTALL as u32 {
+                STATE.with(|cell| {
+                    if let Some(st) = cell.borrow().as_ref() {
+                        let pressed = (dis.itemState & 0x0001) != 0;
+                        let disabled = (dis.itemState & 0x0004) != 0;
+                        let fill_br = if disabled {
+                            unsafe { CreateSolidBrush(rgb(148, 163, 184)) }
+                        } else if pressed {
+                            st.br_accent_dark
+                        } else {
+                            st.br_accent
+                        };
+                        let mut rc = RECT {
+                            left: dis.rcItem.left,
+                            top: dis.rcItem.top,
+                            right: dis.rcItem.right,
+                            bottom: dis.rcItem.bottom,
+                        };
+                        let pen = unsafe { CreatePen(PS_SOLID, 1, COL_ACCENT_DARK) };
+                        let old_pen = unsafe { SelectObject(dis.hDC, pen) };
+                        let old_br = unsafe { SelectObject(dis.hDC, fill_br) };
+                        unsafe {
+                            RoundRect(dis.hDC, rc.left, rc.top, rc.right, rc.bottom, 8, 8);
+                            SetBkMode(dis.hDC, TRANSPARENT);
+                            SetTextColor(dis.hDC, rgb(255, 255, 255));
+                            let old_f = SelectObject(dis.hDC, st.font_bold);
+                            let txt = wide("INSTALEAZA / ACTUALIZEAZA");
+                            DrawTextW(
+                                dis.hDC,
+                                txt.as_ptr(),
+                                -1,
+                                &mut rc,
+                                DT_CENTER | DT_VCENTER | DT_SINGLELINE,
+                            );
+                            SelectObject(dis.hDC, old_f);
+                            SelectObject(dis.hDC, old_br);
+                            SelectObject(dis.hDC, old_pen);
+                            DeleteObject(pen);
+                            if disabled {
+                                DeleteObject(fill_br);
+                            }
+                        }
+                    }
+                });
+                return 1;
+            }
+            0
+        }
+        WM_CTLCOLORSTATIC => {
+            let hdc = wparam as HDC;
+            let ctrl = lparam as HWND;
+            let mut result: LRESULT = 0;
+            STATE.with(|cell| {
+                if let Some(st) = cell.borrow().as_ref() {
+                    let is_header = unsafe {
+                        ctrl == GetDlgItem(hwnd, ID_LBL_TITLE as i32)
+                            || ctrl == GetDlgItem(hwnd, ID_LBL_SUB as i32)
+                    };
+                    let is_status = unsafe { ctrl == GetDlgItem(hwnd, ID_LBL_STATUS as i32) };
+                    let is_sub = unsafe { ctrl == GetDlgItem(hwnd, ID_LBL_SUB as i32) };
+                    let col = if is_status {
+                        st.status_color
+                    } else if is_sub {
+                        COL_TEXT_MUTED
+                    } else {
+                        COL_TEXT_PRIMARY
+                    };
+                    unsafe {
+                        SetTextColor(hdc, col);
+                        SetBkColor(hdc, COL_BG_CARD);
+                    }
+                    let _ = is_header;
+                    result = st.br_card as LRESULT;
+                }
+            });
+            result
+        }
+        WM_CTLCOLOREDIT | WM_CTLCOLORLISTBOX | WM_CTLCOLORBTN => {
+            let hdc = wparam as HDC;
+            let mut result: LRESULT = 0;
+            STATE.with(|cell| {
+                if let Some(st) = cell.borrow().as_ref() {
+                    unsafe {
+                        SetTextColor(hdc, COL_TEXT_PRIMARY);
+                        SetBkColor(hdc, COL_BG_CARD);
+                    }
+                    result = st.br_card as LRESULT;
+                }
+            });
+            result
+        }
+        WM_COMMAND => {
+            let id = (wparam & 0xFFFF) as isize;
+            let code = ((wparam >> 16) & 0xFFFF) as u16;
+            match (id, code) {
+                (ID_LIST_PORTS, LBN_SELCHANGE) => {
+                    let list_hwnd = unsafe { GetDlgItem(hwnd, ID_LIST_PORTS as i32) };
+                    let sel = unsafe { SendMessageW(list_hwnd, LB_GETCURSEL, 0, 0) };
+                    STATE.with(|cell| {
+                        if let Some(st) = cell.borrow_mut().as_mut() {
+                            st.selected_idx = if sel >= 0 { Some(sel as usize) } else { None };
+                        }
+                    });
+                    refresh_ui_selection(hwnd);
+                }
+                (ID_BTN_RESCAN, BN_CLICKED) => run_scan(hwnd, false),
+                (ID_BTN_BROWSE, BN_CLICKED) => browse_for_port(hwnd),
+                (ID_BTN_INSTALL, BN_CLICKED) => do_install(hwnd),
+                (ID_BTN_DIAG, BN_CLICKED) => do_diagnose(hwnd),
+                (ID_BTN_UNINSTALL, BN_CLICKED) => do_uninstall(hwnd),
+                (ID_BTN_TIKTOK, BN_CLICKED) => open_url(hwnd, "https://www.tiktok.com/@cipriansimi"),
+                (ID_BTN_GITHUB, BN_CLICKED) => {
+                    open_url(hwnd, "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest")
+                }
+                _ => {}
+            }
+            0
+        }
+        WM_DESTROY => {
+            STATE.with(|cell| {
+                if let Some(st) = cell.borrow_mut().take() {
+                    unsafe {
+                        DeleteObject(st.br_bg);
+                        DeleteObject(st.br_card);
+                        DeleteObject(st.br_accent);
+                        DeleteObject(st.br_accent_dark);
+                        DeleteObject(st.pen_border);
+                        DeleteObject(st.font_title);
+                        DeleteObject(st.font_bold);
+                        DeleteObject(st.font_body);
+                        DeleteObject(st.font_mono);
+                    }
+                }
+            });
+            unsafe { PostQuitMessage(0) };
+            0
+        }
+        _ => unsafe { DefWindowProcW(hwnd, msg, wparam, lparam) },
+    }
+}
+
+pub fn run_gui() {
+    unsafe {
+        // INITCOMMONCONTROLSEX { dwSize: 8, dwICC: ICC_STANDARD_CLASSES (0x4000) | ICC_WIN95_CLASSES (0xFF) }
+        let icc: u64 = 8u64 | (0x40FFu64 << 32);
+        InitCommonControlsEx(&icc);
+
+        let hinst = GetModuleHandleW(ptr::null());
+        let cls_name = wide("GTA6ROSetupLightWnd");
+        let br_bg = CreateSolidBrush(COL_BG_WINDOW);
+
+        let wc = WNDCLASSEXW {
+            cbSize: size_of::<WNDCLASSEXW>() as u32,
+            style: CS_HREDRAW | CS_VREDRAW,
+            lpfnWndProc: wnd_proc,
+            cbClsExtra: 0,
+            cbWndExtra: 0,
+            hInstance: hinst,
+            hIcon: ptr::null_mut(),
+            hCursor: LoadCursorW(ptr::null_mut(), IDC_ARROW as *const u16),
+            hbrBackground: br_bg,
+            lpszMenuName: ptr::null(),
+            lpszClassName: cls_name.as_ptr(),
+            hIconSm: ptr::null_mut(),
+        };
+        RegisterClassExW(&wc);
+
+        let dpi = (GetDpiForSystem() as i32).max(96);
+        let w = px(732, dpi);
+        let h = px(612, dpi);
+        let sw = GetSystemMetrics(0);
+        let sh = GetSystemMetrics(1);
+        let x = ((sw - w) / 2).max(0);
+        let y = ((sh - h) / 2).max(0);
+
+        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.18");
+        let hwnd = CreateWindowExW(
+            0,
+            cls_name.as_ptr(),
+            title.as_ptr(),
+            WS_OVERLAPPED | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX,
+            x,
+            y,
+            w,
+            h,
+            ptr::null_mut(),
+            ptr::null_mut(),
+            hinst,
+            ptr::null_mut(),
+        );
+        if hwnd.is_null() {
+            return;
+        }
+        ShowWindow(hwnd, SW_SHOW);
+        UpdateWindow(hwnd);
+
+        let mut msg: MSG = zeroed();
+        while GetMessageW(&mut msg, ptr::null_mut(), 0, 0) > 0 {
+            TranslateMessage(&msg);
+            DispatchMessageW(&msg);
+        }
+    }
+}

@@ -1,0 +1,10 @@
+[package]
+name = "gta6-ro-setup"
+version = "1.18.0"
+edition = "2024"
+description = "GTA VI in Limba Romana (gta6-ro) - Standalone GUI Installer, Updater & Diagnostics"
+license = "MIT"
+
+[[bin]]
+name = "GTA6-RO-Setup"
+path = "src/main.rs"
