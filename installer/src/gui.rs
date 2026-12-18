@@ -41,6 +41,7 @@ const ES_READONLY: u32 = 0x0800;
 const ES_AUTOVSCROLL: u32 = 0x0040;
 const BS_PUSHBUTTON: u32 = 0x0000;
 const BS_OWNERDRAW: u32 = 0x000B;
+const SS_NOPREFIX: u32 = 0x0080;
 
 const WM_CREATE: u32 = 0x0001;
 const WM_DESTROY: u32 = 0x0002;
@@ -731,8 +732,8 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "GTA VI in Limba Romana (v1.18)",
-                0,
+                "GTA VI in Limba Romana (v1.19)",
+                SS_NOPREFIX,
                 24,
                 16,
                 520,
@@ -868,7 +869,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 hwnd,
                 "STATIC",
                 "2. Jurnal & Detalii Diagnoza:",
-                0,
+                SS_NOPREFIX,
                 24,
                 356,
                 320,
@@ -895,7 +896,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "BUTTON",
-                "TikTok @cipriansimi (Ghid & Suport)",
+                "TikTok @cipriansimi (Ghid && Suport)",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 24,
                 530,
@@ -1153,7 +1154,7 @@ pub fn run_gui() {
         let x = ((sw - w) / 2).max(0);
         let y = ((sh - h) / 2).max(0);
 
-        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.18");
+        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.19");
         let hwnd = CreateWindowExW(
             0,
             cls_name.as_ptr(),

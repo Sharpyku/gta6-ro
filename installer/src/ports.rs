@@ -387,7 +387,7 @@ pub fn scan_for_ports() -> Vec<PortTarget> {
         for sub in ["Desktop", "Downloads", "Documents", "Games"] {
             let p = prof.join(sub);
             if p.is_dir() {
-                scan_dir_recursive(&p, 0, 2, &mut seen_roots, &mut found);
+                scan_dir_recursive(&p, 0, 3, &mut seen_roots, &mut found);
             }
         }
     }
@@ -396,7 +396,7 @@ pub fn scan_for_ports() -> Vec<PortTarget> {
         for priority in ["Games", "Jocuri", "GTA6", "GTA VI"] {
             let p = drive.join(priority);
             if p.is_dir() {
-                scan_dir_recursive(&p, 0, 2, &mut seen_roots, &mut found);
+                scan_dir_recursive(&p, 0, 3, &mut seen_roots, &mut found);
             }
         }
         scan_dir_recursive(&drive, 0, 2, &mut seen_roots, &mut found);
@@ -562,7 +562,18 @@ pub fn diagnose_port(target: &PortTarget, expected_dll_sha: Option<[u8; 32]>) ->
         }
     }
 
-    // 6. Port-specific instructions
+    // 6. Port-specific launcher checks & tips
+    if matches!(target.variant, PortVariant::Vodka | PortVariant::VodkaRdna) {
+        let cfg_path = target.root_dir.join("launcher-config.json");
+        if let Ok(cfg) = fs::read_to_string(&cfg_path) {
+            if cfg.contains("\"disableNativeMods\": true") {
+                has_error = true;
+                lines.push(
+                    "[EROARE] In launcher-config.json este setat disableNativeMods = true! Activeaza native mods din VODKA Launcher.".to_string(),
+                );
+            }
+        }
+    }
     lines.push(format!("[SFAT PORT] {}", target.variant.post_install_note()));
 
     let (overall, summary) = if has_error {
