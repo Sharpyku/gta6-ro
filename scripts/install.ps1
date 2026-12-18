@@ -19,7 +19,7 @@ Instaleaza sau dezinstaleaza modul de localizare in romana fara modificarea fisi
 #>
 [CmdletBinding(SupportsShouldProcess = $true)]
 param(
-    [ValidateSet("Auto", "VODKA", "VODKA-RDNA", "VictoryBogdy", "Clancy", "LarpCity", "MiniXS")]
+    [ValidateSet("Auto", "VODKA", "VODKA-RDNA", "VictoryBogdy", "Clancy", "LarpCity", "MiniXS", "Darner", "Leila")]
     [string]$Variant = "Auto",
 
     [string]$TargetDir = "",
@@ -87,6 +87,10 @@ function Resolve-TargetLayout {
             $detected = "LarpCity"
         } elseif (Test-Path -LiteralPath (Join-Path $BaseDir "MiniXS.exe")) {
             $detected = "MiniXS"
+        } elseif ((Test-Path -LiteralPath (Join-Path $BaseDir "darner.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "game\darner.exe"))) {
+            $detected = "Darner"
+        } elseif ((Test-Path -LiteralPath (Join-Path $BaseDir "leila.exe")) -or (Test-Path -LiteralPath (Join-Path $BaseDir "game\leila.exe"))) {
+            $detected = "Leila"
         } else {
             $isRawGame = (Test-Path -LiteralPath (Join-Path $BaseDir "AmericasLauncher.exe")) -or
                          (Test-Path -LiteralPath (Join-Path $BaseDir "game\game_scarlett_master.exe")) -or
@@ -160,6 +164,28 @@ function Resolve-TargetLayout {
                 DllName    = "winmm.dll"
                 TrDestDir  = (Join-Path $BaseDir "tr_yama")
                 Note       = "Porneste normal jocul din MiniXS.exe."
+            }
+        }
+        "Darner" {
+            $dest = if (Test-Path -LiteralPath (Join-Path $BaseDir "game\darner.exe")) { Join-Path $BaseDir "game" } else { $BaseDir }
+            return [PSCustomObject]@{
+                Variant    = $detected
+                DllMode    = "proxy"
+                DllDestDir = $dest
+                DllName    = "winmm.dll"
+                TrDestDir  = (Join-Path $dest "tr_yama")
+                Note       = "Porneste jocul din AmericasLauncher.exe -> Darner (sau darner.exe)."
+            }
+        }
+        "Leila" {
+            $dest = if (Test-Path -LiteralPath (Join-Path $BaseDir "game\leila.exe")) { Join-Path $BaseDir "game" } else { $BaseDir }
+            return [PSCustomObject]@{
+                Variant    = $detected
+                DllMode    = "proxy"
+                DllDestDir = $dest
+                DllName    = "winmm.dll"
+                TrDestDir  = (Join-Path $dest "tr_yama")
+                Note       = "Porneste jocul din AmericasLauncher.exe -> Leila (sau leila.exe)."
             }
         }
     }

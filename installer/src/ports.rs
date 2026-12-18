@@ -27,6 +27,8 @@ pub enum PortVariant {
     Clancy,
     LarpCity,
     MiniXS,
+    Darner,
+    Leila,
 }
 
 impl PortVariant {
@@ -38,18 +40,22 @@ impl PortVariant {
             Self::Clancy => "Clancy",
             Self::LarpCity => "LarpCity",
             Self::MiniXS => "MiniXS",
+            Self::Darner => "Darner (AmericasLauncher)",
+            Self::Leila => "Leila (AmericasLauncher)",
         }
     }
 
     pub fn post_install_note(self) -> &'static str {
         match self {
-            Self::VictoryBogdy => "Porneste jocul normal (victory-amd.exe / JOACA.cmd). Traducerea este activa automat.",
+            Self::VictoryBogdy => "Porneste jocul normal (victory-amd.exe / victory.exe / JOACA.cmd). Traducerea este activa automat.",
             Self::Vodka | Self::VodkaRdna => {
                 "Daca pornesti din VODKA Launcher, verifica o data in tab-ul Mods sa fie bifat gta6_ro.dll."
             }
             Self::Clancy => "Porneste jocul normal din Clancy Launcher.exe / Clancy.cmd.",
             Self::LarpCity => "Important la LarpCity: tine dezactivat MFG Unlocker din tasta F10 cand folosesti winmm.dll.",
             Self::MiniXS => "Porneste jocul normal din MiniXS.exe.",
+            Self::Darner => "Porneste jocul din AmericasLauncher.exe -> Darner (sau darner.exe). Traducerea este activa automat.",
+            Self::Leila => "Porneste jocul din AmericasLauncher.exe -> Leila (sau leila.exe). Traducerea este activa automat.",
         }
     }
 }
@@ -257,6 +263,38 @@ pub fn resolve_port_dir(base_dir: &Path) -> Result<PortTarget, ResolveError> {
         });
     }
 
+    if has_file(base_dir, "darner.exe") || has_file(base_dir, "game\\darner.exe") {
+        let (dll_dir, exe) = if has_file(base_dir, "game\\darner.exe") {
+            (base_dir.join("game"), base_dir.join("game\\darner.exe"))
+        } else {
+            (base_dir.to_path_buf(), base_dir.join("darner.exe"))
+        };
+        return Ok(PortTarget {
+            variant: PortVariant::Darner,
+            root_dir: base_dir.to_path_buf(),
+            tr_dir: dll_dir.join("tr_yama"),
+            dll_dir,
+            dll_name: "winmm.dll",
+            port_exe: exe,
+        });
+    }
+
+    if has_file(base_dir, "leila.exe") || has_file(base_dir, "game\\leila.exe") {
+        let (dll_dir, exe) = if has_file(base_dir, "game\\leila.exe") {
+            (base_dir.join("game"), base_dir.join("game\\leila.exe"))
+        } else {
+            (base_dir.to_path_buf(), base_dir.join("leila.exe"))
+        };
+        return Ok(PortTarget {
+            variant: PortVariant::Leila,
+            root_dir: base_dir.to_path_buf(),
+            tr_dir: dll_dir.join("tr_yama"),
+            dll_dir,
+            dll_name: "winmm.dll",
+            port_exe: exe,
+        });
+    }
+
     let is_raw_game = has_file(base_dir, "AmericasLauncher.exe")
         || has_file(base_dir, "game_scarlett_master.exe")
         || has_file(base_dir, "game\\game_scarlett_master.exe");
@@ -388,6 +426,17 @@ pub fn scan_for_ports() -> Vec<PortTarget> {
             let p = prof.join(sub);
             if p.is_dir() {
                 scan_dir_recursive(&p, 0, 3, &mut seen_roots, &mut found);
+            }
+        }
+    }
+
+    if let Ok(local_app) = std::env::var("LOCALAPPDATA") {
+        let americas = PathBuf::from(local_app).join("AmericasLauncher");
+        if americas.is_dir() {
+            scan_dir_recursive(&americas, 0, 2, &mut seen_roots, &mut found);
+            let custom_rel = americas.join("sources").join("custom").join("target").join("release");
+            if custom_rel.is_dir() {
+                scan_dir_recursive(&custom_rel, 0, 1, &mut seen_roots, &mut found);
             }
         }
     }
@@ -651,6 +700,22 @@ mod tests {
         assert_eq!(t.variant, PortVariant::LarpCity);
         assert_eq!(t.dll_path(), bin.join("winmm.dll"));
         assert_eq!(t.tr_dir, bin.join("tr_yama"));
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn resolves_darner_from_americas_launcher_game_dir() {
+        let d = temp_dir("darner");
+        let game = d.join("game");
+        fs::create_dir_all(&game).unwrap();
+        fs::write(d.join("AmericasLauncher.exe"), b"mz").unwrap();
+        let exe = game.join("darner.exe");
+        fs::write(&exe, b"mz").unwrap();
+        fs::write(game.join("game_scarlett_master.exe"), b"mz").unwrap();
+        let t = resolve_user_selection(&d).unwrap();
+        assert_eq!(t.variant, PortVariant::Darner);
+        assert_eq!(t.dll_path(), game.join("winmm.dll"));
+        assert_eq!(t.tr_dir, game.join("tr_yama"));
         let _ = fs::remove_dir_all(&d);
     }
 

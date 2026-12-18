@@ -21,8 +21,8 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 1. Da **dublu click** pe **`GTA6-RO-Setup.exe`**.
    - *(Daca apare fereastra albastra **Windows protected your PC / SmartScreen**, apasa **More info** / **Mai multe informatii** -> **Run anyway** / **Ruleaza oricum**.)*
-2. Instalatorul **scaneaza automat PC-ul** si iti afiseaza in lista portul tau (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity` sau `MiniXS`).
-   - *(Daca nu apare automat, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `vodka.exe`, `larp.exe`, `clancy.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`!)*
+2. Instalatorul **scaneaza automat PC-ul** si iti afiseaza in lista portul tau (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity`, `MiniXS` sau `AmericasLauncher` / `Darner` / `Foxhound`).
+   - *(Daca nu apare automat, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `victory.exe`, `vodka.exe`, `larp.exe`, `clancy.exe`, `darner.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`!)*
 3. Apasa butonul albastru **`INSTALEAZA / ACTUALIZEAZA`** si porneste jocul normal!
 
 > **Nu ti-a mers din prima?** Deschide din nou `GTA6-RO-Setup.exe` si apasa **`Diagnoza (De ce nu merge?)`** — verifica automat in 1 secunda daca Windows Defender a blocat `winmm.dll` / `gta6_ro.dll`, daca ai toate cele 7 fisiere de traducere si ce scrie in `tr_yama.log`.
@@ -46,6 +46,7 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 | **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** *(v1.4+)* | Testat si confirmat live |
 | **[Clancy / LarpCity](https://github.com/ka1qux/clancy-larp)** *(v1.9.7+)* | Testat si confirmat live |
 | **MiniXS 2.2** | Testat si confirmat live |
+| **AmericasLauncher** *(Darner / Foxhound / Leila)* | Suport automat in `GTA6-RO-Setup.exe` (`v1.21+`) |
 
 Statisticile si progresul porturilor pot fi urmarite pe **[PortWatch VI](https://portwatch-vi.xyz/)**.
 
