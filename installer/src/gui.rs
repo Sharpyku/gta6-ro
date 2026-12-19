@@ -416,16 +416,9 @@ fn set_log_text(hwnd: HWND, text: &str) {
 }
 
 fn refresh_ui_selection(hwnd: HWND) {
-    STATE.with(|cell| {
+    let ui_data: Option<(String, bool, bool)> = STATE.with(|cell| {
         let mut guard = cell.borrow_mut();
-        let Some(st) = guard.as_mut() else {
-            return;
-        };
-
-        let status_hwnd = unsafe { GetDlgItem(hwnd, ID_LBL_STATUS as i32) };
-        let install_hwnd = unsafe { GetDlgItem(hwnd, ID_BTN_INSTALL as i32) };
-        let diag_hwnd = unsafe { GetDlgItem(hwnd, ID_BTN_DIAG as i32) };
-        let uninst_hwnd = unsafe { GetDlgItem(hwnd, ID_BTN_UNINSTALL as i32) };
+        let st = guard.as_mut()?;
 
         if let Some(idx) = st.selected_idx.and_then(|i| st.ports.get(i)) {
             let dll_ok = idx.dll_path().is_file();
@@ -460,38 +453,42 @@ fn refresh_ui_selection(hwnd: HWND) {
                 )
             };
             st.status_color = col;
-            let sw = wide(&status_txt);
-            unsafe {
-                SetWindowTextW(status_hwnd, sw.as_ptr());
-                EnableWindow(install_hwnd, 1);
-                EnableWindow(diag_hwnd, 1);
-                EnableWindow(uninst_hwnd, if dll_ok || tsv_n > 0 { 1 } else { 0 });
-                InvalidateRect(status_hwnd, ptr::null(), 1);
-            }
+            Some((status_txt, true, dll_ok || tsv_n > 0))
         } else {
             st.status_color = COL_WARN;
-            let sw = wide("Nu a fost detectat automat niciun port. Apasa 'Alege manual (.exe)...'.");
-            unsafe {
-                SetWindowTextW(status_hwnd, sw.as_ptr());
-                EnableWindow(install_hwnd, 0);
-                EnableWindow(diag_hwnd, 0);
-                EnableWindow(uninst_hwnd, 0);
-                InvalidateRect(status_hwnd, ptr::null(), 1);
-            }
+            Some((
+                "Nu a fost detectat automat niciun port. Apasa 'Alege manual (.exe)...'.".to_string(),
+                false,
+                false,
+            ))
         }
     });
+
+    let Some((status_txt, has_sel, can_uninstall)) = ui_data else {
+        return;
+    };
+
+    unsafe {
+        let status_hwnd = GetDlgItem(hwnd, ID_LBL_STATUS as i32);
+        let install_hwnd = GetDlgItem(hwnd, ID_BTN_INSTALL as i32);
+        let diag_hwnd = GetDlgItem(hwnd, ID_BTN_DIAG as i32);
+        let uninst_hwnd = GetDlgItem(hwnd, ID_BTN_UNINSTALL as i32);
+        let sw = wide(&status_txt);
+        SetWindowTextW(status_hwnd, sw.as_ptr());
+        EnableWindow(install_hwnd, if has_sel { 1 } else { 0 });
+        EnableWindow(diag_hwnd, if has_sel { 1 } else { 0 });
+        EnableWindow(uninst_hwnd, if can_uninstall { 1 } else { 0 });
+        InvalidateRect(status_hwnd, ptr::null(), 1);
+    }
 }
 
 fn populate_ports_list(hwnd: HWND, new_ports: Vec<PortTarget>, select_root: Option<&PathBuf>) {
-    STATE.with(|cell| {
+    let list_info: Option<(Vec<String>, Option<usize>)> = STATE.with(|cell| {
         let mut guard = cell.borrow_mut();
-        let Some(st) = guard.as_mut() else {
-            return;
-        };
+        let st = guard.as_mut()?;
         st.ports = new_ports;
-        let list_hwnd = unsafe { GetDlgItem(hwnd, ID_LIST_PORTS as i32) };
-        unsafe { SendMessageW(list_hwnd, LB_RESETCONTENT, 0, 0) };
 
+        let mut labels = Vec::with_capacity(st.ports.len());
         let mut pick_idx = None;
         for (i, p) in st.ports.iter().enumerate() {
             let tag = if p.is_installed() {
@@ -499,9 +496,7 @@ fn populate_ports_list(hwnd: HWND, new_ports: Vec<PortTarget>, select_root: Opti
             } else {
                 "[Neinstalat]"
             };
-            let label = format!("{}  {} — {}", tag, p.variant.display_name(), p.root_dir.display());
-            let lw = wide(&label);
-            unsafe { SendMessageW(list_hwnd, LB_ADDSTRING, 0, lw.as_ptr() as LPARAM) };
+            labels.push(format!("{}  {} — {}", tag, p.variant.display_name(), p.root_dir.display()));
             if select_root.is_some_and(|r| r == &p.root_dir) {
                 pick_idx = Some(i);
             }
@@ -510,10 +505,20 @@ fn populate_ports_list(hwnd: HWND, new_ports: Vec<PortTarget>, select_root: Opti
             pick_idx = Some(0);
         }
         st.selected_idx = pick_idx;
+        Some((labels, pick_idx))
+    });
+
+    if let Some((labels, pick_idx)) = list_info {
+        let list_hwnd = unsafe { GetDlgItem(hwnd, ID_LIST_PORTS as i32) };
+        unsafe { SendMessageW(list_hwnd, LB_RESETCONTENT, 0, 0) };
+        for label in labels {
+            let lw = wide(&label);
+            unsafe { SendMessageW(list_hwnd, LB_ADDSTRING, 0, lw.as_ptr() as LPARAM) };
+        }
         if let Some(i) = pick_idx {
             unsafe { SendMessageW(list_hwnd, LB_SETCURSEL, i, 0) };
         }
-    });
+    }
 
     refresh_ui_selection(hwnd);
 }
@@ -749,7 +754,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "GTA VI in Limba Romana (v1.23)",
+                "GTA VI in Limba Romana (v1.24)",
                 SS_NOPREFIX,
                 24,
                 16,
@@ -1320,7 +1325,7 @@ pub fn run_gui() {
         let x = ((sw - w) / 2).max(0);
         let y = ((sh - h) / 2).max(0);
 
-        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.23");
+        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.24");
         let hwnd = CreateWindowExW(
             0,
             cls_name.as_ptr(),
