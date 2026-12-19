@@ -10,7 +10,10 @@ use std::env;
 use std::fs;
 use std::path::PathBuf;
 
-use ports::{diagnose_port, install_to_port, resolve_user_selection, scan_for_ports, uninstall_from_port};
+use ports::{
+    diagnose_port, install_to_port, install_to_port_selective, resolve_user_selection,
+    scan_for_ports, uninstall_from_port,
+};
 
 fn main() {
     let args: Vec<String> = env::args().skip(1).collect();
@@ -20,10 +23,16 @@ fn main() {
     }
 
     let mut report_out: Option<PathBuf> = None;
+    let mut only_list: Option<String> = None;
     let mut i = 0usize;
     while i < args.len() {
         if args[i] == "--out" && i + 1 < args.len() {
             report_out = Some(PathBuf::from(&args[i + 1]));
+            i += 2;
+            continue;
+        }
+        if args[i] == "--only" && i + 1 < args.len() {
+            only_list = Some(args[i + 1].clone());
             i += 2;
             continue;
         }
@@ -64,12 +73,23 @@ fn main() {
                 Ok(e) => e,
                 Err(e) => write_report(&e, 3),
             };
-            match install_to_port(&target, entries) {
+            let install_res = if let Some(ref only) = only_list {
+                let wanted: Vec<&str> = only
+                    .split(',')
+                    .map(|s| s.trim())
+                    .filter(|s| !s.is_empty())
+                    .collect();
+                install_to_port_selective(&target, entries, &wanted, |_, _| {})
+            } else {
+                install_to_port(&target, entries)
+            };
+            match install_res {
                 Ok(rep) => write_report(
                     &format!(
-                        "OK\t{}\t{}\tdefender_blocked={}",
+                        "OK\t{}\t{}\t{}/7\tdefender_blocked={}",
                         rep.variant.display_name(),
                         rep.dll_path.display(),
+                        rep.tsv_written,
                         rep.defender_blocked
                     ),
                     if rep.defender_blocked { 4 } else { 0 },

@@ -88,9 +88,54 @@ impl PortTarget {
     }
 
     pub fn is_installed(&self) -> bool {
-        self.dll_path().is_file() && self.tsv_count() == 7
+        self.dll_path().is_file() && self.tsv_count() > 0
     }
 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct TsvCategory {
+    pub filename: &'static str,
+    pub label: &'static str,
+    pub short_name: &'static str,
+}
+
+pub const TSV_CATEGORIES: [TsvCategory; 7] = [
+    TsvCategory {
+        filename: "06_story_subtitles.tsv",
+        label: "Subtitrari poveste & cutscene-uri (249.710)",
+        short_name: "Subtitrari",
+    },
+    TsvCategory {
+        filename: "04_missions_gameplay.tsv",
+        label: "Obiective & indicatii misiuni (8.134)",
+        short_name: "Misiuni",
+    },
+    TsvCategory {
+        filename: "01_ui_prompts.tsv",
+        label: "Meniuri, setari, HUD & butoane (23.952)",
+        short_name: "Meniuri/UI",
+    },
+    TsvCategory {
+        filename: "02_gameplay_messages.tsv",
+        label: "Mesaje SMS & tutoriale (10.709)",
+        short_name: "Mesaje SMS",
+    },
+    TsvCategory {
+        filename: "07_ped_dialogue.tsv",
+        label: "Replici pietoni / strada (243.884)",
+        short_name: "Pietoni",
+    },
+    TsvCategory {
+        filename: "05_world_items_social.tsv",
+        label: "Social media & obiecte (34.374)",
+        short_name: "Social/Obiecte",
+    },
+    TsvCategory {
+        filename: "03_world_articles.tsv",
+        label: "Articole stiri & documente (1.368)",
+        short_name: "Articole",
+    },
+];
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum ResolveError {
@@ -122,6 +167,7 @@ pub struct InstallReport {
     pub dll_path: PathBuf,
     pub tr_dir: PathBuf,
     pub tsv_written: usize,
+    pub active_labels: Vec<&'static str>,
     pub ini_preserved: bool,
     pub defender_blocked: bool,
     pub note: &'static str,
@@ -469,8 +515,28 @@ pub fn install_to_port(target: &PortTarget, entries: &[ArchiveEntry]) -> Result<
 pub fn install_to_port_with_progress<F: FnMut(u8, &str)>(
     target: &PortTarget,
     entries: &[ArchiveEntry],
+    on_progress: F,
+) -> Result<InstallReport, String> {
+    let all: Vec<&'static str> = TSV_CATEGORIES.iter().map(|c| c.filename).collect();
+    install_to_port_selective(target, entries, &all, on_progress)
+}
+
+/// Installs only the selected `.tsv` categories into `target` and removes any unchecked categories.
+pub fn install_to_port_selective<F: FnMut(u8, &str)>(
+    target: &PortTarget,
+    entries: &[ArchiveEntry],
+    selected_files: &[&str],
     mut on_progress: F,
 ) -> Result<InstallReport, String> {
+    let selected_cats: Vec<TsvCategory> = TSV_CATEGORIES
+        .iter()
+        .copied()
+        .filter(|c| selected_files.contains(&c.filename))
+        .collect();
+    if selected_cats.is_empty() {
+        return Err("Selecteaza cel putin o categorie de traducere inainte de instalare.".to_string());
+    }
+
     on_progress(20, "Pregatire foldere de instalare...");
     fs::create_dir_all(&target.dll_dir)
         .map_err(|e| format!("Nu pot crea folderul {}: {e}", target.dll_dir.display()))?;
@@ -496,22 +562,47 @@ pub fn install_to_port_with_progress<F: FnMut(u8, &str)>(
 
     let mut tsv_written = 0usize;
     let mut ini_preserved = false;
+    let total_sel = selected_cats.len();
+
+    // Remove previously installed TSV categories that the user unchecked cleanly.
+    for cat in &TSV_CATEGORIES {
+        if !selected_files.contains(&cat.filename) {
+            let old_file = target.tr_dir.join(cat.filename);
+            if old_file.is_file() {
+                let _ = fs::remove_file(&old_file);
+            }
+        }
+    }
 
     for entry in entries {
         let Some(rel) = entry.path.strip_prefix("tr_yama/") else {
             continue;
         };
         let dest = target.tr_dir.join(rel);
-        if rel.eq_ignore_ascii_case("tr_yama.ini") && dest.is_file() {
-            ini_preserved = true;
+        if rel.eq_ignore_ascii_case("tr_yama.ini") {
+            if dest.is_file() {
+                ini_preserved = true;
+                continue;
+            }
+            fs::write(&dest, &entry.data)
+                .map_err(|e| format!("Nu pot scrie {}: {e}", dest.display()))?;
             continue;
         }
-        fs::write(&dest, &entry.data)
-            .map_err(|e| format!("Nu pot scrie {}: {e}", dest.display()))?;
         if rel.ends_with(".tsv") {
+            if !selected_files.contains(&rel) {
+                continue;
+            }
+            fs::write(&dest, &entry.data)
+                .map_err(|e| format!("Nu pot scrie {}: {e}", dest.display()))?;
             tsv_written += 1;
-            let pct = 35 + ((tsv_written.min(7) * 50) / 7) as u8;
-            on_progress(pct, &format!("Se copiaza traducerile ({tsv_written}/7 fisiere)..."));
+            let pct = 35 + ((tsv_written.min(total_sel) * 50) / total_sel.max(1)) as u8;
+            on_progress(
+                pct,
+                &format!("Se copiaza traducerile ({tsv_written}/{total_sel} categorii)..."),
+            );
+        } else {
+            fs::write(&dest, &entry.data)
+                .map_err(|e| format!("Nu pot scrie {}: {e}", dest.display()))?;
         }
     }
 
@@ -529,6 +620,7 @@ pub fn install_to_port_with_progress<F: FnMut(u8, &str)>(
         dll_path: dll_dest,
         tr_dir: target.tr_dir.clone(),
         tsv_written,
+        active_labels: selected_cats.into_iter().map(|c| c.short_name).collect(),
         ini_preserved,
         defender_blocked,
         note: target.variant.post_install_note(),
@@ -574,14 +666,26 @@ pub fn diagnose_port(target: &PortTarget, expected_dll_sha: Option<[u8; 32]>) ->
         }
     }
 
-    // 3. Translations (7 TSV files)
-    let tsvs = count_numbered_tsv(&target.tr_dir);
+    // 3. Translations (full 7/7 or intentional selective subset)
+    let active_names: Vec<&'static str> = TSV_CATEGORIES
+        .iter()
+        .filter(|c| target.tr_dir.join(c.filename).is_file())
+        .map(|c| c.short_name)
+        .collect();
+    let tsvs = active_names.len();
+    let junction_tag = if is_reparse_point(&target.tr_dir) { " (NTFS Junction)" } else { "" };
     if tsvs == 7 {
-        let junction_tag = if is_reparse_point(&target.tr_dir) { " (NTFS Junction)" } else { "" };
         lines.push(format!("[OK] Traduceri complete: 7/7 fisiere TSV in {}{}", target.tr_dir.display(), junction_tag));
+    } else if tsvs > 0 {
+        lines.push(format!(
+            "[OK] Traducere selectiva activa ({tsvs}/7 categorii: {}) in {}{}",
+            active_names.join(", "),
+            target.tr_dir.display(),
+            junction_tag
+        ));
     } else {
         has_error = true;
-        lines.push(format!("[EROARE] Fisiere traducere incomplete: {tsvs}/7 in {}. Apasa INSTALEAZA.", target.tr_dir.display()));
+        lines.push(format!("[EROARE] Lipsesc fisierele de traducere (0/7) in {}. Apasa INSTALEAZA.", target.tr_dir.display()));
     }
 
     // 4. Config file tr_yama.ini
@@ -770,6 +874,57 @@ mod tests {
         uninstall_from_port(&target).unwrap();
         assert!(!target.dll_path().exists());
         assert!(!target.tr_dir.exists());
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn selective_install_removes_unchecked_and_diagnoses_ok() {
+        let d = temp_dir("sel");
+        fs::write(d.join("vodka.exe"), b"mz").unwrap();
+        let target = resolve_port_dir(&d).unwrap();
+        assert_eq!(target.variant, PortVariant::Vodka);
+
+        let dummy_dll = b"dummy_vodka_dll";
+        let blob = pack_entries(&[
+            ("winmm.dll", dummy_dll),
+            ("tr_yama/01_ui_prompts.tsv", b"a\tb\n"),
+            ("tr_yama/02_gameplay_messages.tsv", b"a\tb\n"),
+            ("tr_yama/03_world_articles.tsv", b"a\tb\n"),
+            ("tr_yama/04_missions_gameplay.tsv", b"a\tb\n"),
+            ("tr_yama/05_world_items_social.tsv", b"a\tb\n"),
+            ("tr_yama/06_story_subtitles.tsv", b"a\tb\n"),
+            ("tr_yama/07_ped_dialogue.tsv", b"a\tb\n"),
+            ("tr_yama/tr_yama.ini", b"enabled = true\n"),
+        ]);
+        let entries = crate::archive_fmt::unpack_entries(&blob).unwrap();
+
+        // First install all 7
+        install_to_port(&target, &entries).unwrap();
+        assert_eq!(target.tsv_count(), 7);
+
+        // Re-install only Subtitles + Missions -> removes the other 5 TSVs cleanly
+        let rep = install_to_port_selective(
+            &target,
+            &entries,
+            &["06_story_subtitles.tsv", "04_missions_gameplay.tsv"],
+            |_, _| {},
+        )
+        .unwrap();
+        assert_eq!(rep.tsv_written, 2);
+        assert_eq!(target.tsv_count(), 2);
+        assert!(target.tr_dir.join("06_story_subtitles.tsv").is_file());
+        assert!(target.tr_dir.join("04_missions_gameplay.tsv").is_file());
+        assert!(!target.tr_dir.join("01_ui_prompts.tsv").exists());
+
+        fs::write(
+            target.log_path(),
+            "[gta6-ro] hook installed\n[gta6-ro] first Romanian translation served\n",
+        )
+        .unwrap();
+        let diag = diagnose_port(&target, Some(sha256(dummy_dll)));
+        assert_eq!(diag.overall, CheckLevel::Ok);
+        assert!(diag.details.contains("2/7 categorii"));
+
         let _ = fs::remove_dir_all(&d);
     }
 }

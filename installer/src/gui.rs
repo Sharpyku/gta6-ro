@@ -9,8 +9,8 @@ use std::ptr;
 
 use crate::payload;
 use crate::ports::{
-    CheckLevel, InstallReport, PortTarget, diagnose_port, install_to_port_with_progress,
-    resolve_user_selection, scan_for_ports, uninstall_from_port,
+    CheckLevel, InstallReport, PortTarget, TSV_CATEGORIES, diagnose_port,
+    install_to_port_selective, resolve_user_selection, scan_for_ports, uninstall_from_port,
 };
 
 type HWND = *mut c_void;
@@ -40,8 +40,13 @@ const ES_MULTILINE: u32 = 0x0004;
 const ES_READONLY: u32 = 0x0800;
 const ES_AUTOVSCROLL: u32 = 0x0040;
 const BS_PUSHBUTTON: u32 = 0x0000;
+const BS_AUTOCHECKBOX: u32 = 0x0003;
 const BS_OWNERDRAW: u32 = 0x000B;
 const SS_NOPREFIX: u32 = 0x0080;
+const BM_GETCHECK: u32 = 0x00F0;
+const BM_SETCHECK: u32 = 0x00F1;
+const BST_UNCHECKED: usize = 0;
+const BST_CHECKED: usize = 1;
 
 const WM_CREATE: u32 = 0x0001;
 const WM_DESTROY: u32 = 0x0002;
@@ -107,6 +112,10 @@ const ID_LBL_SEC1: isize = 112;
 const ID_LBL_SEC2: isize = 113;
 const ID_LBL_STATUS: isize = 114;
 const ID_PROG_INSTALL: isize = 115;
+const ID_LBL_SEC_CATS: isize = 116;
+const ID_BTN_SEL_ALL: isize = 117;
+const ID_BTN_SEL_SUB: isize = 118;
+const ID_CHK_CAT_BASE: isize = 200;
 
 const fn rgb(r: u8, g: u8, b: u8) -> u32 {
     (r as u32) | ((g as u32) << 8) | ((b as u32) << 16)
@@ -433,6 +442,16 @@ fn refresh_ui_selection(hwnd: HWND) {
                     ),
                     COL_OK,
                 )
+            } else if dll_ok && tsv_n > 0 {
+                (
+                    format!(
+                        "Port: {}  |  Status: INSTALAT SELECTIV ({}/7 categorii RO + {})",
+                        idx.variant.display_name(),
+                        tsv_n,
+                        idx.dll_name
+                    ),
+                    COL_OK,
+                )
             } else if dll_ok || tsv_n > 0 {
                 (
                     format!(
@@ -605,14 +624,50 @@ fn set_controls_busy(hwnd: HWND, busy: bool) {
             ID_LIST_PORTS,
             ID_BTN_RESCAN,
             ID_BTN_BROWSE,
+            ID_BTN_SEL_ALL,
+            ID_BTN_SEL_SUB,
             ID_BTN_INSTALL,
             ID_BTN_DIAG,
             ID_BTN_UNINSTALL,
         ] {
             EnableWindow(GetDlgItem(hwnd, id as i32), en);
         }
+        for i in 0..TSV_CATEGORIES.len() {
+            EnableWindow(GetDlgItem(hwnd, (ID_CHK_CAT_BASE + i as isize) as i32), en);
+        }
         InvalidateRect(GetDlgItem(hwnd, ID_BTN_INSTALL as i32), ptr::null(), 1);
     }
+}
+
+fn apply_category_preset(hwnd: HWND, story_only: bool) {
+    for (i, cat) in TSV_CATEGORIES.iter().enumerate() {
+        let checked = if story_only {
+            matches!(
+                cat.filename,
+                "06_story_subtitles.tsv" | "04_missions_gameplay.tsv"
+            )
+        } else {
+            true
+        };
+        let state = if checked { BST_CHECKED } else { BST_UNCHECKED };
+        unsafe {
+            let cb = GetDlgItem(hwnd, (ID_CHK_CAT_BASE + i as isize) as i32);
+            SendMessageW(cb, BM_SETCHECK, state, 0);
+        }
+    }
+}
+
+fn read_selected_categories(hwnd: HWND) -> Vec<&'static str> {
+    let mut selected = Vec::new();
+    for (i, cat) in TSV_CATEGORIES.iter().enumerate() {
+        unsafe {
+            let cb = GetDlgItem(hwnd, (ID_CHK_CAT_BASE + i as isize) as i32);
+            if SendMessageW(cb, BM_GETCHECK, 0, 0) as usize == BST_CHECKED {
+                selected.push(cat.filename);
+            }
+        }
+    }
+    selected
 }
 
 fn set_progress(hwnd: HWND, pct: u8) {
@@ -623,6 +678,18 @@ fn set_progress(hwnd: HWND, pct: u8) {
 }
 
 fn do_install(hwnd: HWND) {
+    let selected_files = read_selected_categories(hwnd);
+    if selected_files.is_empty() {
+        msgbox(
+            hwnd,
+            "Nicio categorie selectata",
+            "Bifeaza cel putin una dintre cele 7 categorii de traducere inainte de instalare.\r\n\
+             Daca vrei sa scoti complet traducerea, apasa butonul 'Dezinstaleaza'.",
+            MB_OK | MB_ICONWARNING,
+        );
+        return;
+    }
+
     let target = STATE.with(|cell| {
         let mut guard = cell.borrow_mut();
         let st = guard.as_mut()?;
@@ -646,7 +713,13 @@ fn do_install(hwnd: HWND) {
         SetWindowTextW(status_hwnd, sw.as_ptr());
         InvalidateRect(status_hwnd, ptr::null(), 1);
     }
-    set_log_text(hwnd, "Se dezarhiveaza pachetul intern (572.131 intrari)...");
+    set_log_text(
+        hwnd,
+        &format!(
+            "Se dezarhiveaza pachetul intern ({} categorii selectate)...",
+            selected_files.len()
+        ),
+    );
 
     let hwnd_raw = hwnd as usize;
     std::thread::spawn(move || {
@@ -659,7 +732,7 @@ fn do_install(hwnd: HWND) {
 
         post_prog(12, "Se dezarhiveaza pachetul intern (29 MB)...");
         let result: Result<InstallReport, String> = match payload::get_payload() {
-            Ok(entries) => install_to_port_with_progress(&target, entries, |pct, msg| {
+            Ok(entries) => install_to_port_selective(&target, entries, &selected_files, |pct, msg| {
                 post_prog(pct, msg);
             }),
             Err(e) => Err(e),
@@ -754,7 +827,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "GTA VI in Limba Romana (v1.26)",
+                "GTA VI in Limba Romana (v1.27)",
                 SS_NOPREFIX,
                 24,
                 16,
@@ -800,7 +873,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 24,
                 108,
                 668,
-                110,
+                96,
                 ID_LIST_PORTS,
                 font_body,
                 dpi,
@@ -811,9 +884,9 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "Scaneaza din nou",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 24,
-                226,
+                210,
                 150,
-                32,
+                30,
                 ID_BTN_RESCAN,
                 font_body,
                 dpi,
@@ -824,22 +897,81 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "Alege manual (.exe)...",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 184,
-                226,
+                210,
                 185,
-                32,
+                30,
                 ID_BTN_BROWSE,
                 font_body,
                 dpi,
             );
 
-            // Section 2: Status & Action buttons
+            // Section 2: Selective 7 TSV categories
+            create_ctrl(
+                hwnd,
+                "STATIC",
+                "2. Alege ce sa fie tradus in romana (debifeaza ce vrei in engleza):",
+                SS_NOPREFIX,
+                24,
+                252,
+                450,
+                20,
+                ID_LBL_SEC_CATS,
+                font_bold,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "Toate (7/7)",
+                WS_TABSTOP | BS_PUSHBUTTON,
+                482,
+                248,
+                92,
+                24,
+                ID_BTN_SEL_ALL,
+                font_body,
+                dpi,
+            );
+            create_ctrl(
+                hwnd,
+                "BUTTON",
+                "Doar Poveste",
+                WS_TABSTOP | BS_PUSHBUTTON,
+                580,
+                248,
+                112,
+                24,
+                ID_BTN_SEL_SUB,
+                font_body,
+                dpi,
+            );
+            for (i, cat) in TSV_CATEGORIES.iter().enumerate() {
+                let col_x = if i < 4 { 28 } else { 368 };
+                let row_y = 276 + ((i % 4) as i32) * 23;
+                let cb = create_ctrl(
+                    hwnd,
+                    "BUTTON",
+                    cat.label,
+                    WS_TABSTOP | BS_AUTOCHECKBOX,
+                    col_x,
+                    row_y,
+                    328,
+                    20,
+                    ID_CHK_CAT_BASE + i as isize,
+                    font_body,
+                    dpi,
+                );
+                unsafe { SendMessageW(cb, BM_SETCHECK, BST_CHECKED, 0) };
+            }
+
+            // Section 3: Status & Action buttons
             create_ctrl(
                 hwnd,
                 "STATIC",
                 "Se cauta porturile...",
                 0,
                 24,
-                274,
+                376,
                 668,
                 20,
                 ID_LBL_STATUS,
@@ -852,7 +984,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "INSTALEAZA / ACTUALIZEAZA",
                 WS_TABSTOP | BS_OWNERDRAW,
                 24,
-                302,
+                402,
                 260,
                 40,
                 ID_BTN_INSTALL,
@@ -865,7 +997,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "Diagnoza (De ce nu merge?)",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 296,
-                302,
+                402,
                 215,
                 40,
                 ID_BTN_DIAG,
@@ -878,7 +1010,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "Dezinstaleaza",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 523,
-                302,
+                402,
                 169,
                 40,
                 ID_BTN_UNINSTALL,
@@ -886,14 +1018,14 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 dpi,
             );
 
-            // Progress bar + Section 3: Detailed log / report
+            // Progress bar + Section 4: Detailed log / report
             let prog = create_ctrl(
                 hwnd,
                 "msctls_progress32",
                 "",
                 0,
                 24,
-                348,
+                448,
                 668,
                 14,
                 ID_PROG_INSTALL,
@@ -907,10 +1039,10 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "2. Jurnal & Detalii Diagnoza:",
+                "3. Jurnal & Detalii Diagnoza:",
                 SS_NOPREFIX,
                 24,
-                370,
+                470,
                 320,
                 20,
                 ID_LBL_SEC2,
@@ -923,9 +1055,9 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "",
                 WS_BORDER | WS_VSCROLL | ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL,
                 24,
-                394,
+                494,
                 668,
-                124,
+                114,
                 ID_EDIT_LOG,
                 font_mono,
                 dpi,
@@ -938,7 +1070,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "TikTok @cipriansimi (Ghid && Suport)",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 24,
-                532,
+                628,
                 245,
                 30,
                 ID_BTN_TIKTOK,
@@ -951,7 +1083,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "GitHub Releases (Versiuni noi)",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 280,
-                532,
+                628,
                 225,
                 30,
                 ID_BTN_GITHUB,
@@ -1005,7 +1137,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                             px(14, dpi),
                             px(78, dpi),
                             px(702, dpi),
-                            px(522, dpi),
+                            px(618, dpi),
                             px(8, dpi),
                             px(8, dpi),
                         );
@@ -1131,6 +1263,8 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 }
                 (ID_BTN_RESCAN, BN_CLICKED) => run_scan(hwnd, false),
                 (ID_BTN_BROWSE, BN_CLICKED) => browse_for_port(hwnd),
+                (ID_BTN_SEL_ALL, BN_CLICKED) => apply_category_preset(hwnd, false),
+                (ID_BTN_SEL_SUB, BN_CLICKED) => apply_category_preset(hwnd, true),
                 (ID_BTN_INSTALL, BN_CLICKED) => do_install(hwnd),
                 (ID_BTN_DIAG, BN_CLICKED) => do_diagnose(hwnd),
                 (ID_BTN_UNINSTALL, BN_CLICKED) => do_uninstall(hwnd),
@@ -1221,13 +1355,15 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                             "INSTALARE REUSITA! (100%)\r\n\r\n\
                              • Port: {}\r\n\
                              • DLL verificat (SHA-256): {}\r\n\
-                             • Traduceri copiate: {}/7 fisiere TSV (572.131 intrari) in {}\r\n\
+                             • Traduceri active ({}/7 categorii): {}\r\n\
+                             • Folder traduceri: {}\r\n\
                              • {}\r\n\
                              • Salvarile jocului nu au fost atinse.\r\n\r\n\
                              PAS URMATOR:\r\n{}",
                             rep.variant.display_name(),
                             rep.dll_path.display(),
                             rep.tsv_written,
+                            rep.active_labels.join(", "),
                             rep.tr_dir.display(),
                             ini_note,
                             rep.note
@@ -1319,13 +1455,13 @@ pub fn run_gui() {
 
         let dpi = (GetDpiForSystem() as i32).max(96);
         let w = px(732, dpi);
-        let h = px(612, dpi);
+        let h = px(708, dpi);
         let sw = GetSystemMetrics(0);
         let sh = GetSystemMetrics(1);
         let x = ((sw - w) / 2).max(0);
         let y = ((sh - h) / 2).max(0);
 
-        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.26");
+        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.27");
         let hwnd = CreateWindowExW(
             0,
             cls_name.as_ptr(),

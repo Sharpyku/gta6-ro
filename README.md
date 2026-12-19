@@ -23,11 +23,21 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
    - *(Daca apare fereastra albastra **Windows protected your PC / SmartScreen**, apasa **More info** / **Mai multe informatii** -> **Run anyway** / **Ruleaza oricum**.)*
 2. Instalatorul **scaneaza automat PC-ul** si iti afiseaza in lista portul tau (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity`, `MiniXS` sau `AmericasLauncher` / `Darner` / `Foxhound`).
    - *(Daca nu apare automat, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `victory.exe`, `vodka.exe`, `larp.exe`, `clancy.exe`, `darner.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`!)*
-3. Apasa butonul albastru **`INSTALEAZA / ACTUALIZEAZA`** si porneste jocul normal!
+3. **Alege ce sa fie tradus in romana (nou in `v1.27`):**
+   - Toate cele **7 categorii** sunt bifate implicit (`Toate (7/7)`), dar poti debifa orice categorie vrei sa ramana in engleza (ex: apesi **`Doar Poveste`** pentru a pastra doar subtitrarile + misiunile, iar meniurile si pietonii raman in engleza):
+     - `Subtitrari poveste & cutscene-uri` (`06_story_subtitles.tsv`)
+     - `Obiective & indicatii misiuni` (`04_missions_gameplay.tsv`)
+     - `Meniuri, setari, HUD & butoane` (`01_ui_prompts.tsv`)
+     - `Mesaje SMS & tutoriale` (`02_gameplay_messages.tsv`)
+     - `Replici pietoni / strada` (`07_ped_dialogue.tsv`)
+     - `Social media & obiecte` (`05_world_items_social.tsv`)
+     - `Articole stiri & documente` (`03_world_articles.tsv`)
+   - *Daca debifezi ulterior o categorie deja instalata si apesi **`INSTALEAZA / ACTUALIZEAZA`**, instalatorul o elimina curat ca acea parte sa revina imediat in engleza.*
+4. Apasa butonul albastru **`INSTALEAZA / ACTUALIZEAZA`**, asteapta mesajul **`GATA — GTA VI in Limba Romana`** (`100%`) si porneste jocul normal!
 
-> **Nu ti-a mers din prima?** Deschide din nou `GTA6-RO-Setup.exe` si apasa **`Diagnoza (De ce nu merge?)`** — verifica automat in 1 secunda daca Windows Defender a blocat `winmm.dll` / `gta6_ro.dll`, daca ai toate cele 7 fisiere de traducere si ce scrie in `tr_yama.log`.
+> **Nu ti-a mers din prima?** Deschide din nou `GTA6-RO-Setup.exe` si apasa **`Diagnoza (De ce nu merge?)`** — verifica automat in 1 secunda daca Windows Defender a blocat `winmm.dll` / `gta6_ro.dll`, ce categorii TSV sunt active si ce scrie in `tr_yama.log`.
 >
-> **Ai deja o versiune mai veche?** Ruleaza noul `GTA6-RO-Setup.exe` si apasa **`INSTALEAZA / ACTUALIZEAZA`** — iti actualizeaza instant traducerile fara sa iti atinga salvarile.
+> **Ai deja o versiune mai veche?** Ruleaza noul `GTA6-RO-Setup.exe` si apasa **`INSTALEAZA / ACTUALIZEAZA`** — iti actualizeaza instant traducerile selectate fara sa iti atinga salvarile.
 
 ---
 
@@ -99,6 +109,7 @@ Daca preferi arhiva `GTA6-RO-v*.zip` (sau esti pe Linux/Proton):
 ```powershell
 .\GTA6-RO-Setup.exe --scan --out scan.txt
 .\GTA6-RO-Setup.exe --install "D:\Games\victory-bogdy" --out result.txt
+.\GTA6-RO-Setup.exe --install "D:\Games\victory-bogdy" --only 06_story_subtitles.tsv,04_missions_gameplay.tsv --out result.txt
 .\GTA6-RO-Setup.exe --diag "D:\Games\victory-bogdy" --out diag.txt
 .\GTA6-RO-Setup.exe --uninstall "D:\Games\victory-bogdy"
 ```
