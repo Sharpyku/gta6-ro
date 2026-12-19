@@ -9,8 +9,8 @@ use std::ptr;
 
 use crate::payload;
 use crate::ports::{
-    CheckLevel, PortTarget, diagnose_port, install_to_port, resolve_user_selection, scan_for_ports,
-    uninstall_from_port,
+    CheckLevel, InstallReport, PortTarget, diagnose_port, install_to_port_with_progress,
+    resolve_user_selection, scan_for_ports, uninstall_from_port,
 };
 
 type HWND = *mut c_void;
@@ -45,6 +45,7 @@ const SS_NOPREFIX: u32 = 0x0080;
 
 const WM_CREATE: u32 = 0x0001;
 const WM_DESTROY: u32 = 0x0002;
+const WM_CLOSE: u32 = 0x0010;
 const WM_PAINT: u32 = 0x000F;
 const WM_SETFONT: u32 = 0x0030;
 const WM_COMMAND: u32 = 0x0111;
@@ -53,6 +54,12 @@ const WM_CTLCOLORLISTBOX: u32 = 0x0134;
 const WM_CTLCOLORBTN: u32 = 0x0135;
 const WM_CTLCOLORSTATIC: u32 = 0x0138;
 const WM_DRAWITEM: u32 = 0x002B;
+const WM_APP: u32 = 0x8000;
+const WM_INSTALL_PROGRESS: u32 = WM_APP + 1;
+const WM_INSTALL_DONE: u32 = WM_APP + 2;
+
+const PBM_SETRANGE: u32 = 0x0401;
+const PBM_SETPOS: u32 = 0x0402;
 
 const LB_ADDSTRING: u32 = 0x0180;
 const LB_RESETCONTENT: u32 = 0x0184;
@@ -73,6 +80,8 @@ const MB_YESNO: u32 = 0x0000_0004;
 const MB_ICONINFORMATION: u32 = 0x0000_0040;
 const MB_ICONWARNING: u32 = 0x0000_0030;
 const MB_ICONERROR: u32 = 0x0000_0010;
+const MB_SETFOREGROUND: u32 = 0x0001_0000;
+const MB_TOPMOST: u32 = 0x0004_0000;
 const IDYES: i32 = 6;
 
 const OFN_FILEMUSTEXIST: u32 = 0x0000_1000;
@@ -97,6 +106,7 @@ const ID_LBL_SUB: isize = 111;
 const ID_LBL_SEC1: isize = 112;
 const ID_LBL_SEC2: isize = 113;
 const ID_LBL_STATUS: isize = 114;
+const ID_PROG_INSTALL: isize = 115;
 
 const fn rgb(r: u8, g: u8, b: u8) -> u32 {
     (r as u32) | ((g as u32) << 8) | ((b as u32) << 16)
@@ -237,6 +247,7 @@ unsafe extern "system" {
     fn PostQuitMessage(nExitCode: i32);
     fn DefWindowProcW(hWnd: HWND, Msg: u32, wParam: WPARAM, lParam: LPARAM) -> LRESULT;
     fn SendMessageW(hWnd: HWND, Msg: u32, wParam: WPARAM, lParam: LPARAM) -> LRESULT;
+    fn PostMessageW(hWnd: HWND, Msg: u32, wParam: WPARAM, lParam: LPARAM) -> i32;
     fn SetWindowTextW(hWnd: HWND, lpString: *const u16) -> i32;
     fn GetDlgItem(hDlg: HWND, nIDDlgItem: i32) -> HWND;
     fn LoadCursorW(hInstance: HINSTANCE, lpCursorName: *const u16) -> *mut c_void;
@@ -309,6 +320,7 @@ struct AppState {
     dpi: i32,
     ports: Vec<PortTarget>,
     selected_idx: Option<usize>,
+    is_installing: bool,
     status_color: u32,
     br_bg: HBRUSH,
     br_card: HBRUSH,
@@ -581,75 +593,80 @@ fn browse_for_port(hwnd: HWND) {
     }
 }
 
+fn set_controls_busy(hwnd: HWND, busy: bool) {
+    let en = if busy { 0 } else { 1 };
+    unsafe {
+        for id in [
+            ID_LIST_PORTS,
+            ID_BTN_RESCAN,
+            ID_BTN_BROWSE,
+            ID_BTN_INSTALL,
+            ID_BTN_DIAG,
+            ID_BTN_UNINSTALL,
+        ] {
+            EnableWindow(GetDlgItem(hwnd, id as i32), en);
+        }
+        InvalidateRect(GetDlgItem(hwnd, ID_BTN_INSTALL as i32), ptr::null(), 1);
+    }
+}
+
+fn set_progress(hwnd: HWND, pct: u8) {
+    unsafe {
+        let p = GetDlgItem(hwnd, ID_PROG_INSTALL as i32);
+        SendMessageW(p, PBM_SETPOS, pct as WPARAM, 0);
+    }
+}
+
 fn do_install(hwnd: HWND) {
     let target = STATE.with(|cell| {
-        let guard = cell.borrow();
-        guard
-            .as_ref()
-            .and_then(|st| st.selected_idx.and_then(|i| st.ports.get(i)).cloned())
+        let mut guard = cell.borrow_mut();
+        let st = guard.as_mut()?;
+        if st.is_installing {
+            return None;
+        }
+        let target = st.selected_idx.and_then(|i| st.ports.get(i)).cloned()?;
+        st.is_installing = true;
+        st.status_color = COL_ACCENT;
+        Some(target)
     });
     let Some(target) = target else {
         return;
     };
 
-    let entries = match payload::get_payload() {
-        Ok(e) => e,
-        Err(e) => {
-            set_log_text(hwnd, &e);
-            msgbox(hwnd, "Eroare pachet intern", &e, MB_OK | MB_ICONERROR);
-            return;
-        }
-    };
-
-    set_log_text(hwnd, "Se instaleaza fisierele si se verifica integritatea SHA-256...");
-    match install_to_port(&target, entries) {
-        Ok(rep) => {
-            let updated_ports = STATE.with(|cell| cell.borrow().as_ref().map(|s| s.ports.clone()).unwrap_or_default());
-            populate_ports_list(hwnd, updated_ports, Some(&target.root_dir));
-
-            if rep.defender_blocked {
-                let alert = format!(
-                    "ATENTIE — WINDOWS DEFENDER / ANTIVIRUS!\r\n\r\n\
-                     Fisierul {} a fost blocat sau sters imediat dupa copiere de antivirus.\r\n\
-                     Traducerea a copiat toate cele {}/7 fisiere TSV, dar fara DLL jocul va porni in engleza.\r\n\r\
-                     Solutie: Deschide Windows Security -> Virus & threat protection -> Exclusions -> adauga folderul:\r\n{}\r\n\
-                     Apoi apasa din nou INSTALEAZA / ACTUALIZEAZA.",
-                    rep.dll_path.display(),
-                    rep.tsv_written,
-                    target.dll_dir.display()
-                );
-                set_log_text(hwnd, &alert);
-                msgbox(hwnd, "Actiune necesara: Antivirus", &alert, MB_OK | MB_ICONWARNING);
-            } else {
-                let ini_note = if rep.ini_preserved {
-                    "Configuratia tr_yama.ini existenta a fost pastrata."
-                } else {
-                    "Configuratia implicita tr_yama.ini a fost instalata."
-                };
-                let ok_msg = format!(
-                    "INSTALARE REUSITA!\r\n\r\n\
-                     • Port: {}\r\n\
-                     • DLL verificat (SHA-256): {}\r\n\
-                     • Traduceri copiate: {}/7 fisiere TSV (572.131 intrari) in {}\r\n\
-                     • {}\r\n\
-                     • Salvarile jocului nu au fost atinse.\r\n\r\n\
-                     PAS URMATOR:\r\n{}",
-                    rep.variant.display_name(),
-                    rep.dll_path.display(),
-                    rep.tsv_written,
-                    rep.tr_dir.display(),
-                    ini_note,
-                    rep.note
-                );
-                set_log_text(hwnd, &ok_msg);
-                msgbox(hwnd, "GATA — GTA VI in Limba Romana", &ok_msg, MB_OK | MB_ICONINFORMATION);
-            }
-        }
-        Err(err) => {
-            set_log_text(hwnd, &err);
-            msgbox(hwnd, "Eroare la instalare", &err, MB_OK | MB_ICONERROR);
-        }
+    set_controls_busy(hwnd, true);
+    set_progress(hwnd, 8);
+    let sw = wide("Se instaleaza modul GTA6-RO... Te rugam sa astepti (2-3 secunde).");
+    unsafe {
+        let status_hwnd = GetDlgItem(hwnd, ID_LBL_STATUS as i32);
+        SetWindowTextW(status_hwnd, sw.as_ptr());
+        InvalidateRect(status_hwnd, ptr::null(), 1);
     }
+    set_log_text(hwnd, "Se dezarhiveaza pachetul intern (572.131 intrari)...");
+
+    let hwnd_raw = hwnd as usize;
+    std::thread::spawn(move || {
+        let post_prog = |pct: u8, msg: &str| {
+            let boxed = Box::into_raw(Box::new(msg.to_string())) as LPARAM;
+            unsafe {
+                PostMessageW(hwnd_raw as HWND, WM_INSTALL_PROGRESS, pct as WPARAM, boxed);
+            }
+        };
+
+        post_prog(12, "Se dezarhiveaza pachetul intern (29 MB)...");
+        let result: Result<InstallReport, String> = match payload::get_payload() {
+            Ok(entries) => install_to_port_with_progress(&target, entries, |pct, msg| {
+                post_prog(pct, msg);
+            }),
+            Err(e) => Err(e),
+        };
+
+        std::thread::sleep(std::time::Duration::from_millis(150));
+
+        let payload_done = Box::into_raw(Box::new((target, result))) as LPARAM;
+        unsafe {
+            PostMessageW(hwnd_raw as HWND, WM_INSTALL_DONE, 0, payload_done);
+        }
+    });
 }
 
 fn do_diagnose(hwnd: HWND) {
@@ -732,7 +749,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "GTA VI in Limba Romana (v1.22)",
+                "GTA VI in Limba Romana (v1.23)",
                 SS_NOPREFIX,
                 24,
                 16,
@@ -864,14 +881,31 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 dpi,
             );
 
-            // Section 3: Detailed log / report
+            // Progress bar + Section 3: Detailed log / report
+            let prog = create_ctrl(
+                hwnd,
+                "msctls_progress32",
+                "",
+                0,
+                24,
+                348,
+                668,
+                14,
+                ID_PROG_INSTALL,
+                ptr::null_mut(),
+                dpi,
+            );
+            unsafe {
+                SendMessageW(prog, PBM_SETRANGE, 0, (100isize) << 16);
+                SendMessageW(prog, PBM_SETPOS, 0, 0);
+            }
             create_ctrl(
                 hwnd,
                 "STATIC",
                 "2. Jurnal & Detalii Diagnoza:",
                 SS_NOPREFIX,
                 24,
-                356,
+                370,
                 320,
                 20,
                 ID_LBL_SEC2,
@@ -884,9 +918,9 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "",
                 WS_BORDER | WS_VSCROLL | ES_MULTILINE | ES_READONLY | ES_AUTOVSCROLL,
                 24,
-                380,
+                394,
                 668,
-                138,
+                124,
                 ID_EDIT_LOG,
                 font_mono,
                 dpi,
@@ -899,7 +933,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "TikTok @cipriansimi (Ghid && Suport)",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 24,
-                530,
+                532,
                 245,
                 30,
                 ID_BTN_TIKTOK,
@@ -912,7 +946,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 "GitHub Releases (Versiuni noi)",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 280,
-                530,
+                532,
                 225,
                 30,
                 ID_BTN_GITHUB,
@@ -925,6 +959,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                     dpi,
                     ports: Vec::new(),
                     selected_idx: None,
+                    is_installing: false,
                     status_color: COL_TEXT_PRIMARY,
                     br_bg,
                     br_card,
@@ -1005,7 +1040,12 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                             SetBkMode(dis.hDC, TRANSPARENT);
                             SetTextColor(dis.hDC, rgb(255, 255, 255));
                             let old_f = SelectObject(dis.hDC, st.font_bold);
-                            let txt = wide("INSTALEAZA / ACTUALIZEAZA");
+                            let is_busy = st.is_installing;
+                            let txt = wide(if is_busy {
+                                "SE INSTALEAZA..."
+                            } else {
+                                "INSTALEAZA / ACTUALIZEAZA"
+                            });
                             DrawTextW(
                                 dis.hDC,
                                 txt.as_ptr(),
@@ -1097,6 +1137,132 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             }
             0
         }
+        WM_INSTALL_PROGRESS => {
+            let pct = (wparam & 0xFF) as u8;
+            let msg = unsafe { Box::from_raw(lparam as *mut String) };
+            set_progress(hwnd, pct);
+            set_log_text(hwnd, &msg);
+            0
+        }
+        WM_INSTALL_DONE => {
+            let boxed = unsafe { Box::from_raw(lparam as *mut (PortTarget, Result<InstallReport, String>)) };
+            let (target, result) = *boxed;
+
+            STATE.with(|cell| {
+                if let Some(st) = cell.borrow_mut().as_mut() {
+                    st.is_installing = false;
+                }
+            });
+            set_controls_busy(hwnd, false);
+
+            match result {
+                Ok(rep) => {
+                    set_progress(hwnd, 100);
+                    let updated_ports = STATE.with(|cell| {
+                        cell.borrow().as_ref().map(|s| s.ports.clone()).unwrap_or_default()
+                    });
+                    populate_ports_list(hwnd, updated_ports, Some(&target.root_dir));
+
+                    if rep.defender_blocked {
+                        STATE.with(|cell| {
+                            if let Some(st) = cell.borrow_mut().as_mut() {
+                                st.status_color = COL_ERR;
+                            }
+                        });
+                        let sw = wide("ATENTIE: Antivirusul a blocat DLL-ul! Vezi instructiunile.");
+                        unsafe {
+                            let st_h = GetDlgItem(hwnd, ID_LBL_STATUS as i32);
+                            SetWindowTextW(st_h, sw.as_ptr());
+                            InvalidateRect(st_h, ptr::null(), 1);
+                        }
+                        let alert = format!(
+                            "ATENTIE — WINDOWS DEFENDER / ANTIVIRUS!\r\n\r\n\
+                             Fisierul {} a fost blocat sau sters imediat dupa copiere de antivirus.\r\n\
+                             Traducerea a copiat toate cele {}/7 fisiere TSV, dar fara DLL jocul va porni in engleza.\r\n\r\n\
+                             Solutie: Deschide Windows Security -> Virus & threat protection -> Exclusions -> adauga folderul:\r\n{}\r\n\
+                             Apoi apasa din nou INSTALEAZA / ACTUALIZEAZA.",
+                            rep.dll_path.display(),
+                            rep.tsv_written,
+                            target.dll_dir.display()
+                        );
+                        set_log_text(hwnd, &alert);
+                        msgbox(
+                            hwnd,
+                            "Actiune necesara: Antivirus",
+                            &alert,
+                            MB_OK | MB_ICONWARNING | MB_SETFOREGROUND | MB_TOPMOST,
+                        );
+                    } else {
+                        STATE.with(|cell| {
+                            if let Some(st) = cell.borrow_mut().as_mut() {
+                                st.status_color = COL_OK;
+                            }
+                        });
+                        let sw = wide(&format!(
+                            "GATA! INSTALARE REUSITA pentru {} — Poti porni jocul!",
+                            rep.variant.display_name()
+                        ));
+                        unsafe {
+                            let st_h = GetDlgItem(hwnd, ID_LBL_STATUS as i32);
+                            SetWindowTextW(st_h, sw.as_ptr());
+                            InvalidateRect(st_h, ptr::null(), 1);
+                        }
+                        let ini_note = if rep.ini_preserved {
+                            "Configuratia tr_yama.ini existenta a fost pastrata."
+                        } else {
+                            "Configuratia implicita tr_yama.ini a fost instalata."
+                        };
+                        let ok_msg = format!(
+                            "INSTALARE REUSITA! (100%)\r\n\r\n\
+                             • Port: {}\r\n\
+                             • DLL verificat (SHA-256): {}\r\n\
+                             • Traduceri copiate: {}/7 fisiere TSV (572.131 intrari) in {}\r\n\
+                             • {}\r\n\
+                             • Salvarile jocului nu au fost atinse.\r\n\r\n\
+                             PAS URMATOR:\r\n{}",
+                            rep.variant.display_name(),
+                            rep.dll_path.display(),
+                            rep.tsv_written,
+                            rep.tr_dir.display(),
+                            ini_note,
+                            rep.note
+                        );
+                        set_log_text(hwnd, &ok_msg);
+                        msgbox(
+                            hwnd,
+                            "GATA — GTA VI in Limba Romana",
+                            &ok_msg,
+                            MB_OK | MB_ICONINFORMATION | MB_SETFOREGROUND | MB_TOPMOST,
+                        );
+                    }
+                }
+                Err(err) => {
+                    set_progress(hwnd, 0);
+                    refresh_ui_selection(hwnd);
+                    set_log_text(hwnd, &err);
+                    msgbox(
+                        hwnd,
+                        "Eroare la instalare",
+                        &err,
+                        MB_OK | MB_ICONERROR | MB_SETFOREGROUND | MB_TOPMOST,
+                    );
+                }
+            }
+            0
+        }
+        WM_CLOSE => {
+            let busy = STATE.with(|cell| cell.borrow().as_ref().is_some_and(|s| s.is_installing));
+            if busy {
+                msgbox(
+                    hwnd,
+                    "Instalare in curs",
+                    "Instalarea este aproape gata (mai dureaza 1-2 secunde).\r\nTe rugam sa astepti mesajul de confirmare!",
+                    MB_OK | MB_ICONINFORMATION | MB_SETFOREGROUND,
+                );
+                return 0;
+            }
+            unsafe { DefWindowProcW(hwnd, msg, wparam, lparam) }
+        }
         WM_DESTROY => {
             STATE.with(|cell| {
                 if let Some(st) = cell.borrow_mut().take() {
@@ -1154,7 +1320,7 @@ pub fn run_gui() {
         let x = ((sw - w) / 2).max(0);
         let y = ((sh - h) / 2).max(0);
 
-        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.22");
+        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.23");
         let hwnd = CreateWindowExW(
             0,
             cls_name.as_ptr(),

@@ -462,6 +462,16 @@ pub fn scan_for_ports() -> Vec<PortTarget> {
 
 /// Installs or updates the translation DLL and TSV files in `target`, preserving saves and junctions.
 pub fn install_to_port(target: &PortTarget, entries: &[ArchiveEntry]) -> Result<InstallReport, String> {
+    install_to_port_with_progress(target, entries, |_, _| {})
+}
+
+/// Installs or updates the translation files while emitting `(percent, status_message)` progress updates.
+pub fn install_to_port_with_progress<F: FnMut(u8, &str)>(
+    target: &PortTarget,
+    entries: &[ArchiveEntry],
+    mut on_progress: F,
+) -> Result<InstallReport, String> {
+    on_progress(20, "Pregatire foldere de instalare...");
     fs::create_dir_all(&target.dll_dir)
         .map_err(|e| format!("Nu pot crea folderul {}: {e}", target.dll_dir.display()))?;
 
@@ -475,6 +485,7 @@ pub fn install_to_port(target: &PortTarget, entries: &[ArchiveEntry]) -> Result<
         .find(|e| e.path == "winmm.dll")
         .ok_or_else(|| "Pachetul intern nu contine winmm.dll.".to_string())?;
 
+    on_progress(32, &format!("Se scrie {}...", target.dll_name));
     let dll_dest = target.dll_path();
     fs::write(&dll_dest, &dll_entry.data).map_err(|e| {
         format!(
@@ -499,15 +510,19 @@ pub fn install_to_port(target: &PortTarget, entries: &[ArchiveEntry]) -> Result<
             .map_err(|e| format!("Nu pot scrie {}: {e}", dest.display()))?;
         if rel.ends_with(".tsv") {
             tsv_written += 1;
+            let pct = 35 + ((tsv_written.min(7) * 50) / 7) as u8;
+            on_progress(pct, &format!("Se copiaza traducerile ({tsv_written}/7 fisiere)..."));
         }
     }
 
+    on_progress(92, "Verificare integritate SHA-256 & protectie Antivirus...");
     // Wait briefly so Windows Defender real-time scan runs, then verify DLL wasn't quarantined.
     thread::sleep(Duration::from_millis(350));
     let defender_blocked = match fs::read(&dll_dest) {
         Ok(bytes) => sha256(&bytes) != dll_entry.sha256,
         Err(_) => true,
     };
+    on_progress(100, "Instalare finalizata!");
 
     Ok(InstallReport {
         variant: target.variant,

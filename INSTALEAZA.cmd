@@ -26,11 +26,13 @@ if errorlevel 1 (
 
 echo.
 echo ============================================================
-echo   GATA! GTA VI este acum in Limba Romana!
+echo   GATA! INSTALARE REUSITA (100%%) — GTA VI este in Romana!
+echo   Poti porni jocul normal. Salvarile nu au fost atinse.
 echo   Live-uri, update-uri si suport pe TikTok: @cipriansimi
 echo   https://www.tiktok.com/@cipriansimi
 echo ============================================================
 echo.
+pause
 choice /C TI /N /M "Apasa [T] pentru a deschide profilul TikTok @cipriansimi sau [I] pentru a inchide: "
 if errorlevel 2 exit /b 0
 if errorlevel 1 start "" "https://www.tiktok.com/@cipriansimi"
