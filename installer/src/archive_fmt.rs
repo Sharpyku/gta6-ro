@@ -1,54 +1,19 @@
-//! Compact embedded archive format + SHA-256 + Windows Cabinet LZMS compression.
+//! Transparent uncompressed embedded archive format + FIPS 180-4 SHA-256 verification.
 //! Shared between `build.rs` (packer) and runtime `payload.rs` (unpacker).
+//!
+//! Intentionally stores entries uncompressed (`FLAG_RAW`) rather than LZMS-packed so the
+//! installer `.rdata` section keeps normal UTF-8 text entropy (< 5.0) instead of appearing
+//! like an encrypted/packed binary to antivirus heuristics, and avoids `cabinet.dll` imports.
 #![allow(dead_code)]
-
-use std::ffi::c_void;
-use std::ptr;
 
 pub const MAGIC: &[u8; 5] = b"G6RO1";
 pub const FLAG_RAW: u8 = 0;
-pub const FLAG_LZMS: u8 = 1;
-const COMPRESS_ALGORITHM_LZMS: u32 = 5;
 
 #[derive(Debug, Clone)]
 pub struct ArchiveEntry {
     pub path: String,
     pub sha256: [u8; 32],
     pub data: Vec<u8>,
-}
-
-#[cfg(windows)]
-#[link(name = "cabinet")]
-unsafe extern "system" {
-    fn CreateCompressor(
-        Algorithm: u32,
-        AllocationRoutines: *const c_void,
-        CompressorHandle: *mut *mut c_void,
-    ) -> i32;
-    fn Compress(
-        CompressorHandle: *mut c_void,
-        UncompressedData: *const c_void,
-        UncompressedDataSize: usize,
-        CompressedBuffer: *mut c_void,
-        CompressedBufferSize: usize,
-        CompressedDataSize: *mut usize,
-    ) -> i32;
-    fn CloseCompressor(CompressorHandle: *mut c_void) -> i32;
-
-    fn CreateDecompressor(
-        Algorithm: u32,
-        AllocationRoutines: *const c_void,
-        DecompressorHandle: *mut *mut c_void,
-    ) -> i32;
-    fn Decompress(
-        DecompressorHandle: *mut c_void,
-        CompressedData: *const c_void,
-        CompressedDataSize: usize,
-        UncompressedBuffer: *mut c_void,
-        UncompressedBufferSize: usize,
-        UncompressedDataSize: *mut usize,
-    ) -> i32;
-    fn CloseDecompressor(DecompressorHandle: *mut c_void) -> i32;
 }
 
 /// Pure-Rust SHA-256 digest (FIPS 180-4) with zero external dependencies.
@@ -138,80 +103,6 @@ pub fn sha256_hex(digest: &[u8; 32]) -> String {
     s
 }
 
-#[cfg(windows)]
-fn compress_lzms(raw: &[u8]) -> Option<Vec<u8>> {
-    unsafe {
-        let mut handle: *mut c_void = ptr::null_mut();
-        if CreateCompressor(COMPRESS_ALGORITHM_LZMS, ptr::null(), &mut handle) == 0 || handle.is_null() {
-            return None;
-        }
-        let mut needed: usize = 0;
-        let _ = Compress(
-            handle,
-            raw.as_ptr() as *const c_void,
-            raw.len(),
-            ptr::null_mut(),
-            0,
-            &mut needed,
-        );
-        if needed == 0 {
-            CloseCompressor(handle);
-            return None;
-        }
-        let mut buf = vec![0u8; needed];
-        let mut actual: usize = 0;
-        let ok = Compress(
-            handle,
-            raw.as_ptr() as *const c_void,
-            raw.len(),
-            buf.as_mut_ptr() as *mut c_void,
-            buf.len(),
-            &mut actual,
-        );
-        CloseCompressor(handle);
-        if ok == 0 {
-            return None;
-        }
-        buf.truncate(actual);
-        Some(buf)
-    }
-}
-
-#[cfg(not(windows))]
-fn compress_lzms(_raw: &[u8]) -> Option<Vec<u8>> {
-    None
-}
-
-#[cfg(windows)]
-fn decompress_lzms(compressed: &[u8], expected_len: usize) -> Result<Vec<u8>, String> {
-    unsafe {
-        let mut handle: *mut c_void = ptr::null_mut();
-        if CreateDecompressor(COMPRESS_ALGORITHM_LZMS, ptr::null(), &mut handle) == 0 || handle.is_null() {
-            return Err("CreateDecompressor failed (cabinet.dll)".to_string());
-        }
-        let mut out = vec![0u8; expected_len];
-        let mut actual: usize = 0;
-        let ok = Decompress(
-            handle,
-            compressed.as_ptr() as *const c_void,
-            compressed.len(),
-            out.as_mut_ptr() as *mut c_void,
-            out.len(),
-            &mut actual,
-        );
-        CloseDecompressor(handle);
-        if ok == 0 || actual != expected_len {
-            return Err(format!("Decompress failed (ok={ok}, actual={actual}, expected={expected_len})"));
-        }
-        Ok(out)
-    }
-}
-
-#[cfg(not(windows))]
-fn decompress_lzms(_compressed: &[u8], _expected_len: usize) -> Result<Vec<u8>, String> {
-    Err("LZMS decompression requires Windows".to_string())
-}
-
 pub fn pack_entries(items: &[(&str, &[u8])]) -> Vec<u8> {
     let mut raw = Vec::new();
     raw.extend_from_slice(&(items.len() as u32).to_le_bytes());
@@ -225,16 +116,11 @@ pub fn pack_entries(items: &[(&str, &[u8])]) -> Vec<u8> {
         raw.extend_from_slice(data);
     }
 
-    let (flags, body) = match compress_lzms(&raw) {
-        Some(comp) if comp.len() < raw.len() => (FLAG_LZMS, comp),
-        _ => (FLAG_RAW, raw.clone()),
-    };
-
-    let mut blob = Vec::with_capacity(14 + body.len());
+    let mut blob = Vec::with_capacity(14 + raw.len());
     blob.extend_from_slice(MAGIC);
-    blob.push(flags);
+    blob.push(FLAG_RAW);
     blob.extend_from_slice(&(raw.len() as u64).to_le_bytes());
-    blob.extend_from_slice(&body);
+    blob.extend_from_slice(&raw);
     blob
 }
 
@@ -247,9 +133,16 @@ pub fn unpack_entries(blob: &[u8]) -> Result<Vec<ArchiveEntry>, String> {
     let body = &blob[14..];
 
     let raw = match flags {
-        FLAG_RAW => body.to_vec(),
-        FLAG_LZMS => decompress_lzms(body, raw_len)?,
-        other => return Err(format!("Tip compresie necunoscut: {other}")),
+        FLAG_RAW => {
+            if body.len() != raw_len {
+                return Err(format!(
+                    "Dimensiune arhiva invalida (actual={}, expected={raw_len}).",
+                    body.len()
+                ));
+            }
+            body
+        }
+        other => return Err(format!("Tip compresie nesuportat: {other}")),
     };
 
     if raw.len() < 4 {

@@ -10,7 +10,6 @@ use std::time::Duration;
 use crate::archive_fmt::{ArchiveEntry, sha256};
 
 const FILE_ATTRIBUTE_REPARSE_POINT: u32 = 0x0400;
-const DRIVE_REMOVABLE: u32 = 2;
 const DRIVE_FIXED: u32 = 3;
 
 #[link(name = "kernel32")]
@@ -374,7 +373,7 @@ pub fn resolve_user_selection(selected: &Path) -> Result<PortTarget, ResolveErro
     Err(ResolveError::NotFound(selected.to_path_buf()))
 }
 
-fn fixed_and_removable_drives() -> Vec<PathBuf> {
+fn fixed_drives_only() -> Vec<PathBuf> {
     let mut buf = [0u16; 512];
     let len = unsafe { GetLogicalDriveStringsW(buf.len() as u32, buf.as_mut_ptr()) } as usize;
     let mut drives = Vec::new();
@@ -388,7 +387,7 @@ fn fixed_and_removable_drives() -> Vec<PathBuf> {
         let mut wide_z = slice.to_vec();
         wide_z.push(0);
         let kind = unsafe { GetDriveTypeW(wide_z.as_ptr()) };
-        if kind == DRIVE_FIXED || kind == DRIVE_REMOVABLE {
+        if kind == DRIVE_FIXED {
             if let Ok(s) = String::from_utf16(slice) {
                 drives.push(PathBuf::from(s));
             }
@@ -461,17 +460,19 @@ fn scan_dir_recursive(
     }
 }
 
-/// Scans standard game directories, desktop/downloads, and fixed drives up to depth 3.
-pub fn scan_for_ports() -> Vec<PortTarget> {
-    let mut seen_roots = HashSet::new();
-    let mut found = Vec::new();
+fn scan_common_locations(seen_roots: &mut HashSet<String>, found: &mut Vec<PortTarget>) {
+    if let Ok(exe_path) = std::env::current_exe() {
+        if let Some(parent) = exe_path.parent() {
+            scan_dir_recursive(parent, 0, 1, seen_roots, found);
+        }
+    }
 
     if let Ok(profile) = std::env::var("USERPROFILE") {
         let prof = PathBuf::from(profile);
-        for sub in ["Desktop", "Downloads", "Documents", "Games"] {
+        for sub in ["Games", "Desktop", "Downloads"] {
             let p = prof.join(sub);
             if p.is_dir() {
-                scan_dir_recursive(&p, 0, 3, &mut seen_roots, &mut found);
+                scan_dir_recursive(&p, 0, 2, seen_roots, found);
             }
         }
     }
@@ -479,15 +480,46 @@ pub fn scan_for_ports() -> Vec<PortTarget> {
     if let Ok(local_app) = std::env::var("LOCALAPPDATA") {
         let americas = PathBuf::from(local_app).join("AmericasLauncher");
         if americas.is_dir() {
-            scan_dir_recursive(&americas, 0, 2, &mut seen_roots, &mut found);
+            scan_dir_recursive(&americas, 0, 2, seen_roots, found);
             let custom_rel = americas.join("sources").join("custom").join("target").join("release");
             if custom_rel.is_dir() {
-                scan_dir_recursive(&custom_rel, 0, 1, &mut seen_roots, &mut found);
+                scan_dir_recursive(&custom_rel, 0, 1, seen_roots, found);
             }
         }
     }
 
-    for drive in fixed_and_removable_drives() {
+    for drive_root in ["C:\\", "D:\\"] {
+        let drive = PathBuf::from(drive_root);
+        for priority in ["Games", "Jocuri", "GTA6", "GTA VI"] {
+            let p = drive.join(priority);
+            if p.is_dir() {
+                scan_dir_recursive(&p, 0, 2, seen_roots, found);
+            }
+        }
+    }
+}
+
+/// Scans only standard, explicitly disclosed game folders (no broad drive enumeration on startup).
+pub fn scan_common_ports() -> Vec<PortTarget> {
+    let mut seen_roots = HashSet::new();
+    let mut found = Vec::new();
+    scan_common_locations(&mut seen_roots, &mut found);
+    found.sort_by(|a, b| {
+        a.variant
+            .display_name()
+            .cmp(b.variant.display_name())
+            .then_with(|| a.root_dir.cmp(&b.root_dir))
+    });
+    found
+}
+
+/// Optional explicit scan across fixed local drives (never scans removable USB drives).
+pub fn scan_for_ports() -> Vec<PortTarget> {
+    let mut seen_roots = HashSet::new();
+    let mut found = Vec::new();
+    scan_common_locations(&mut seen_roots, &mut found);
+
+    for drive in fixed_drives_only() {
         for priority in ["Games", "Jocuri", "GTA6", "GTA VI"] {
             let p = drive.join(priority);
             if p.is_dir() {
@@ -660,7 +692,7 @@ pub fn diagnose_port(target: &PortTarget, expected_dll_sha: Option<[u8; 32]>) ->
         Err(_) => {
             has_error = true;
             lines.push(format!(
-                "[EROARE] Lipseste {}! Daca l-ai instalat deja, Windows Defender / Antivirus l-a pus in carantina.",
+                "[EROARE] Lipseste {}! Verifica in Windows Security -> Protection history daca fisierul a fost blocat si verifica SHA-256-ul oficial al release-ului.",
                 dll_path.display()
             ));
         }

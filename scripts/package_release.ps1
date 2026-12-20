@@ -1,6 +1,8 @@
 param(
-    [string]$Version = "v1.29",
-    [string]$PrebuiltDll = ""
+    [string]$Version = "v1.30",
+    [string]$PrebuiltDll = "",
+    [string]$SignCertThumbprint = "",
+    [string]$TimestampUrl = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -28,6 +30,28 @@ function Invoke-Cargo {
     }
 }
 
+function Invoke-AuthenticodeSign {
+    param([string]$FilePath)
+    if (-not $SignCertThumbprint) { return }
+    $signtool = Get-Command "signtool.exe" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source -First 1
+    if (-not $signtool) {
+        $signtool = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\signtool.exe" -ErrorAction SilentlyContinue |
+            Sort-Object FullName -Descending | Select-Object -ExpandProperty FullName -First 1
+    }
+    if (-not $signtool) {
+        throw "signtool.exe nu a fost gasit pentru semnarea Authenticode."
+    }
+    $signArgs = @("sign", "/fd", "SHA256", "/sha1", $SignCertThumbprint)
+    if ($TimestampUrl) {
+        $signArgs += @("/tr", $TimestampUrl, "/td", "SHA256")
+    }
+    $signArgs += $FilePath
+    & $signtool @signArgs
+    if ($LASTEXITCODE -ne 0) { throw "signtool sign a esuat pentru $FilePath" }
+    & $signtool verify /pa /v $FilePath
+    if ($LASTEXITCODE -ne 0) { throw "signtool verify a esuat pentru $FilePath" }
+}
+
 Push-Location $RepoRoot
 try {
     if ($PrebuiltDll -and (Test-Path -LiteralPath $PrebuiltDll)) {
@@ -37,6 +61,8 @@ try {
         Invoke-Cargo "cargo build --offline --release -p gta6-ro"
         $DllSrc = Join-Path $RepoRoot "target\release\winmm.dll"
     }
+
+    Invoke-AuthenticodeSign -FilePath $DllSrc
 
     $env:GTA6_RO_DLL = $DllSrc
     Invoke-Cargo "cargo test --offline --release -p gta6-ro-setup"
@@ -51,6 +77,7 @@ if (-not (Test-Path -LiteralPath $SetupBuilt -PathType Leaf)) {
     throw "Nu am gasit executabilul compilat: $SetupBuilt"
 }
 Copy-Item -LiteralPath $SetupBuilt -Destination $SetupOutPath -Force
+Invoke-AuthenticodeSign -FilePath $SetupOutPath
 
 $setupHash = (Get-FileHash -LiteralPath $SetupOutPath -Algorithm SHA256).Hash.ToLower()
 "$setupHash  GTA6-RO-Setup.exe" | Set-Content -LiteralPath "$SetupOutPath.sha256" -Encoding ascii
@@ -74,6 +101,9 @@ Copy-Item -LiteralPath "$RepoRoot\scripts\install.ps1" -Destination "$StageDir\s
 Copy-Item -LiteralPath "$RepoRoot\INSTALEAZA.cmd" -Destination "$StageDir\INSTALEAZA.cmd" -Force
 Copy-Item -LiteralPath "$SetupOutPath" -Destination "$StageDir\GTA6-RO-Setup.exe" -Force
 Copy-Item -LiteralPath "$RepoRoot\README.md" -Destination "$StageDir\README.md" -Force
+if (Test-Path -LiteralPath "$RepoRoot\SECURITY_AND_ANTIVIRUS_REMEDIATION.md" -PathType Leaf) {
+    Copy-Item -LiteralPath "$RepoRoot\SECURITY_AND_ANTIVIRUS_REMEDIATION.md" -Destination "$StageDir\SECURITY_AND_ANTIVIRUS_REMEDIATION.md" -Force
+}
 Copy-Item -LiteralPath "$RepoRoot\LICENSE" -Destination "$StageDir\LICENSE" -Force
 
 # Release sanity guard: ensure zero raw English dumps or internal scripts enter the release archive

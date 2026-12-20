@@ -16,8 +16,8 @@ use std::sync::{Mutex, OnceLock};
 use crate::patch::{self, Config};
 use crate::win32::{
     FlushInstructionCache, GetCurrentProcess, GetModuleFileNameW, HMODULE, MEM_COMMIT, MEM_FREE,
-    MEM_RESERVE, MEMORY_BASIC_INFORMATION, PAGE_EXECUTE_READWRITE, VirtualAlloc, VirtualProtect,
-    VirtualQuery,
+    MEM_RESERVE, MEMORY_BASIC_INFORMATION, PAGE_EXECUTE_READ, PAGE_EXECUTE_READWRITE,
+    PAGE_READWRITE, VirtualAlloc, VirtualProtect, VirtualQuery,
 };
 
 /// Verified RVAs in `game_scarlett_master.exe` v1.0.2.1 (ImageBase `0x140000000`).
@@ -387,6 +387,16 @@ pub unsafe fn try_install_on_module(base: usize, image_size: usize) -> bool {
 
     unsafe {
         std::ptr::copy_nonoverlapping(stub.as_ptr(), trampoline as *mut u8, stub.len());
+        let mut tramp_old = 0u32;
+        if VirtualProtect(
+            trampoline as *const c_void,
+            0x1000,
+            PAGE_EXECUTE_READ,
+            &mut tramp_old,
+        ) == 0
+        {
+            return false;
+        }
         FlushInstructionCache(GetCurrentProcess(), trampoline as *const c_void, stub.len());
         let mut old = 0u32;
         if VirtualProtect(
@@ -414,7 +424,8 @@ pub unsafe fn try_install_on_module(base: usize, image_size: usize) -> bool {
     true
 }
 
-/// Allocates one RWX page within `±1.9 GiB` of `target` so a 5-byte `call rel32` reaches it.
+/// Allocates one RW page within `±1.9 GiB` of `target` (later hardened to RX — W^X)
+/// so a 5-byte `call rel32` reaches it without leaving persistent RWX memory.
 fn alloc_near(target: usize) -> Option<usize> {
     const GRANULARITY: usize = 0x1_0000; // 64 KiB
     const MAX_DIST: usize = 0x7800_0000; // ~1.875 GiB
@@ -444,7 +455,7 @@ fn alloc_near(target: usize) -> Option<usize> {
                         candidate as *const c_void,
                         0x1000,
                         MEM_COMMIT | MEM_RESERVE,
-                        PAGE_EXECUTE_READWRITE,
+                        PAGE_READWRITE,
                     )
                 };
                 if !p.is_null() {
@@ -478,7 +489,7 @@ fn alloc_near(target: usize) -> Option<usize> {
                     addr as *const c_void,
                     0x1000,
                     MEM_COMMIT | MEM_RESERVE,
-                    PAGE_EXECUTE_READWRITE,
+                    PAGE_READWRITE,
                 )
             };
             if !p.is_null() {

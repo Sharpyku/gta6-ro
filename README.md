@@ -19,10 +19,10 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 ## Cum se instaleaza (in 10 secunde, cu 1 click)
 
-1. Da **dublu click** pe **`GTA6-RO-Setup.exe`**.
-   - *(Daca apare fereastra albastra **Windows protected your PC / SmartScreen**, apasa **More info** / **Mai multe informatii** -> **Run anyway** / **Ruleaza oricum**.)*
-2. Instalatorul **scaneaza automat PC-ul** si iti afiseaza in lista portul tau (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity`, `MiniXS` sau `AmericasLauncher` / `Darner` / `Foxhound`).
-   - *(Daca nu apare automat, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `victory.exe`, `vodka.exe`, `larp.exe`, `clancy.exe`, `darner.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`!)*
+1. Descarca **`GTA6-RO-Setup.exe`** din [Releases](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest) si verifica optional integritatea cu fisierul `.sha256` alaturat, apoi da **dublu click** pe executabil.
+   - *(Executabilele open-source fara certificat comercial de semnare pot afisa avertismentul de reputatie Windows SmartScreen „Unknown publisher”. Vezi sectiunea **Securitate & Integritate** de mai jos si [SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md).)*
+2. Instalatorul verifica **locatiile standard de jocuri** (`C:\Games`, `D:\Games`, `%USERPROFILE%\Games|Desktop|Downloads` si `%LOCALAPPDATA%\AmericasLauncher`) si iti afiseaza in lista porturile gasite (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity`, `MiniXS`, `AmericasLauncher`).
+   - *(Daca portul tau este pe alta partitie, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `victory.exe`, `vodka.exe`, `larp.exe`, `clancy.exe`, `darner.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`! Alternativ, poti apasa explicit **`Scaneaza discuri`**.)*
 3. **Alege ce sa fie tradus in romana (nou in `v1.27`):**
    - Toate cele **7 categorii** sunt bifate implicit (`Toate (7/7)`), dar poti debifa orice categorie vrei sa ramana in engleza (ex: apesi **`Doar Poveste`** pentru a pastra doar subtitrarile + misiunile, iar meniurile si pietonii raman in engleza):
      - `Subtitrari poveste & cutscene-uri` (`06_story_subtitles.tsv`)
@@ -35,7 +35,7 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
    - *Daca debifezi ulterior o categorie deja instalata si apesi **`INSTALEAZA / ACTUALIZEAZA`**, instalatorul o elimina curat ca acea parte sa revina imediat in engleza.*
 4. Apasa butonul albastru **`INSTALEAZA / ACTUALIZEAZA`**, asteapta mesajul **`GATA — GTA VI in Limba Romana`** (`100%`) si porneste jocul normal!
 
-> **Nu ti-a mers din prima?** Deschide din nou `GTA6-RO-Setup.exe` si apasa **`Diagnoza (De ce nu merge?)`** — verifica automat in 1 secunda daca Windows Defender a blocat `winmm.dll` / `gta6_ro.dll`, ce categorii TSV sunt active si ce scrie in `tr_yama.log`.
+> **Nu ti-a mers din prima?** Deschide din nou `GTA6-RO-Setup.exe` si apasa **`Diagnoza (De ce nu merge?)`** — verifica automat in 1 secunda integritatea SHA-256 a fisierului `winmm.dll` / `gta6_ro.dll`, ce categorii TSV sunt active si ce scrie in `tr_yama.log`.
 >
 > **Ai deja o versiune mai veche?** Ruleaza noul `GTA6-RO-Setup.exe` si apasa **`INSTALEAZA / ACTUALIZEAZA`** — iti actualizeaza instant traducerile selectate fara sa iti atinga salvarile.
 
@@ -69,9 +69,15 @@ Statisticile si progresul porturilor pot fi urmarite pe **[PortWatch VI](https:/
 - **Am ales `game_scarlett_master.exe` si imi spune ca nu e bun.**
   Acela este folderul brut al jocului. Traducerea se instaleaza in folderul **portului / launcher-ului** (`victory-bogdy`, `VODKA`, `VODKA-RDNA`, `clancy-larp`, `Larp` sau `MiniXS`).
 - **Imi apar inca texte in engleza dupa instalare. Ce fac?**
-  1. Ruleaza **`Diagnoza (De ce nu merge?)`** din `GTA6-RO-Setup.exe` — iti spune exact cauza (de obicei Windows Defender a sters DLL-ul).
+  1. Ruleaza **`Diagnoza (De ce nu merge?)`** din `GTA6-RO-Setup.exe` — verifica automat prezenta si integritatea SHA-256 a DLL-ului, fisierele TSV si `tr_yama.log`.
   2. La **VODKA / VODKA-RDNA**, deschide **VODKA Launcher -> Mods** si verifica sa fie bifat `gta6_ro.dll`.
   3. La **LarpCity**, dezactiveaza optiunea *MFG Unlocker* din meniul `F10`.
+- **De ce poate aparea un avertisment SmartScreen sau o alerta euristica antivirus?**
+  Proiectul este 100% **open-source** (tot codul Rust poate fi inspectat si compilat local), ruleaza complet **offline** (fara telemetrie sau acces la retea) si nu modifica fisierele jocului. Deoarece binarele nu au inca un certificat comercial de semnare digitala, iar modul intercepteaza apelul de text in memoria procesului offline (`game_scarlett_master.exe` v1.0.2.1), unele produse antivirus sau SmartScreen pot afisa avertismente de reputatie/euristica.
+  - **NU dezactiva antivirusul si NU adauga excluderi generale.**
+  - Verifica intotdeauna hash-ul **SHA-256** al fisierului descarcat din pagina oficiala [Releases](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest).
+  - Daca apare o alerta pe un fisier cu SHA-256 valid, verifica numele exact in *Windows Security -> Protection history* si consulta ghidul complet de transparenta si remediere din **[SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md)**.
+  - *Nota:* fiind un mod de memorie pentru porturi PC offline, nu il utiliza in medii online sau cu sisteme anti-cheat.
 - **De ce nu au diacritice (ă, â, î, ș, ț) textele?**
   Fonturile jocului nu contin aceste caractere si ar afisa patratele goale (`[]`) in locul lor. Folosind `a, i, s, t`, textele se citesc curat in toate meniurile si subtitrarile.
 - **Cum sterg modul?**

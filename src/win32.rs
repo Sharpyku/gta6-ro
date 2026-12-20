@@ -16,6 +16,8 @@ pub const LDR_DLL_NOTIFICATION_REASON_LOADED: u32 = 1;
 pub const MEM_COMMIT: u32 = 0x0000_1000;
 pub const MEM_RESERVE: u32 = 0x0000_2000;
 pub const MEM_FREE: u32 = 0x0001_0000;
+pub const PAGE_READWRITE: u32 = 0x04;
+pub const PAGE_EXECUTE_READ: u32 = 0x20;
 pub const PAGE_EXECUTE_READWRITE: u32 = 0x40;
 
 #[repr(C)]

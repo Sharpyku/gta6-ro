@@ -10,7 +10,8 @@ use std::ptr;
 use crate::payload;
 use crate::ports::{
     CheckLevel, InstallReport, PortTarget, TSV_CATEGORIES, diagnose_port,
-    install_to_port_selective, resolve_user_selection, scan_for_ports, uninstall_from_port,
+    install_to_port_selective, resolve_user_selection, scan_common_ports, scan_for_ports,
+    uninstall_from_port,
 };
 
 type HWND = *mut c_void;
@@ -543,22 +544,30 @@ fn populate_ports_list(hwnd: HWND, new_ports: Vec<PortTarget>, select_root: Opti
 }
 
 fn run_scan(hwnd: HWND, initial: bool) {
-    let ports = scan_for_ports();
+    let ports = if initial {
+        scan_common_ports()
+    } else {
+        scan_for_ports()
+    };
     let count = ports.len();
     populate_ports_list(hwnd, ports, None);
+    let scope_note = if initial {
+        "Locatii standard verificate: C:\\Games, D:\\Games, %USERPROFILE%\\Games|Desktop|Downloads si %LOCALAPPDATA%\\AmericasLauncher."
+    } else {
+        "Scanare extinsa finalizata pe partitiile locale fixe."
+    };
     let msg = if count == 0 {
-        "Nu am gasit automat niciun port pe discuri.\r\n\
-         Apasa butonul 'Alege manual (.exe)...' si selecteaza victory-amd.exe, vodka.exe, larp.exe, clancy.exe sau MiniXS.exe."
-            .to_string()
+        format!(
+            "{scope_note}\r\nNu am gasit automat niciun port in aceste locatii.\r\n\
+             Apasa 'Alege manual (.exe)...' si selecteaza victory-amd.exe, vodka.exe, larp.exe, clancy.exe sau MiniXS.exe (sau apasa 'Scaneaza discuri')."
+        )
     } else {
         format!(
-            "Scanare completa: am gasit {count} port(uri) GTA VI pe PC.\r\n\
+            "{scope_note}\r\nAm gasit {count} port(uri) GTA VI.\r\n\
              Selecteaza portul din lista de mai sus si apasa butonul albastru INSTALEAZA / ACTUALIZEAZA."
         )
     };
-    if initial || count == 0 || count > 0 {
-        set_log_text(hwnd, &msg);
-    }
+    set_log_text(hwnd, &msg);
 }
 
 fn browse_for_port(hwnd: HWND) {
@@ -827,7 +836,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "GTA VI in Limba Romana (v1.29)",
+                "GTA VI in Limba Romana (v1.30)",
                 SS_NOPREFIX,
                 24,
                 16,
@@ -881,7 +890,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "BUTTON",
-                "Scaneaza din nou",
+                "Scaneaza discuri",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 24,
                 210,
@@ -1315,14 +1324,16 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                             InvalidateRect(st_h, ptr::null(), 1);
                         }
                         let alert = format!(
-                            "ATENTIE — WINDOWS DEFENDER / ANTIVIRUS!\r\n\r\n\
-                             Fisierul {} a fost blocat sau sters imediat dupa copiere de antivirus.\r\n\
-                             Traducerea a copiat toate cele {}/7 fisiere TSV, dar fara DLL jocul va porni in engleza.\r\n\r\n\
-                             Solutie: Deschide Windows Security -> Virus & threat protection -> Exclusions -> adauga folderul:\r\n{}\r\n\
-                             Apoi apasa din nou INSTALEAZA / ACTUALIZEAZA.",
+                            "ATENTIE — FISIER DLL BLOCAT DE SECURITATE!\r\n\r\n\
+                             Fisierul {} nu a mai putut fi verificat dupa copiere (posibil blocat de antivirus).\r\n\
+                             Au fost copiate {}/7 fisiere TSV, dar fara DLL jocul va ramane in engleza.\r\n\r\n\
+                             Ce sa faci in siguranta:\r\n\
+                             1. Deschide Windows Security -> Protection history si noteaza numele exact al detectiei.\r\n\
+                             2. Verifica hash-ul SHA-256 al release-ului pe GitHub (cipriansimion2584-cmyk/gta6-ro).\r\n\
+                             3. Daca hash-ul corespunde si este un fals pozitiv, raporteaza fisierul la microsoft.com/wdsi/filesubmission\r\n\
+                                (NU dezactiva antivirusul si NU adauga excluderi generale). Vezi SECURITY_AND_ANTIVIRUS_REMEDIATION.md.",
                             rep.dll_path.display(),
-                            rep.tsv_written,
-                            target.dll_dir.display()
+                            rep.tsv_written
                         );
                         set_log_text(hwnd, &alert);
                         msgbox(
@@ -1461,7 +1472,7 @@ pub fn run_gui() {
         let x = ((sw - w) / 2).max(0);
         let y = ((sh - h) / 2).max(0);
 
-        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.29");
+        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.30");
         let hwnd = CreateWindowExW(
             0,
             cls_name.as_ptr(),

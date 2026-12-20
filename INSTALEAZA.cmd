@@ -1,24 +1,28 @@
 @echo off
 chcp 65001 >nul
-title GTA VI in Romana (by @cipriansimi) - Instalare Automata
+title GTA VI in Romana (by @cipriansimi) - Instalare
 echo.
 echo ============================================================
 echo   GTA VI in Limba Romana - by Ciprian (TikTok: @cipriansimi)
 echo ============================================================
 echo.
-echo ATENTIE: Alege folderul PORTULUI (ex: victory-bogdy, VODKA-RDNA, VODKA, clancy-larp, Larp sau MiniXS),
-echo NU folderul cu fisierele originale ale jocului (Grand Theft Auto VI).
-echo.
 
-powershell -NoProfile -ExecutionPolicy Bypass -Command ^
-  "Add-Type -AssemblyName System.Windows.Forms; " ^
-  "$dlg = New-Object System.Windows.Forms.FolderBrowserDialog; " ^
-  "$dlg.Description = 'Alege folderul PORTULUI (ex: victory-bogdy, VODKA-RDNA, VODKA, clancy-larp, Larp, MiniXS) - NU Grand Theft Auto VI'; " ^
-  "$dlg.ShowNewFolderButton = $false; " ^
-  "if ($dlg.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) { Write-Host 'Instalare anulata.' -ForegroundColor Yellow; exit 1 }; " ^
-  "try { & '%~dp0scripts\install.ps1' -TargetDir $dlg.SelectedPath } catch { Write-Host ''; Write-Host ('EROARE: ' + $_.Exception.Message) -ForegroundColor Red; exit 1 }"
+if exist "%~dp0GTA6-RO-Setup.exe" (
+  echo Se deschide instalatorul grafic GTA6-RO-Setup.exe...
+  start "" "%~dp0GTA6-RO-Setup.exe"
+  exit /b 0
+)
+
+echo Nu am gasit GTA6-RO-Setup.exe langa acest fisier.
+echo Se porneste scriptul PowerShell oficial (fara ExecutionPolicy Bypass)...
+echo.
+powershell -NoProfile -File "%~dp0scripts\install.ps1"
 
 if errorlevel 1 (
+  echo.
+  echo Daca Windows blocheaza rularea scripturilor PowerShell nesemnate,
+  echo descarca instalatorul grafic GTA6-RO-Setup.exe din GitHub Releases
+  echo sau copiaza manual fisierele conform instructiunilor din README.md.
   echo.
   pause
   exit /b 1
@@ -26,14 +30,9 @@ if errorlevel 1 (
 
 echo.
 echo ============================================================
-echo   GATA! INSTALARE REUSITA (100%%) — GTA VI este in Romana!
+echo   GATA! INSTALARE REUSITA — GTA VI este in Romana!
 echo   Poti porni jocul normal. Salvarile nu au fost atinse.
-echo   Live-uri, update-uri si suport pe TikTok: @cipriansimi
-echo   https://www.tiktok.com/@cipriansimi
 echo ============================================================
 echo.
 pause
-choice /C TI /N /M "Apasa [T] pentru a deschide profilul TikTok @cipriansimi sau [I] pentru a inchide: "
-if errorlevel 2 exit /b 0
-if errorlevel 1 start "" "https://www.tiktok.com/@cipriansimi"
 exit /b 0

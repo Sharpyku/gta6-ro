@@ -12,7 +12,7 @@ use std::path::PathBuf;
 
 use ports::{
     diagnose_port, install_to_port, install_to_port_selective, resolve_user_selection,
-    scan_for_ports, uninstall_from_port,
+    scan_common_ports, scan_for_ports, uninstall_from_port,
 };
 
 fn main() {
@@ -50,6 +50,21 @@ fn main() {
 
     match args.first().map(|s| s.as_str()) {
         Some("--scan") => {
+            let found = scan_common_ports();
+            let lines: Vec<String> = found
+                .iter()
+                .map(|p| {
+                    format!(
+                        "{}\t{}\t{}",
+                        p.variant.display_name(),
+                        if p.is_installed() { "INSTALLED" } else { "NOT_INSTALLED" },
+                        p.root_dir.display()
+                    )
+                })
+                .collect();
+            write_report(&lines.join("\n"), 0);
+        }
+        Some("--scan-all") => {
             let found = scan_for_ports();
             let lines: Vec<String> = found
                 .iter()
