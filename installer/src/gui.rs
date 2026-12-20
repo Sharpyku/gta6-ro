@@ -827,7 +827,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "GTA VI in Limba Romana (v1.27)",
+                "GTA VI in Limba Romana (v1.28)",
                 SS_NOPREFIX,
                 24,
                 16,
@@ -1461,7 +1461,7 @@ pub fn run_gui() {
         let x = ((sw - w) / 2).max(0);
         let y = ((sh - h) / 2).max(0);
 
-        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.27");
+        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.28");
         let hwnd = CreateWindowExW(
             0,
             cls_name.as_ptr(),

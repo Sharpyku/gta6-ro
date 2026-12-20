@@ -133,7 +133,7 @@ d20056d9	Intrerupe.
 dc3ee2ae	Urmareste-l pe ~o~Charles~s~
 ee56a4f0	Strain.
 1ddcd023	Securitatea bancii a fost alertata.
-29fcd350	~b~Foloseste ~INPUT_SPECIAL_ABILITY~ ca sa analizezi sistemul de securitate al bancii.~b~
+29fcd350	~b~Concentreaza-te cu ~INPUT_SPECIAL_ABILITY~~b~ pentru a studia sistemul de securitate al bancii.
 2e755ae2	Urmareste-o pe ~o~Lucia~s~
 32ff2d19	Verifica sistemele de securitate.
 4fb72261	Agent de securitate.
@@ -542,30 +542,30 @@ efbc1988	Mergi la ~o~echipa de la sol~s~
 3727aeb8	Billy nu va mai lucra cu tine daca abandonezi misiunea.
 61e86fdc	Evadeaza din mall.
 639aef57	Fura magazinul de ~o~bijuterii~s~
-78773539	Duba a fost distruse.
+78773539	Duba a fost distrusa.
 7e7246c8	Urca in spatele ~o~dubei~s~
 903626b6	Billy
 b6c622de	Ian a murit.
-bbb0338f	Urca-te pe ~o~motocicleta de mir~s~
+bbb0338f	Urca-te pe ~o~motocicleta cross~s~
 bd479bb1	Urmareste-l pe ~o~Billy~s~
 d6d1f848	Asteapta ca ~o~Billy~s~ sa obtina codul seifului
 dac00dcb	Politia a gasit furgoneta de evadare.
 dddc7b50	Ian
-e35cd3ef	Arunca in aer seiful ~o~cu explozibil~s~
+e35cd3ef	Arunca in aer ~o~seiful~s~
 ed80972e	Billy a murit.
 f1658571	Intra in magazinul de ~o~bijuterii~s~
 f975e856	Politia a fost alertata.
 6ef00409	Intoarce-te la salon cand ai destui bani.
-7db221eb	Schimba-ti podoaba capilara sau barba
+7db221eb	Schimba-ti coafura sau barba
 7dc86bd5	Vorbeste cu ~o~stilista~s~
 4bc264ec	Mergi la ~o~Sandy~s~
-4dd1f087	Remuscat
+4dd1f087	Remuscare
 701fdbdc	Ai pierdut programarea cu Abe.
 7342dfd8	Ai pierdut programarea cu Abe.
 88b51d0a	Mergi la ~o~Abe~s~
 c4053713	Vorbeste
 c914e933	Receptionera s-a speriat.
-f267b9b0	Se justifica singur
+f267b9b0	Se autojustifica
 fe4673d8	Politia a fost alertata.
 a65bf5c4	Geanta lui Donnie
 05665870	Intoarce-te la ~o~banca~s~
@@ -948,7 +948,7 @@ fb411028	ESTI SIGUR?
 85edf6cd	Ofera garantie
 8637be7b	Evadeaza din ~e~Ultimul Act~s~
 aec3bbc2	Complex
-afbee47f	Plateste (5.000$)
+afbee47f	Plateste (5.000 USD)
 b38e42cf	Ia palaria
 b8e99303	Mergi la doctor
 c4e3ef51	Furgoneta a fost distrusa.
@@ -993,21 +993,21 @@ fb38ab86	Mergi la ~o~parcarea~s~ Cruda
 1889520c	Arunca inapoi
 269052c1	Inspecteaza
 41503384	~BLIP_APP_TEXT_MESSENGER~ Fa o poza pentru Cal
-441852cd	Da inapoi
+441852cd	Trage inapoi
 4a7be02f	Prinde bine
 50a2098c	Trage
 57757ab0	Fish
-716f926e	Momitoare de apa sarata medie
-73d69c07	Momitoare de apa dulce medie
-788bc763	Momitoare de apa sarata mare
-78b50eae	Momitoare de apa dulce mici
+716f926e	Momeala medie pentru apa sarata
+73d69c07	Momeala medie pentru apa dulce
+788bc763	Momeala mare pentru apa sarata
+78b50eae	Momeala mica pentru apa sarata
 78c2f8be	Fish ~1~ / ~2~
-8bb66442	Momitoare tip bomboana
+8bb66442	Momeala bastonas de zahar
 9085408b	Undita
-91f4dde6	Reseteaza aruncarea
+91f4dde6	Reseteaza lanseta
 c58cf697	Controleaza
 f236c9e6	Agata pestele
-f62049fc	Momitoare de apa dulce mici
+f62049fc	Momeala mica pentru apa dulce
 fedaff66	Taie firul
 4b46cbd8	Examineaza
 0fc156a4	Protejeaza-l pe Kevin de operatorul ~e~RPG~s~
@@ -1015,73 +1015,73 @@ fedaff66	Taie firul
 27b68118	Foloseste ~o~comenzile~s~ ca sa ridici podul
 318d8e26	Misca-te
 347f0a71	Intoarce-te la ~o~marfa~s~
-36b1debe	Scoate piulitele
+36b1debe	Scoate suruburile
 3fbba005	Apara elicopterul
 4d833d63	Politia a fost alertata
 501b16cc	Droguri
 540ef9c3	Misca-te
 5c9a0f8e	Planteaza ~o~explozibili~s~ pe barca
 685dddd0	Gaseste ~o~cocaina~s~ confiscata
-6c0e83a5	Intra in ~o~sedinta Nationala de Garda de Coasta~s~
+6c0e83a5	Intra in sediul ~o~Garde de Coasta Nationale~s~
 71b62604	Intra in ~o~tunel~s~
 75cdee2f	Deschide ~o~usa rulanta~s~
 800bbaef	Apara marfa
 9378a642	Deschide podul
 9af2c779	Regrupeaza-te cu ~o~ORCAs~s~
-b1ef2d2e	Ia-o
+b1ef2d2e	Apuca
 c2bf3242	Apara ~o~marfa~s~
-cd74931d	Zboara la baza ~o~Nationala de Garda de Coasta~s~
+cd74931d	Zboara la baza ~o~Garde de Coasta Nationale~s~
 ce9e4ea8	Ridica poarta
 cf4481ab	Iesi din ~o~tunel~s~
-d75412f6	Helikopterul a fost distrus.
+d75412f6	Elicopterul a fost distrus.
 dbc7e25f	Apara-te.
-e6629438	Poti folosi ~INPUT_MOVE_LR~ ca sa te misti in timp ce esti pe plasa.
+e6629438	Poti folosi ~INPUT_MOVE_LR~ pentru a te misca in timp ce te afli pe plasa.
 e95a5b38	Urmareste-l pe ~o~Vinny~s~.
 f13f345d	Distruge ~o~controalele~s~.
-f6627ac8	Sari de pe ~o~pod~s~.
+f6627ac8	Sari de pe ~o~pod~s~
 0f7f44a4	Urmareste-l pe ~o~Dr. Merle~s~.
 114cf11a	Fii pe faza pentru ~o~Dr. Merle~s~.
 140b3520	Mergi la ~o~Catalan Key~s~.
-14308069	Statiunea de Tratare a Apei Uzate.
+14308069	Statie de epurare a apelor uzate
 2bbd697c	Chestii Toxice?
 3b925139	Asteapta-l pe ~o~Dr. Merle~s~.
-3c2ac053	Urca-te in ~o~dubita~s~ cu Dr. Merle.
+3c2ac053	Urca-te in ~o~dubita~s~ cu Dr. Merle
 44c53e99	Hai sa facem asta.
-47295502	Interactioneaza.
+47295502	Interactioneaza
 54679a2d	Asteapta ca Dr. Merle sa intre in ~o~dubita~s~.
 63cf9ea6	Catalan Key.
 684f11fc	Mergi la ~o~Gloriana Key~s~.
 6aa0a50c	Inclina.
 710021a8	Nicio idee despre securitate?
-88b43131	Parcheaza pe ~o~coasta~s~ langa complex.
+88b43131	Parcheaza pe ~o~coasta~s~ langa complex
 89a96f46	Cod
 9c8f84d5	E securitate?
 a8e13a40	Cauta o cale de acces cu ~o~Dr. Merle~s~.
 acb2c031	Pleaca
-ace71f2f	Asteapta
+ace71f2f	Stai jos
 ad4ad273	E ciudat...
 b2b7debf	Intra in ~o~complex~s~ cu Dr. Merle.
 bf9bb99f	Regrupeaza-te cu ~o~Dr. Merle~s~.
 cc0357f6	Mergi la ~o~statia de epurare~s~.
 cfac1d01	Intra in complex cu ~o~Dr. Merle~s~.
-d7957a2b	Ascunde-te pe langa.
+d7957a2b	Ascunde-te in apropiere
 d799679b	Gaseste ~o~trackerul~s~.
 dacfd272	Atentioneaza
-dc2da755	Urmeaza indicatiile lui Dr. Merle.
+dc2da755	Urmeaza indicatiile Dr. Merle
 e1859098	Impinge
 ebd0d44d	Tracker
 f5c1bbaa	Taraste-te
 f8c477e5	Gloriana Key
-fb1339a7	Iesi din ~o~statia de epurare~s~.
-fbb8d181	Hai sa gasim rahaturi
-255de63c	Coafuri si tatuaje Ultimate Edition sunt acum disponibile la saloane.
-c0c79d11	Vapid Dominator Buggy tau este acum disponibil ca vehicul personal in aplicatia Scooter Bros.
-cf3d39fc	Tinutele tale Ultimate Edition pot fi accesate la dulapul din safehouse-ul tau.
+fb1339a7	Iesi din ~o~statia de epurare~s~
+fbb8d181	Ia toata porcaria aia
+255de63c	Coafurile si tatuajele Ultimate Edition sunt acum disponibile la saloane.
+c0c79d11	Vapid Dominator Buggy este acum disponibil ca vehicul personal in aplicatia Scooter Bros.
+cf3d39fc	Tinutele Ultimate Edition sunt disponibile la dulapul din ascunzatoarea ta.
 1aa693ff	Prea usor
 346c1518	Lasa-ma inauntru
 90177fd0	Ce se intampla?
 9c3f2ae8	Salut
-021c606d	Intra in ~o~camera de marfa D~s~
+021c606d	Intra in ~o~hala de marfa D~s~
 053d7434	Ataseaza
 07bab3cd	Salveaza-l pe ~o~Kenton~s~
 0cc39689	Urca inapoi pe ~o~barca~s~
@@ -1091,26 +1091,26 @@ cf3d39fc	Tinutele tale Ultimate Edition pot fi accesate la dulapul din safehouse
 250add4b	Gaseste nava de marfa
 3aef6343	Kenton a murit.
 3b7ef8d1	Urca pe ~o~nava de marfa~s~
-3de95991	Pune-te pe genunchi
+3de95991	Stai in genunchi
 4165f48f	Intoarce-te la ~o~nava de marfa~s~
 7356f539	L-ai abandonat pe Todd.
 7743ffb0	L-ai abandonat pe Kenton.
-7cd8be42	Ajungi la ~o~iesirea~s~
+7cd8be42	Ajungi la ~o~iesire~s~
 840f6b2e	Intoarce-te la ~o~avion~s~
 897c87ae	Mergi la ~o~Kenton~s~
 92e66aee	Deschide ~o~usa~s~
 93b836fb	Armele tale au fost confiscate de La Polilla Negra.
 a3fc501e	Recupereaza ~o~cutiile~s~
 a45846a6	Cauta avionul pe ~o~fundul marii~s~
-ab217659	Inot spre suprafata
+ab217659	Inoata spre suprafata
 ac34e6af	Scafandru
 ad32eec4	Todd a murit.
 b399854b	Foloseste detectorul de metale ca sa gasesti avionul.
 be33b6ea	Barca lui Kenton a fost distrusa.
-bf493c89	Mergi la ~o~Golful Gambit~s~
+bf493c89	Mergi in ~o~Golful Gambit~s~
 c7596923	Deschide
 d1147a78	Condu ~o~barca~s~
-d860d14f	Gaseste o cale sa intri in ~o~zona de marfa D~s~
+d860d14f	Gaseste o cale de acces in ~o~hala de marfa D~s~
 d9fa4bcd	Cameron a murit.
 edc1127d	Kenton
 00ab2d6c	MKY
@@ -1176,7 +1176,7 @@ edc1127d	Kenton
 2f850e4b	Gaseste-l.
 2f8dfbf1	Scoate-l din joc.
 2faeb95f	Curata zona.
-3041828a	Raporteaza.
+3041828a	Jefuieste
 30e722c0	YG$ e pe urmele tale.
 30fe5e5e	Asteapta confirmarea.
 330b75dc	Art of War.
@@ -1309,7 +1309,7 @@ edc1127d	Kenton
 9fc48c64	Acoperit.
 a14111a1	Curata zona.
 a1bf0c69	Cauta-l pe cel cu masina rosie.
-a1c3897e	Gone!
+a1c3897e	[gon] Dus!
 a3029384	Bate-l!
 a3668f57	Kat, acopera-ma!
 a4ce6a62	Recuperare rapida.
@@ -1365,34 +1365,34 @@ c7db2212	Alc
 c93f7037	Jwa
 c9b1e782	Pom
 cb4c54a9	Hjg
-cbc28286	Usa
-cd0643df	Ger
-ce1363f9	Bng
-cf6767b9	Crs
-cf88984e	Hnt
-d0245dfb	Bye
-d03647a8	Chd
-d0b39400	Ulp
-d0e6c447	Tit
-d138d5e8	Bch
+cbc28286	[usa] USA
+cd0643df	[ger] GER
+ce1363f9	[bng] BNG
+cf6767b9	[crs] CRS
+cf88984e	[hnt] HNT
+d0245dfb	[bye] Pa
+d03647a8	[chd] CHD
+d0b39400	[ulp] ULP
+d0e6c447	[tit] TIT
+d138d5e8	[bch] BCH
 d139b31e	Asculta.
 d16f9679	Trebuia sa fie aici.
 d24ec059	Ce-i cu asta?
 d3cf9724	Nu-i bai, ne descurcam.
 d3efc939	Trebuie sa ne miscam.
-d4083582	Paza-ma bine.
+d4083582	[pam] Ai grija de mine.
 d46cf230	Urmareste-l.
 d606c5f0	Ai vazut ceva?
-d7131ce6	Don't fail me.
+d7131ce6	[don] Nu ma dezamagi.
 d73fe9c6	Baby, fii atenta.
 d9836159	O sa fie greu.
 d9e08e20	Mareste volumul.
-dac8a396	Where's my man?
-dad0c7b4	Salveaza-l.
-db0ea6c2	You're on your own.
-db68a899	Draga, fii calma.
-db7c6c3b	Fud-o, mergem mai departe.
-dc9004e7	Make your move.
+dac8a396	[wym] Unde e omul meu?
+dad0c7b4	[sal] Salveaza-l.
+db0ea6c2	[yue] Esti pe cont propriu.
+db68a899	[drg] Fii calm, draga.
+db7c6c3b	[fud] Gata, mergem mai departe.
+dc9004e7	[mdy] Fa-ti mutarea.
 dd9ec9f7	Tine timp
 ddd5e2d3	Check the area.
 ddf4e325	Verifica
@@ -1437,9 +1437,9 @@ ffe65890	END
 1412b458	Distrage atentia ~e~elicopterului~s~
 1f7bd063	Apara-o pe ~o~Lucia~s~
 20dd81b5	Fugi la ~o~garaj~s~
-36a6fb64	Ridica
+36a6fb64	Ia
 379cd071	Ajuta-o pe Lucia
-40def0ba	Intoarce-te la ~o~biroul~s~ lui Giorgio
+40def0ba	Intoarce-te in ~o~biroul~s~ lui Giorgio
 41c6e11e	Sari
 43a68714	Urca cu liftul la etajul ~o~intai~s~
 4edf3ea9	Balcon
@@ -1551,13 +1551,13 @@ fc6164f8	Ai pierdut vitrina statuii.
 80297d7d	Dealerul a parasit zona din cauza unei perturbari.
 848ab4ca	Gaseste o masina
 8a07c9ff	Sani mari si frumosi
-8c0f1617	Ganda a abandonat deal-ul.
+8c0f1617	Gasca a abandonat afacerea.
 8db252bf	Dre'Quan a murit.
 917fae4b	Regrupeaza-te cu ~o~Dre'Quan~s~
 94bf7839	Urmareste ~o~Dre'Quan~s~
 95b8a5a6	Vorbeste cu ~o~vagabondul~s~
 9ff5a012	Asteapta-l pe ~o~Dre'Quan~s~
-a3614bbd	Testeaza
+a3614bbd	Tester
 a500dcdd	Preda marfa
 ade455b5	Casa
 ae16389e	Parcheaza la ~o~locul de vanzare~s~
@@ -1598,43 +1598,43 @@ dc4781ce	Urmareste-l pe ~o~Freddie~s~
 f0a867bd	Pare usor
 0016658f	turtle turtle
 0017ab9e	BeckyOnBoard
-00d41434	OFF RIP
-00e2b6d1	nenorocita
+00d41434	DIN PRIMA
+00e2b6d1	tipa buna
 0106d4e3	LOLOLOL
 03257221	Da-i in masina, doamna!
-033a3a47	nooooo da-ne mai mult~BLIP_EMOJI_CRY~~BLIP_EMOJI_CRY~
+033a3a47	nuuuu da-ne maaaai muuult~BLIP_EMOJI_CRY~~BLIP_EMOJI_CRY~
 0342d6e7	shittttt~BLIP_EMOJI_CRY~
-03562df9	mi-e de ea
+03562df9	m-am saturat de ea
 0395d42d	da-i incolo lol
 03f57709	un dezastru
 045bcff5	n-o sa ajungem niciodata la destinatie~BLIP_EMOJI_SKULL~
-04b0078c	ce-i cu voi?
+04b0078c	ce-i cu voi, fraierilor?
 04b1b5aa	Cecila.Payne
 050ab014	Condu la ~o~studio~s~
 05148e01	trebuie sa faca ceva
 0530ae39	UGHHHHHHH
-0568f18a	ce ma uit?
-0577f132	poate e ametita, baieti
+0568f18a	la ce ma uit
+0577f132	POATE E AMETITA, BAIETI
 05b21bc7	CrayCrayGrant
 05ccc509	Du-te acasa
-05cdcda0	Faina chestie
+05cdcda0	faina treaba
 05d82f78	Asteptam, iubito, ce faci?
 05f7d6b1	Distruge-o~BLIP_EMOJI_FIRE~
 064231cc	hotguy2001
-0684fbd3	Hai sa dam drumul
+0684fbd3	hai sa daaaam drumul
 06a4ff9c	Serios, prea tare
-06a5d219	Serios, n-ati de gandit sa plecati nicaieri
+06a5d219	sclavilor, n-aveti de gand sa plecati nicaieri
 06a7d36d	Deci... ce?
 06e43144	beatinit247
 06e53c7f	Masina lui DWNPLY
 06f12411	evesaintunot
 0751529d	Slabut
 0798a811	JoelBear32
-07c58f0d	Faina chestie~BLIP_EMOJI_FIRE~~BLIP_EMOJI_FIRE~
+07c58f0d	faina treaba~BLIP_EMOJI_FIRE~~BLIP_EMOJI_FIRE~
 07d8fb78	Booooooo, rosie, rosie
 082d6e5d	Revopsire
-08521ae1	Dracu', e cea mai buna
-0858612a	Abia astept sa-l vad pe Ply faaaace
+08521ae1	frate, e cea mai tare
+0858612a	abia astept sa-i vad fata lui ply
 08623c83	zooooooom
 086c7b76	n-am idee de ce ti-au dat telefonul
 0885e065	OMG DA!
@@ -1680,13 +1680,13 @@ f0a867bd	Pare usor
 11715cfd	Accelereaza
 11adde47	da-o incolo
 11fc1312	n-ar trebui sa stearga putina de-aici sau cum???
-1294b7b5	Pune-le like-urile in sus!
+1294b7b5	Strangeti mai multe aprecieri!
 129ba363	Imi vine sa arunc telefonul
 1308bf51	OOOOHHHH
 13538d55	mare hater
-1366525b	mai hai
+1366525b	haaaai maaaa
 138ef317	eroii mei~BLIP_EMOJI_GRINNING~
-145fcab5	chestia asta m-a facut sa ma plesnesc
+145fcab5	m-am spart de ras la asta
 149f1c00	ply iubeste bucile~BLIP_EMOJI_PEACH~
 14aec935	ThinSkinBit
 14cac2d5	culca-l pe fraierul ala
@@ -1713,14 +1713,14 @@ f0a867bd	Pare usor
 1978daed	kalebbots
 19946d98	Schimba camera
 199591e1	sunteti niste curve jalnice, serios
-19aacbba	copilarie, hahaha
+19aacbba	copilarie lmaooo
 1a0646c0	Matt.owen02
 1ad1ebb3	RAW
-1ae0b543	ON A ROLLLLLL
+1ae0b543	PE VALLLLL
 1ae12f68	baga-i dracu'
 1b1ce5f0	Filmeaza Dimez
 1b1e48c8	suntem in priza!
-1b2723a2	nu-mi pasa deloc!
+1b2723a2	I SE RUPE!!
 1b4c23f0	si n-o sa faca nici pe dracu
 1b694735	WarrantWade
 1b6d6a6d	s-a ocupat de amandoi!
@@ -2267,26 +2267,26 @@ f0a867bd	Pare usor
 9d1e7a45	Drogat!
 9d88af81	O iau razna, serios!
 9e1b8130	Tipul asta o sa faca un atac cerebral.
-9e5caf05	AAAAA NU DRACUL!
-9ec0bd05	Iubesc rahatul asta!
-9ed63754	Iubesc!~BLIP_EMOJI_FACE_HEARTS~
+9e5caf05	AAAAA NICI O SANSA
+9ec0bd05	IUBESC LA MAXIM CAHETIA ASTA
+9ed63754	adore~BLIP_EMOJI_FACE_HEARTS~
 9f35b9f9	Super tare!
-9f639d7f	Cine e bunica asta?
+9f639d7f	a cui bunica o fi si asta
 9fa8fa3b	Trebuia sa-si vada de treaba.
-9fea13fd	O sa sun la 112 pe voi!
-9ff59683	TE ROG, FII SERIOS!
+9fea13fd	O sa chem gaborii pe capul vostru
+9ff59683	FII SERIOS, FRATE
 9ffeb169	HAAAAHAHAHAHAHA OMFG
-a032c43f	ea a zis ca nu are nici o treaba cu asta~BLIP_EMOJI_JOY~
+a032c43f	a zis ca n-are treaba cu ea~BLIP_EMOJI_JOY~
 a03cf1e2	nu o plac
 a0dba875	ma deloghez
-a1295333	Proasta ahhh
-a1914c37	bai ce rahat
-a1b5d993	ok, dracu!
+a1295333	Papanat de prost
+a1914c37	ba ce naiba
+a1b5d993	na, uite asa!
 a1b5e8b1	siltherinstello
-a1ce3572	HAI SA PLECAM
-a206c0d8	DOMINA SI CONDU ORASUL
-a23cb46c	IA-O ROX
-a27653a9	chestia asta e praf
+a1ce3572	HAI SA DAU DRUMUL
+a206c0d8	DWNPLY CONDUCE ORASUL
+a23cb46c	BAGA MA MARE ROX
+a27653a9	chestia asta e o porcarie
 a2e46172	xxxthecamperxxx
 a2eee01b	G0zzillin0
 a2f0ff42	Shake
@@ -2294,8 +2294,8 @@ a312d8cf	vincecaprio
 a38a8076	BLOOP
 a38f4216	LickLick
 a3b61a35	voi stati cu ea si nu cu mine?? serios?
-a3f1196d	FUC* DWNPLY!
-a465ff71	dracu, dati tot ce aveti
+a3f1196d	LA DRACU CU DWNPLY!
+a465ff71	frate, rupeti norma
 a47d337d	unde-i actiunea?
 a4b3a4f9	da, da!
 a4be397b	PURRRRRR
@@ -2359,14 +2359,14 @@ b105f255	Nu pot acum~BLIP_EMOJI_GRINNING~
 b13cccfc	nu o vad pe rox pe ecranul meu
 b13cf17a	trinamolina
 b1446662	in primul rand, parca e urmarita de politie
-b15f9523	FATZA DACA NU VIITORI
-b1611e7e	ma bag lol
-b169e3f6	Asta-i rahatul~BLIP_EMOJI_POOP~~BLIP_EMOJI_BOMB~
+b15f9523	FATO, MISCA-TE ODATA
+b1611e7e	lesin de ras lol
+b169e3f6	Asta-i varza~BLIP_EMOJI_POOP~~BLIP_EMOJI_BOMB~
 b1a3b770	M-ATI FACUT MOALE!!!
 b1a74206	Bagati-ma si pe mine!
 b1bb0ee6	BrixStax14
-b2a7d725	~BLIP_EMOJI_HEART_PLUS~ voi
-b2a9d47f	nu, nenorocitii ii strica chestiile!
+b2a7d725	~BLIP_EMOJI_HEART_PLUS~ fanii mei
+b2a9d47f	nu, ii fac masina praf!
 b3447609	Nu, frate
 b3638948	de ce trebuie sa ne tortureze
 b386197c	cred ca e timpul sa ma culc...
@@ -2375,90 +2375,90 @@ b572bdae	PFFFTTTTT
 b5c48274	Doamne, a fost la limita
 b5cdd0e4	Accelereaza pe Shore Drive
 b5eadbc8	uita-te la rox~BLIP_EMOJI_JOY~~BLIP_EMOJI_JOY~~BLIP_EMOJI_JOY~
-b5f59d0e	Sper sa fiti pregatiti.
-b62b9fb3	De ce se comporta asa?
-b62bbde2	Mami poate revopsi masina mea oricand, lol.
-b6347a72	Nu vedeti dimineata, serios?
+b5f59d0e	sper ca aveti arme
+b62b9fb3	ce se complace
+b62bbde2	Mami imi poate vopsi masina oricand, lol
+b6347a72	o sa va duceti pe apa sambetei
 b66d0dc7	Te rog, te implor!
-b6860df5	M-a pus rau.
-b6986c5c	Fara urat, jur!
+b6860df5	m-a dat gata
+b6986c5c	fara hate, jur
 b6e5623a	Stiu ca au unghiile murdare.
 b6efddde	Am nevoie de~BLIP_EMOJI_FACE_HEARTS~~BLIP_EMOJI_FACE_HEARTS~~BLIP_EMOJI_FACE_HEARTS~
-b73e1fe8	Strica totul.
+b73e1fe8	strica atmosfera
 b79060aa	Am nevoie de ea~BLIP_EMOJI_CRY~
 b7906e90	Fata, hai!
-b7bd7e37	Cu tine si cu bitca aia.
+b7bd7e37	cu toata tarfa aia
 b7da3f0f	Asta am venit sa vedem!
-b7f5bf0c	Ei bine, Doamne!
-b80e297d	Nu face nimic, serios.
-b83108d8	Chestia asta e nebuna.
-b8421051	Da' bai!
-b84bdde9	Nu-mi pasa.
+b7f5bf0c	AICI E DE BINE
+b80e297d	nu face nimic, pe bune
+b83108d8	nebunie totala
+b8421051	asa, frate!
+b84bdde9	nu-mi pasa deloc
 b8870286	BladeFace00
-b8b91361	hilare dramatic
+b8b91361	prea de tot
 b8c99fc2	sitonmydeck
 b8f3a107	o sa le bag un picior in fund
 b905b6da	de ce mergeti atat de incet
-b93165da	nu puteti cu PLY
+b93165da	n-aveti nicio sansa cu PLY
 b93519ef	JacksonStrapInventor
-b958a1cd	DWNPLY BOSS-UL
-b9ce1aea	a fugit
+b958a1cd	DWNPLY E SEFUL
+b9ce1aea	s-a speriat rau
 b9d28de2	illsuckit
 ba4ec465	yo
 ba7dc924	ughhhhhhh
-ba8398d8	are o problema serios
-baac70e6	oricum incerc sa ajung acolo
+ba8398d8	are o problema, pe bune
+baac70e6	oricum vreau sa ajung acolo
 bb28e65d	am nevoie sa va angajez~BLIP_EMOJI_JOY~
 bb782cb9	oh, fata.......
-bb95bd04	bate-o pe aia~BLIP_EMOJI_JOY~
+bb95bd04	bate-o in cap~BLIP_EMOJI_JOY~
 bc1b258e	GrillingGomez
 bc2daabf	de ce a-ti adus-o
-bc6fbaf5	ce se intampla pe bune
-bceb92ac	atat de tampit, frate
-bd323551	Am nevoie de intariri
-bd35df8a	Tf
-bd5b2fbf	E ninja, jur!
-bd76c5bc	Sunteti nenorociti~BLIP_EMOJI_DEVIL_RED~~BLIP_EMOJI_DEVIL_RED~~BLIP_EMOJI_DEVIL_RED~
+bc6fbaf5	ce naiba se intampla
+bceb92ac	atat de prost, frate
+bd323551	e nevoie de intariri
+bd35df8a	ce naiba
+bd5b2fbf	zici ca e ninja, jur
+bd76c5bc	sunteti niste~BLIP_EMOJI_DEVIL_RED~~BLIP_EMOJI_DEVIL_RED~~BLIP_EMOJI_DEVIL_RED~
 bdcb6dea	Sunteti periculosi
-bdd0d239	Nu mai abera~BLIP_EMOJI_JOY~~BLIP_EMOJI_JOY~
-bdf57276	Da-i din curbe!!
+bdd0d239	lasa vrajeala~BLIP_EMOJI_JOY~~BLIP_EMOJI_JOY~
+bdf57276	da din cur!!
 be7ae214	deci nu ne lasa sa vedem ce se intampla
-be9db8f7	IUBESC rahatul asta!
+be9db8f7	IUBESC NEBUNIA ASTA!
 bec64365	Stai un pic, e cam puternica
-beea4d80	Isi strica treaba!
-bf00d0ca	Proaste
-bf1bbe4f	Ce dracu?!
-bf59b20f	fraaaaate, scoate-o de aici
+beea4d80	ii fac masina praf!
+bf00d0ca	pitipoance
+bf1bbe4f	ce naiba
+bf59b20f	fraate, ia-o de aici
 bf8a1841	A disparut
 bf8b91c0	L0Zi0
 bff433c0	FYNESHIT~BLIP_EMOJI_FIRE~
-c0026dab	O sa planga, jur
+c0026dab	o sa planga, jur
 c02d6dfd	Pariu ca nu are asigurare
-c041353a	Trebuie sa plece, sunt serios.
-c06f5f16	Sunteti nebuni din cale afara
+c041353a	trebuie sa plece, pe bune
+c06f5f16	sunteti dusi rau
 c07f18ef	NicerBuddy
-c0867ab0	PUNCT PUNCT PUNCT
-c0bb4ff6	E plictisitoare, serios
-c0cd7516	Lasa-l sa curga! Si noi o sa-l lasam sa curga.
-c1142a20	Inregistreaza chestia asta!
+c0867ab0	CLAR, ASA E
+c0bb4ff6	e obleata rau, pe bune
+c0cd7516	Da drumul la foc! Si noi o sa dam foc la tot.
+c1142a20	salveaza faza asta!
 c15325ab	greg.hines593743
-c19b482f	E tare, foarte tare, serios
-c1d945c8	Ce-o sa faca, ma?
+c19b482f	e blana rau, pe bune
+c1d945c8	ce dracu' are de gand sa faca
 c1f3136a	Esti varza???
-c2295fe4	Esti paf?
-c232fce1	OMG!
+c2295fe4	oh, la naiba!
+c232fce1	ASA DA!
 c2d61e12	FRATE
 c3078731	O sa dam o tura prin cartier cu asta!
 c32add33	Oooh, urmeaza ceva grav
 c338fe28	Fata, iesi si prinde-l
 c36ca2d9	zzzzzzz
-c387829c	suntem aici la maxim~BLIP_EMOJI_FACE_HEARTS~
-c3c978fe	HAAAA!!! stai~BLIP_EMOJI_SKULL~
-c3f22a65	Bine, hai sa terminam cu rahatul asta
-c417a918	deci chiar nu vrei sa pulverizezi?
+c387829c	o ardem aiurea rau~BLIP_EMOJI_FACE_HEARTS~
+c3c978fe	HAAAA!!! staiiiii~BLIP_EMOJI_SKULL~
+c3f22a65	gata, hai sa terminam cu porcaria asta
+c417a918	deci chiar n-o dai cu spray?
 c4409c66	IUBESC RAHATUL ASTA!
-c46bbf78	ASTEPTTTTTT
-c47e9706	Acestea sunt naive
+c46bbf78	STAIISSSSSTAI
+c47e9706	Fetele astea sunt praf
 c49734be	IN ACTIUNE
 c4b50124	si vor doar sa arate bine
 c4b68ae6	ok okyyyyy
@@ -3407,7 +3407,7 @@ fafbebbc	Confirma
 3522579e	Duba lui Karim a fost distrusa.
 66e2fae1	Asteapta ca ~o~Karim~s~ sa intre in duba
 79d8f9a7	Garaj
-7cf6578b	Alunecare
+7cf6578b	Alee
 87f6f42c	Paraseste camera de planificare
 885f138e	Urca in ~o~duba~s~
 9182a474	Cere ajutor
@@ -3425,7 +3425,7 @@ df425a68	Lucia a murit.
 269572d9	Benicio "BB" Banda
 29895487	Urca in ~o~masina~s~ lui Yago
 2ec90900	Asociat Guardia Brothers
-3da3b82c	Yago nu se va mai plictisi cu tine daca il abandonezi.
+3da3b82c	Yago nu va mai iesi cu tine daca il abandonezi.
 40417382	Emilio Rayos
 489669f4	Santiago Lamora
 5391f7a1	Apasa ~INPUT_VEH_QUICK_ABILITY_TAP~ pentru a activa nitro ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
@@ -3434,21 +3434,21 @@ df425a68	Lucia a murit.
 97c28ea9	Nitro-ul tau ~BLIP_STYLE_VEHICLE_STAT_BST_IDL~ trebuie sa se reincarci. Apasa ~INPUT_REVEAL_HUD~ pentru a vedea nivelul de nitro.
 9870419a	Manuel
 a4ab0dd0	Aplica modul ~o~boost de nitro~s~
-bab3213c	Nu poti schimba inainte de cursa
+bab3213c	Nu poti schimba hainele inainte de cursa
 c25f049d	Carter Abbott
 d069af81	Marta "Bebé" Ruiz
-dd483064	Aplica un strat de baza ~o~vopsea~s~
+dd483064	Aplica un ~o~strat de vopsea~s~ de baza
 deb8e590	Iesi din atelier
-e743c78e	Cursezi pe pistari speriati.
+e743c78e	Racerii s-au speriat.
 e7ead5bb	Condu pana la ~o~atelierul de tuning~s~
 eb7bec50	Urmareste-l pe ~o~Yago~s~.
 f61e1bf5	Tine apasat ~INPUT_VEH_QUICK_ABILITY_TAP~ pentru a activa nitro ~BLIP_STYLE_VEHICLE_STAT_BST_ON~
 00a593da	A 12-a
 03e59e0c	~BLIP_PICKER_LUCIA~ A marcat un Double Bogey.
-0562fa1d	Fa lovitura
+0562fa1d	Fa-ti mutarea
 0d2ceca4	Par ~1~.
 0d4e4daa	A 16-a
-0d6d3b10	Total lovituri.
+0d6d3b10	Total lovituri
 108397ef	~BLIP_PICKER_LUCIA~ A marcat un Birdie.
 1255a41e	Double Bogey.
 1434ee1d	Termina un meci de mini golf ca sa castigi premiul pentru ~b~King Gator Adventure~b~.
@@ -3456,26 +3456,26 @@ f61e1bf5	Tine apasat ~INPUT_VEH_QUICK_ABILITY_TAP~ pentru a activa nitro ~BLIP_S
 1e229858	~1~ lovituri.
 1eb8acb2	Nu mai ai lovituri.
 21241135	Asteapta-o pe ~c~Lucia~s~.
-25041e46	Intoarce clubul.
-26f22c56	A 3-a.
+25041e46	Intoarce-te la club
+26f22c56	Locul 3
 280325c1	~BLIP_PICKER_JASON~ In afara terenului (+1 lovitura).
-2b263601	Gaura
-33e85eb8	~BLIP_PICKER_JASON~ A marcat un Birdie
+2b263601	Groapa
+33e85eb8	~BLIP_PICKER_JASON~ A facut un Birdie
 35b0a54f	Tine apasat ~INPUT_AIM|PromptId=CTX_AIM,Gutter~ pentru a apuca crosa
 35fb1341	A 13-a
 39ef80c8	Traseu complet (~1$~)
-3c1b4697	Lovitura proasta
+3c1b4697	Lovitura gresita
 3e690a70	Bogey
-40ef9fb2	Primele noua (~1$~)
-4253e843	~BLIP_PICKER_LUCIA~ A marcat un Bogey
-4296822a	~BLIP_PICKER_LUCIA~ A marcat un Quadruple Bogey
-44992dd2	Complet
+40ef9fb2	Primele noua gauri (~1$~)
+4253e843	~BLIP_PICKER_LUCIA~ A facut un Bogey
+4296822a	~BLIP_PICKER_LUCIA~ A facut un Dublu Bogey
+44992dd2	Terminat
 4560607b	~BLIP_PICKER_LUCIA~ In afara terenului (+1 lovitura)
 45e7ef8d	A 10-a
-4850a6e5	~BLIP_PICKER_JASON~ A marcat un Double Bogey
+4850a6e5	~BLIP_PICKER_JASON~ A facut un Dublu Bogey
 4b226cda	Nu iti permiti sa joci mini golf.
 4b245488	A 17-a
-4cd67229	~BLIP_PICKER_JASON~ A marcat un Eagle
+4cd67229	~BLIP_PICKER_JASON~ A facut un Eagle
 4cfa85c1	Triple Bogey
 4d000bfb	Foloseste ~INPUT_MOVE_UP_ONLY~ pentru a lovi mingea
 4f91e596	Asteapta-l pe ~c~Jason~s~
@@ -3544,10 +3544,10 @@ f1dc2209	Tine apasat ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~ pentru a balansa c
 f2ca9119	Ai castigat
 f6a56a49	~BLIP_PICKER_JASON~ a marcat un bogey cvadruplu.
 f9aae8c9	Elibereaza ~INPUT_ATTACK|PromptId=CTX_SWING,Gutter~ pentru a lovi mingea
-fb510ec8	Schimba tura
+fb510ec8	Schimba randul
 686bbd0e	Jefuieste seiful
 07c8049c	Te-ai intors la penthouse.
-3027287d	Ai facut o agitatie.
+3027287d	Ai provocat un scandal.
 3fdd93de	Urmareste-o pe ~o~Lucia~s~
 45d95750	Dardan si-a dat seama ca ai furat cipul.
 4b574e8c	Ofera sau refuza ajutorul lui ~o~Mattia~s~
@@ -3556,7 +3556,7 @@ fb510ec8	Schimba tura
 500135e0	Intoarce-te la ~o~Mattia~s~
 5ba8ff3c	Fura ~o~cheia electronica~s~
 67d42f07	Intoarce-te si regrupeaza-te cu ~o~Mattia~s~
-75c79565	Nu puteai pleca din penthouse.
+75c79565	Nu ai putut parasi penthouse-ul.
 7907b5da	Mattia nu a ajuns la spital la timp.
 7c639b80	L-ai abandonat pe Mattia.
 85ad08b5	Urca-te intr-o masina
@@ -3568,49 +3568,49 @@ aeebfbe1	Suna
 b8fdcf89	Du-l pe ~o~Mattia~s~ la spital
 c12bc8f9	Mattia a murit.
 c33e9bd7	Foloseste un ~o~elevator~s~ ca sa gasesti un vehicul.
-d87dbb11	Cheie Fob
+d87dbb11	Telecomanda
 e2775e48	Kat a fost ranita.
 eaba8d4c	Urca-te in elicopter
 ee9215b9	Iesi cu masina din penthouse
-f043c616	Spune-i lui ~o~Mattia~s~ ca ai gresit cu fobie cheie
+f043c616	Spune-i lui ~o~Mattia~s~ ca nu ai reusit sa furi telecomanda
 fe0b651f	L-ai enervat pe Dardan.
-11d99259	Curse spre ~o~linia de sosire~s~.
+11d99259	Condu spre ~o~linia de sosire~s~
 41a9f710	Intoarce-te la ~o~cursa~s~.
-912c10f3	Termina tura in ~1~ sau mai bine
-a0da4ca4	Da batai intr-un membru din ~f~echipa lui Billy~s~.
+912c10f3	Termina tura in ~1~ sau mai repede
+a0da4ca4	Bate un membru din ~f~echipa lui Billy~s~
 a82ff1a2	Termina inainte sa se termine timpul
-4a9ebc7d	Cumpara o arma sau iti recuperezi a ta.
+4a9ebc7d	Cumpara o arma sau recupereaz-o pe a ta
 042f33a7	Ai deblocat un nou kit de arme la Griffin Shooting Range ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
 09ec97d2	Ai deblocat o noua infasurare pentru arma la Griffin Shooting Range ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
 25e7fa53	Ai deblocat un nou design de tatuaj disponibil la orice salon ~BLIP_STYLE_STORE_TATTOO~
 55a558ae	Ai deblocat o noua infasurare pentru arma la Rodgers Ranch ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
 8a338309	Ai primit o imbunatatire permanenta a concentrarii tale ~BLIP_STYLE_PSI_SPECIAL_ABILITY~
-93864fb5	Ai deblocat o arma noua disponibila la selectate Ammu-Nations ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
+93864fb5	Ai deblocat o arma noua disponibila la anumite magazine Ammu-Nation ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
 c30b2f14	Ai deblocat un nou kit de arme la Rodgers Ranch ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
 ca8021c1	Ai deblocat un nou material care poate fi cumparat sau aplicat la magazinul din zona de tragere ~BLIP_STYLE_ACTIVITY_GUN_RANGE~
 18a3896e	Fotografii recuperate
 d2d1817b	Dolores?
 06e95d9e	Fa o poza
-1103140e	Domoleste ~e~gardienii~s~
+1103140e	Imobilizeaza ~e~gardul~s~
 1f144d1e	Ai ranit unul dintre animale.
 2a79e376	Ia cusca cu ~o~cimpanzei~s~
-2aa9b90a	Furcatorului i s-a terminat combustibilul.
-36c400f6	Urca-te in ~o~stivuitoare~s~
+2aa9b90a	Stivuitorul a ramas fara combustibil.
+36c400f6	Urca-te in ~o~stivuitor~s~
 427792d2	Intoarce-te in ~o~barca~s~
 44181c00	Cusca nu a putut fi ridicata.
-47d0d779	Furcatorului i s-a facut praf.
-57382f28	Domoleste ~o~gardienii~s~
+47d0d779	Stivuitorul a fost distrus.
+57382f28	Imobilizeaza ~o~gardul~s~
 64ccae8e	Noah
-719bd81c	Fotografieaza ~o~mascatii~s~
+719bd81c	Fotografiaza ~o~maimutele~s~
 7bf9732a	Stivuitor
-7f29bff1	Urmareste ~o~Noah~s~
+7f29bff1	Urmareste-l pe ~o~Noah~s~
 815d7145	Cimpanzeu in cusca
 8600ee21	Cimpanzeul a murit.
 9239a975	Ingrijitor
 9e9563c9	Noah nu va mai lucra cu tine daca abandonezi misiunea.
 a45b5e01	Fotografieaza ~o~cimpanzeii~s~
 bf7e390a	Jeremy a murit.
-ccb519ad	Protejeaza ~o~Noah~s~
+ccb519ad	Protejeaza-l pe ~o~Noah~s~
 cfeb3b67	Paznic
 d63c6cff	Noah a murit.
 d9e553ab	Apropie-te de ~o~cusca~s~
@@ -3619,18 +3619,18 @@ f16af672	Intoarce-te la ~o~Noah~s~
 0b3b7672	Asteapta-l pe ~o~Jason~s~
 1480a31c	Ai alertat politia.
 1eb36146	Motelul e inchis.
-23b6bee7	Da-o intalnire cu ~o~Jason~s~ la motel.
+23b6bee7	Intalneste-te cu ~o~Jason~s~ la motel
 2dd0a744	Asteapta-o pe ~o~Lucia~s~.
-3e2a65fb	L-ai alertat pe Raina.
-403377e0	Da-o intalnire cu ~o~Lucia~s~ la motel.
+3e2a65fb	Ai alertat-o pe Raina.
+403377e0	Intalneste-te cu ~o~Lucia~s~ la motel
 46e74539	Fa o poza
-5005d598	Nu ai reusit sa iei fotografiile.
+5005d598	Nu ai obtinut fotografiile.
 5246b05c	Iesi din vehicul.
 5eb2f3d9	Vorbeste cu ~o~Nate~s~.
 6291cce1	Fa o poza lui ~o~Raina~s~
 694f54b6	Alege un ~o~punct de observatie~s~
 7a9a6acf	Continua sa faci fotografii sau pleaca
-7d6f6315	Parcheaza in ~o~alei~s~.
+7d6f6315	Parcheaza pe ~o~alee~s~
 871f43ce	Nu ai primit o invitatie la jaf.
 9a11e633	Apropie-te de ~o~Motelul Velvet Palm~s~.
 c7351a3d	Pleaca
@@ -3644,13 +3644,13 @@ eec45621	Regrupeaza-te cu ~o~Lucia~s~.
 bd5afb2b	Date financiare ridicate
 c3072475	Electronice
 74e50d49	Lupta
-c6bda26c	Mituieste (~1$~/)
+c6bda26c	Mita (~1$~)
 7da2bbe1	Deschide portbagajul
 123c12f6	Client
 4a925f5e	Paraseste zona
 4dc7dc7d	Fii atent la Felipe
 60b7fa92	Cauta-l pe Felipe
-7d495244	Purtuieste-l pe ~o~Felipe~s~
+7d495244	Urmareste-l pe ~o~Felipe~s~
 8198ecdf	Barman
 89cf0b04	Scapa-l
 8be73aca	Ucide-l sau lasa-l in viata pe ~o~Felipe~s~
@@ -3661,7 +3661,7 @@ c758e58a	Rezolva problema cu ~o~Felipe~s~
 df3a5dcb	Intoarce-te la ~o~Taverna lui Jacob~s~
 e4d3e506	Cauta-l pe ~o~Felipe~s~
 e573df69	Felipe?
-452d3b00	Agent de vanzari
+452d3b00	Casier
 2ff34727	Ofera bani (~1$~)
 36d6208b	Fii amabil
 da2f89e6	Jefuieste seiful
@@ -4116,7 +4116,7 @@ fe3483e7	MENIU PRINCIPAL
 53a8e4f6	Lovitura extra
 60449db7	Medalie de argint
 662b392f	Linia de start
-665c4030	Ridica ~o~weapon~s~
+665c4030	Ia ~o~arma~s~
 6bde77a0	Ajunge la ~o~finish~s~
 6f826d2e	Ia ~o~arma de vanatoare~s~
 78bf01b4	Du-te la ~o~rifle~s~
@@ -4219,7 +4219,7 @@ d7e9f764	Intra in ~o~camera de supraveghere~s~
 d986efd1	Dansatoare
 ddadb4f1	Vorbeste
 e539a973	Big Mike
-e6a29030	Ia un ~o~penis~s~
+e6a29030	Ia un ~o~dick~s~
 eb44cb74	Indiciu
 eb7e9484	Scapa cu ~o~barca de viteza~s~ a lui Dante
 f01fb2d5	Mareste
@@ -5238,7 +5238,7 @@ d9d4916b	~BLIP_PICKER_JASON~ Meditate
 63ba4324	Cauta in seiful dupa lant
 ce09c295	Cauta in magazinele de bijuterii din ~COLOR_MISSION_SIDE~zona~s~
 e25e7731	Mergi la urmatorul magazin de bijuterii
-05395963	Mai ia un ~o~bere~s~
+05395963	Mai ia o ~o~bere~s~
 0918a3af	Mai ia o ~o~bere~s~
 15cb09b0	TV
 3a9cb14e	Muta ~o~canapea~s~
@@ -5438,15 +5438,15 @@ f2152536	Refuza
 1bbb208b	Ascunde-te de Garda de Coasta
 1fbeeb4a	Curata nava de marfa
 211ebbc5	Gaseste ~o~marfa~s~
-250b1ff3	Detoneaza.
+250b1ff3	Detoneaza
 27b524aa	Apara-te.
 2e7580cd	Detoneaza explozibilii.
 3308e2f7	Urmareste ~o~Rocco~s~
 3f660560	Obiectiv
 5661fd09	Garda de Coasta a fost alertata.
 5ac99eeb	Lauda
-73cf8c98	Pune explozibili pe ~o~pilon~s~
-73dfe844	Planteaza.
+73cf8c98	Pune explozibili pe ~o~piloni~s~
+73dfe844	Plaseaza
 7d5ffc60	Foloseste ~INPUTGROUP_MOVE~ ca sa aliniezi incarcatura.~n~Apasa ~INPUT_ATTACK~ ca sa o plasezi dupa aliniere.
 7d80888e	Mergi la ~o~pod~s~
 7eccc4fb	Urca-te in ~o~elicopter~s~
@@ -5820,15 +5820,15 @@ f60542f4	Gaseste-o pe Mia
 4881f3d8	Tine apasat ~INPUT_SCRIPT_LT~ si ~INPUT_SCRIPT_RT~ ca sa tii siguranta la loc.
 4af4784d	Ai abandonat jaful.
 4fe5fc5f	Raul
-50b6e6c2	Fura ~o~marfa Brigazii~s~
+50b6e6c2	Fura vehiculul ~o~Brigade~s~
 50bda939	Detoneaza
 52a6f3d9	Fura un vehicul
-52a83385	Scoate-i la knock-out pe ~o~paznici~s~
+52a83385	Neutralizeaza ~o~paznicii~s~
 53c1b8fd	Foloseste ~INPUTGROUP_MOVE~ ca sa te deplasezi.
 54c1aba4	Tine usor apasat ~INPUT_SCRIPT_RT~ si mentine-te in limitele indicate pentru foraj.
-56243030	Mergi la ~o~balcoane~s~
+56243030	Mergi la ~o~balcon~s~
 596213b4	Condu spre ~o~turnurile de telefonie~s~
-59e9dc03	Brigada nu a putut fi condusa.
+59e9dc03	Vehiculul Brigade a fost distrus.
 5a652753	Lex
 5c194f82	Ajutor
 5dd7430d	~o~Parcheaza~s~ vehiculul
@@ -5836,12 +5836,12 @@ f60542f4	Gaseste-o pe Mia
 5e7cecc3	Elicopterul politiei
 5edd298a	Andrea a murit.
 5f4b01a7	Managerul bancii a fost ucis inainte de a acorda acces la seif.
-61a6b49e	Praduieste ~o~seiful~s~
+61a6b49e	Jefuieste ~o~seiful~s~
 63afc132	Ostatic
 6670e11f	Intoarce-te in ~o~camera seifului~s~
 688faa18	Ajunge din urma ~o~autobuzul~s~
 6b7f53d4	Lucia a murit.
-6c0ab8af	Scapa de echipa SWAT
+6c0ab8af	Elimina echipa SWAT
 6e71a35c	Ai abandonat-o pe Nicole.
 706e3f89	Andrea
 724db63a	Acopera ~o~zona~s~ in fum
@@ -5849,16 +5849,16 @@ f60542f4	Gaseste-o pe Mia
 72ba8742	Evadeaza in ~o~tunel~s~
 739f4c98	Elimina ~e~paznicul~s~ de securitate
 756b7772	Urca-te in ~o~masina~s~
-7593e133	Paraseste ~o~seiful~s~
-76218dcf	Petrece
+7593e133	Iesi din ~o~seif~s~
+76218dcf	Iesi in oras
 791c9b21	Regrupeaza-te cu ~o~Raul~s~
 792839f3	Ia
-7bdaf4b9	Gestioneaza multimea
-7f9d1ba2	Du marfa la ~o~camionul blindat~s~
-7fbb6ae7	Intimideaza ~o~paznicul~s~
+7bdaf4b9	Tine multimea sub control
+7f9d1ba2	Du prada la ~o~camionul blindat~s~
+7fbb6ae7	Intimideaza ~o~paznicii~s~
 7fbbcbba	Cauta in ~o~camionul SWAT~s~
 7ff23062	Asteapta-i pe ~o~camarazi~s~
-81d574e6	Ramai inauntru in banca
+81d574e6	Ramai in interiorul bancii
 8277f9fb	Autobuzul a fost distrus.
 8296060c	Nu atinge nicio suprafata ca sa nu declansezi alarma.
 83368b00	Schimba pe Jason
@@ -5966,9 +5966,9 @@ e00b991d	Randy
 eb263d68	Millport
 f573008e	Masina s-a blocat.
 109c167f	Parcheaza la ~o~apartament~s~
-18be5095	Barman
+18be5095	Bouncer
 2b98dd09	Urmareste-l pe ~o~Dre'Quan~s~
-3cd3957d	Jack of Hearts a fost perturbat.
+3cd3957d	Activitatea din Jack of Hearts a fost intrerupta.
 4792fcbf	Dansatoare
 6f687946	Intoarce-te la ~o~Jack of Hearts~s~
 70a7c54f	Mergi la o dansatoare si foloseste ~INPUT_COVER~ ca sa arunci cu bani.
@@ -5977,7 +5977,7 @@ f573008e	Masina s-a blocat.
 a0897d99	Mergi in spatele ~o~Jack of Hearts~s~
 a30c63ac	Mergi la ~o~Jack of Hearts~s~
 a5401c1e	Ia banii
-e53dd0d5	Alatura-te Luiciei in club
+e53dd0d5	Mergi cu Lucia in club
 e5fee209	Refuza banii
 ecd30283	Kodak
 edcfee52	Intoarce-te la ~o~Dre'Quan~s~ cand esti gata.
@@ -6010,9 +6010,9 @@ ffeb9e65	Ai parasit Vice City.
 66871247	Furnizor
 6881cab8	Pachetele trebuie livrate imediat, pana la ~b~~1~~b~.
 6a2dc365	Zboara deasupra punctelor de livrare ~BLIP_STYLE_OBJECTIVE~ si apasa ~INPUT_VEH_DROP_PROJECTILE~ ca sa livrezi pachetele
-6a5756bb	Aduna pungile de cocaina ~o~bag~s~.
+6a5756bb	Colecteaza ~o~pungile~s~ cu cocaina
 70132806	3:00 PM
-74260adb	Livraza pachetele la ~o~cumparatori~s~
+74260adb	Livreaza pachetele ~o~cumparatorilor~s~
 752d3582	11:00 PM
 7a316e17	Pachetele trebuie livrate curand, pana la ~b~~1~~b~.
 7c73c0af	7:00 PM
@@ -6082,20 +6082,20 @@ cdcc497d	Selecteaza vehiculul
 cebfabec	Vehicul
 d9117055	Detinut
 dc127c83	Plata maxima
-e53b0074	Timp de asteptare
+e53b0074	Ture
 e630715f	Ca sa-ti folosesti propria masina, trebuie sa aiba un rating de ~1~ - ~2~ ~3b~
 fc5c75dd	Ca sa-ti folosesti propria masina, trebuie sa fie ~1~ si sa aiba un rating de ~2~ - ~3~ ~4b~
 04bc470f	EJ
 05ce030f	Tine apasat ~INPUT_VEH_PLANE_ATTACK~ ca sa pulverizezi culturile lui Kyle
-07b76ebc	Pulverizator de culturi
+07b76ebc	Avion de imprastiat pesticide
 183ea7f0	Tine apasat ~INPUT_VEH_PLANE_YAW_LEFT~ sau ~INPUT_VEH_PLANE_YAW_RIGHT~ ca sa controlezi carma
-1c3b0596	Pulverizeaza peste ~o~Kyle~s~
-2f60da4c	Iesi din pulverizatorul de culturi
+1c3b0596	Imprastie pesticide peste ~o~Kyle~s~
+2f60da4c	Iesi din avionul de pesticide
 33cf4159	Va zbura
-34009e2a	Urca-te in ~o~pulverizatorul de culturi~s~
+34009e2a	Urca-te in ~o~avionul de pesticide~s~
 3af05aa6	Vorbeste cu ~o~Kyle~s~
 69774a64	Tine apasat ~INPUT_VEH_PLANE_THROTTLE_UP~ ca sa accelerezi
-c79145b8	Aterizeaza pulverizatorul de culturi pe ~o~pista~s~
+c79145b8	Aterizeaza cu avionul de pesticide pe ~o~pista~s~
 dc30673a	Kyle a fost atacat.
 e73b23d2	Pulverizatorul de culturi a fost distrus.
 eeb57bb4	Kyle
@@ -6105,7 +6105,7 @@ eeb57bb4	Kyle
 395b13c0	CL4WSN0TP4WS
 48af6857	ADMIN
 664e6dd2	CLEAVES
-fcd7bd56	PASSWORD
+fcd7bd56	PAROLA
 0a79edff	Locatie necunoscuta
 753317a8	Locatie actualizata ~INPUT_MAP~
 c67c5165	Locatie adaugata pe harta ~INPUT_VEH_HANDBRAKE~
@@ -6134,8 +6134,8 @@ e0443c5c	Sultan
 e3a75933	Acest vehicul nu este acceptat la atelierul auto al lui Moses.
 f030827c	Moses nu cumpara vehicule cu ~b~trackere ~BLIP_STYLE_VEHICLE_STAT_TRK_INT~~BLIP_STYLE_VEHICLE_STAT_TRK_ADV~~b~ Foloseste WAiNK ~BLIP_APP_AI_ASSISTANT~ ca sa verifici specificatiile vehiculului.
 fc4f0a82	Moses si-a atins bugetul maxim pentru azi.
-028aa80a	Evadeaza Key Lento
-0944a1f7	Ia marfa lui Jason din ~o~stash~s~
+028aa80a	Evadeaza din Key Lento
+0944a1f7	Ia marfa lui Jason din ~o~ascunzatoare~s~
 1a374aa3	Evadeaza din zona
 2888c6ae	Mergi la ~o~Andy~s~
 371f6132	Ai abandonat casa lui Jason.
@@ -6143,10 +6143,10 @@ fc4f0a82	Moses si-a atins bugetul maxim pentru azi.
 5617dae9	Foto
 569e4a6d	Arunca o privire
 6dff2370	Andy
-879d203f	Scapa de ~e~politicieni~s~
+879d203f	Scapa de ~e~politie~s~
 937c4b24	Andy a murit.
 9a0e0f84	Intoarce-te ~o~acasa~s~
-a5f8e658	Membru al ghengii
+a5f8e658	Membru de banda
 a685a0c8	Ascunzatoare
 a98bfa87	Ridica-te
 bce7816b	Evadeaza din casa
@@ -6160,14 +6160,14 @@ fc73c36b	Street Trash 3: DeZombifier
 50bdeece	Respira
 58a6e4af	Elibereaza ~INPUT_SCRIPT_LT~ si ~INPUT_SCRIPT_RT~ ca sa expiri
 5a0662f3	Apasa ~INPUT_SCRIPT_RT~ sau ~INPUT_SCRIPT_LT~ ca sa alungi gandul.
-648413e2	Concentreaza-te
+648413e2	Centru
 9b1ff81c	Foloseste ~INPUTGROUP_MOVE~ si ~INPUTGROUP_LOOK~ ca sa-ti concentrezi atentia.
 a96d3af5	Apasa ~INPUT_SCRIPT_RT~ sau ~INPUT_SCRIPT_LT~ ca sa inspiri adanc.
 c25649d4	Foloseste ~INPUT_SCRIPT_LT~ si ~INPUT_SCRIPT_RT~ ca sa alungi gandul
 0f650d65	Intoarce-te la ~o~Moses~s~.
 11d94ec4	Nu poti sa-l vizitezi pe Moses cu o masina furata in apropiere.
 16ec0679	Lasa masina pe la ~o~spate~s~.
-2cf39a25	Paza Current.
+2cf39a25	Pastreaza curentul
 3532eeaa	Tine apasat ~INPUT_INTERACT_LOCKON_STUDY_BINOCULARS|UrgentPulse~ pe ultimul ~o~vehicul~s~ ca sa il scanezi
 35adf230	Moses ~1b~ cumpara masini neurmarite pe care le cauta. Iti poate inregistra si o noua masina personala, contra cost.
 3cc013fe	Nu poti sa-l vizitezi pe Moses in timp ce esti in lupta.
@@ -6203,15 +6203,15 @@ de985246	Paraseste atelierul lui Moses
 e789fe1d	Scoate cadavrul din portbagaj ca sa intri in atelierul lui Moses.
 eb648fea	Foloseste noua aplicatie ~b~Scooter Bros~b~ ~BLIP_APP_VEHICLE_MANAGEMENT~ de pe telefon ca sa-ti gestionezi vehiculele.
 f41bc8cc	Moses e interesat de vehiculul asta ~1b~ Livreaza-l in stare impecabila ca sa iei pretul maxim.
-fb23b202	Vehiculele ~b~blocate~b~ ~BLIP_STYLE_VEH_STAT_KEY_OFF~ vor trebui puse in functiune cu forta. Orice cu ~b~alarma ~BLIP_STYLE_VEHICLE_STAT_ALM_ON~~b~ va atrage atentia.
+fb23b202	Vehiculele ~b~incuiate~b~ ~BLIP_STYLE_VEH_STAT_KEY_OFF~ vor trebui pornite prin scurtcircuitare. Orice vehicul cu ~b~alarma ~BLIP_STYLE_VEHICLE_STAT_ALM_ON~~b~ va atrage atentia.
 04167de1	Billy a murit.
 046049d3	Motocicleta lui EJ a fost distrusa.
 17470db9	Asteapta cu ~o~Billy~s~
-25e7688a	Pune o bomba pe ~o~usiile din spate~s~
+25e7688a	Pune o bomba pe ~o~usile din spate~s~
 266edb2a	Urca pe ~o~dirt bike~s~
 286af12b	Ricky a murit.
 2aab8893	Politia a dejucat jaful.
-329b7b56	Asteapta cu ~o~Billy~s~
+329b7b56	Asteapta-l pe ~o~Billy~s~
 32c55215	Camioneta lui Billy a fost distrusa.
 3cf749d5	Regrupeaza-te cu ~o~Billy~s~
 3f37f6db	Billy nu va mai lucra cu tine daca abandonezi misiunea.
@@ -6224,7 +6224,7 @@ fb23b202	Vehiculele ~b~blocate~b~ ~BLIP_STYLE_VEH_STAT_KEY_OFF~ vor trebui puse 
 5fbd3881	Motocicleta lui Brittney a fost distrusa.
 6a20208b	Ocupa-te de ~o~paznicul~s~
 82ff1d82	EJ a murit.
-9a331442	Detoneaza ~o~bombele~s~
+9a331442	Detoneaza ~o~bomba~s~
 9c2da043	Mergi la ~o~locul accidentului~s~
 9dfef576	Brittney a murit.
 ab02cdb8	Motocicleta a fost distrusa.
@@ -6238,14 +6238,14 @@ e8141f22	Motocicleta lui Billy a fost distrusa.
 0413ad32	Introducere: Johannes Zuch ca 'Celalalt Barbat'
 04652b17	O Productie Johannes Zuch
 04cf4925	Dezvoltat folosind ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_ETA~
-0780b15e	Design original de puzzle de catre
-083f190f	Sezoanele~n~~n~Pregateste-te de actiune, ti se potriveste!~n~Noroc la frunze.~n~~n~Elementele~n~HAHAHA. Umor negru, dar cate?~n~~n~Cardinall~n~caramizile tuturor lucrurilor~n~~n~Cum a fost intalnirea?~n~ai dat un homerun?~n~~n~Poti sa ma simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Coroana~b~ finala a Cailor.
-09ae2268	Inainte au pornit cei sapte cu ~b~Splendoare~b~~n~Fiecare purtand semnul sau.~n~~n~A venit intai cel care stapanea valurile, palid, tacut, mereu vegheator, ceara si scadere.~n~~n~Apoi a venit cel care traieste cand mananca, dar moare cand bea, aruncand scrum rosu.~n~~n~Al treilea a curs, provocand reflectie, cu o voce ca zgomotul alb.~n~~n~Al patrulea a radacinat adanc, dar ajungea spre cer. Imbracat in verde, dar uneori gol.~n~~n~Al cincilea straluceste, fara a se ingalbeni niciodata, Covorat de multi, de la pirati la regi. Urmand, sursa tuturor vietii, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai luminos dintre toti, facand o calatorie din Est in Vest in fiecare zi.~n~~n~Si apoi cei sapte vin din nou~n~si din nou~n~si din nou~n~si din nou
+0780b15e	Design original puzzle de
+083f190f	Anotimpurile~n~~n~Toata lumea pe punte, ti se potriveste!~n~Noroc la frunzele alea.~n~~n~Elementele~n~HAHAHA. Umor negru, dar cate?~n~~n~Punctele Cardinale~n~bazele tuturor lucrurilor~n~~n~Cum a fost intalnirea?~n~ai dat lovitura?~n~~n~Ma simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Coroana~b~ finala a Cailor.
+09ae2268	Inainte au marsaluit cei sapte cu ~b~Splendoare~b~~n~Fiecare purtand propriul semn.~n~~n~Primul a venit cel ce stapaneste fluxul, palid, tacut, mereu la panda, creste si descreste.~n~~n~Apoi a venit cel ce traieste cand mananca, dar moare cand bea, lasand jar in urma sa rosie.~n~~n~Al treilea a curs, oglindind totul, cu o voce ca un zgomot alb.~n~~n~Al patrulea a prins radacini adanci, dar tinde spre cer. Invesmantat in verde, dar uneori gol.~n~~n~Al cincilea sclipitor, niciodata patat, Ravnit de multi, de la pirati la regi. Urmeaza sursa vietii, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai tare dintre toti, calatorind de la Est la Vest in fiecare zi.~n~~n~Si apoi cei sapte vin iar~n~si iar~n~si iar~n~si iar
 09c04f99	Miau, miau, muze.~n~~n~Calliope si gasca.~n~Asculta-mi chemarea.~n~~n~Ordinul Doctorilor.~n~Sunt autoreferential, indestructibil, etern.~n~Acest pustnic priveste la stanga.~n~Cine a sculptat drumurile pe care le parcurgi?~n~Cine a stabilit regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa adanc si insula asta geme.~n~Sapa pana ajungi la ~b~Regatul~b~ ei.
 0a0537e5	"Adagio-ul lui Renal, Op.4 in G Minor"
 0a77a44e	Cartografie Psihologica de
 0ab44914	Nota 11
-0c2469de	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea a doi.~n~~n~Un scaun se darama cu doi.~n~O impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea frig. Tocmai bine. Lemn. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOR. PLIN. SCADEATOR.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Victorie~b~ tese panza,~n~si panza isi aminteste
+0c2469de	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea lui doi.~n~~n~Scaunul se rastoarna in doi.~n~O impletitura se formeaza in trei.~n~~n~Doi ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in grupuri de trei.~n~~n~Prea cald. Prea rece. Exact cum trebuie. Paie. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACTUL IV – SCENA 1~n~CRESCAND. PLINA. DESCRESCAND.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Victoria~b~ tese panza,~n~iar panza tine minte
 0d0eeb12	Anuleaza interactiunea~n~~INPUT_CONTEXT_B~
 0ee2dfb2	Se zice ca orice moneda are doua fete si orice poveste are doua parti. Lumea asta e cladita pe asemenea gemeni infernali. Ca tine si celalalt tu...~n~~n~Anticii stiau. Modernii au uitat. Cei cu ~b~Victorie~b~ stiu; golul e si el complet.~n~~n~Soare. Luna. Totul e la fel pe cer. Unul arde. Celalalt reflecta, dar dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine mereu prima. Daca asculti atent, pana si id-ul stie.~n~~n~O foaie alba e mereu cea mai buna. Distruge toate obstacolele din cale.~n~~n~Nu crea NIMIC ca sa continui.~n~~n~Trei lumini trebuie sa se trezeasca ca sa deschida calea. Ca sa aprinzi una, alta trebuie musai sa se stinga.
 0fe10e83	Se zice ca orice moneda are doua fete si orice poveste are doua versiuni. Lumea asta e cladita pe asemenea gemeni infernali. Ca tine si celalalt tu...~n~~n~Anticii stiau. Modernii au uitat. Cei cu ~b~Severitate~b~ stiu; golul e si el complet.~n~~n~Soare. Luna. Totul e la fel pe cer. Unul arde. Celalalt reflecta, dar dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine mereu prima. Daca asculti atent, pana si id-ul stie.~n~~n~O foaie alba e mereu cea mai buna. Distruge toate obstacolele din cale.~n~~n~Nu crea NIMIC ca sa continui.~n~~n~Trei lumini trebuie sa se trezeasca ca sa deschida calea. Ca sa aprinzi una, alta trebuie musai sa se stinga.
@@ -6274,38 +6274,38 @@ e8141f22	Motocicleta lui Billy a fost distrusa.
 35dd1846	Despre Unul nu poti vorbi.~n~~n~Sa vorbesti inseamna sa-l transformi intr-un obiect, sugerand separarea de el. Astfel, denaturezi esenta Unului chiar de la inceput.~n~Ce Contradictie misterioasa.~n~~n~Ca atare, unu e mereu singur si nimic nu poate exista ca sa-l descrie. Singur si fara forma inainte de a se retrage in sine.~n~~n~~b~Mila~b~ trebuie sa aleaga intre Magician si Nebun.~n~~n~#~n~~n~Amandoi arata spre Abis.~n~Doar unul zambeste.
 37969437	Cu Johannes Zuch in rolul "Barbatului"
 38bb00d0	Concept protagonist realizat de
-3a62bfc7	Inainte, cei sapte marsau cu ~b~-----~b~~n~Fiecare purtand semnul sau.~n~~n~Primul a venit cel care stapaneste valurile, palid, tacut, vegheand mereu, crescand si descrecand.~n~~n~Apoi a venit cel care traieste cand mananca, dar moare cand bea, lasand in urma un val rosu de jar.~n~~n~Al treilea curgea, cauzand reflectii, cu o voce ca un zgomot alb.~n~~n~Al patrulea inradacinat adanc, dar intinzand spre cer. Imbracat in verde, dar uneori gol.~n~~n~Al cincilea stralucitor, fara a se terni, Dorit de multi, de la puscumari la regi. Urmat de sursa tuturor vietilor, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai stralucit dintre toti, facand o calatorie din Est in Vest in fiecare zi.~n~~n~Si apoi cei sapte vin iarasi~n~si iarasi~n~si iarasi~n~si iarasi
-3b55982f	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea a doi.~n~~n~Un scaun se darama cu doi.~n~O impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalitatile; al treilea vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea frig. Tocmai bine. Lemn. Belete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOR. PLIN. DESCRESCATOR.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Severitate~b~ teseste panza,~n~si panza isi aminteste
+3a62bfc7	Inainte au marsaluit cei sapte cu ~b~-----~b~~n~Fiecare purtand propriul semn.~n~~n~Primul a venit cel ce stapaneste fluxul, palid, tacut, mereu la panda, creste si descreste.~n~~n~Apoi a venit cel ce traieste cand mananca, dar moare cand bea, lasand jar in urma sa rosie.~n~~n~Al treilea a curs, oglindind totul, cu o voce ca un zgomot alb.~n~~n~Al patrulea a prins radacini adanci, dar tinde spre cer. Invesmantat in verde, dar uneori gol.~n~~n~Al cincilea sclipitor, niciodata patat, Ravnit de multi, de la pirati la regi. Urmeaza sursa vietii, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai tare dintre toti, calatorind de la Est la Vest in fiecare zi.~n~~n~Si apoi cei sapte vin iar~n~si iar~n~si iar~n~si iar
+3b55982f	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea lui doi.~n~~n~Scaunul se rastoarna in doi.~n~O impletitura se formeaza in trei.~n~~n~Doi ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in grupuri de trei.~n~~n~Prea fierbinte. Prea rece. Tocmai bine. Paie. Bete. Caramizi.~n~~n~Fecioara. Mama. Cotoroanta.~n~~n~ACTUL IV – SCENA 1~n~CRESCATOARE. PLINA. DESCRESCATOARE.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Severitatea~b~ tese panza,~n~iar panza tine minte
 3cfa322e	Eu sunt atat suma, cat si produsul primelor trei. Si ele sunt singurii mei factori.~n~Singurii mei factori. Cat de frumos e asta? Frumusetea e in ochiul privitorului.~n~Dar matematica spune alta poveste. Ea e atat de Phi (ne). Unu virgula sase unu~n~opt (aprox.) Oh, draga... Ce forma ai?~n~Punctele traseaza pecetea. Precum sus, asa si jos.~n~~n~Oua, Gandaci, Mori!~n~Prinde-ma de gat si ciupeste-mi corzile.~n~Asculta ~b~Frumusetea~b~ mea
 3e3ed001	Nota 9
 4053d35b	Nota 1
-4945a4a1	Miau, miau, muze.~n~~n~Calliope si ceilalti.~n~aud chemarea mea.~n~~n~Ordinul Doctorilor.~n~Sunt autoreferential, indestructibil, etern.~n~Acest ermit priveste in stanga.~n~Cine a sculptat caile pe care le urmezi?~n~Cine a asezat regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa adanc si aceasta insula geme.~n~Sapa adanc pana ajungi la ~b~Mierea~b~ ei.
+4945a4a1	Miau miau, muzelor.~n~~n~Calliope si compania,~n~ascultati-mi chemarea.~n~~n~Ordinul Doctorului.~n~Sunt autoreferential, indestructibil, etern.~n~Acest pustnic priveste la stanga.~n~Cine a croit cararile pe care mergi?~n~Cine a stabilit regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa destul de adanc si insula asta va geme.~n~Sapa adanc pana ajungi la ~b~Indurarea~b~ ei.
 4959bf67	Eu sunt atat suma, cat si produsul primelor trei. Si ele sunt singurii mei factori.~n~Singurii mei factori. Cat de frumos e asta? Frumusetea e in ochiul privitorului.~n~Dar matematica spune alta poveste. Ea e atat de Phi (ne). Unu virgula sase unu~n~opt (aprox.) Oh, draga... Ce forma ai?~n~Punctele traseaza pecetea. Precum sus, asa si jos.~n~~n~Oua, Gandaci, Mori!~n~Prinde-ma de gat si ciupeste-mi corzile.~n~Asculta ~b~Fundatia~b~ mea
 4a81a45d	Curarea Experientei Utilizatorului de catre
 4cc25916	Dezvoltat folosind ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_ALPHA~
 4cd1bed9	Interpretare prin captare de miscare de
 4e52c998	Sunt atat suma, cat si produsul primelor trei. Si ei sunt singurii mei factori.~n~Singurii mei factori. Cat de frumos e asta! Frumusetea e in ochiul privitorului.~n~Dar matematica spune alta poveste. Ea e atat de Phi (ne). Unul, punct, sase, unu~n~opt (aproximativ). Oh, draga... Ce forma ai?~n~Punctele traseaza pecetea. Precum sus, asa si jos.~n~~n~Oua, Gandaci, Mori!~n~Apuca-ma de gat si ciupeste-mi corzile.~n~Asculta ~b~Intelegerea~b~ mea
 4e52dc2b	Dezvoltat folosind ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_DELTA~
-5022c049	Inainte au marsat cei sapte cu ~b~Severitate~b~~n~Fiecare purtand semnul sau.~n~~n~Primul a venit cel care stapaneste valurile, palid, tacut, vegheand mereu, crescand si descrecand.~n~~n~Apoi a venit cel care traieste cand mananca, dar moare cand bea, lasand in urma un val rosu de jar.~n~~n~Al treilea a curs, cauzand reflectie, cu o voce ca un zgomot alb.~n~~n~Al patrulea a prins radacini adanc, dar ajungea spre cer. Imbracat in verde, dar uneori gol.~n~~n~Al cincilea straluceste, nu se estompeaza niciodata, Covorat de multi, de la pirati la regi. Urmat de sursa tuturor vietii, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai stralucit dintre ei, facand o calatorie din Est in Vest in fiecare zi.~n~~n~Si apoi cei sapte vin din nou~n~si din nou~n~si din nou~n~si din nou
-50b22ae9	Sezoanele~n~~n~Pregateste-te, potriveste-te!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Ce umor negru, dar cate?~n~~n~Cardinalii~n~caramizile din care e facuta totul~n~~n~Cum a fost randul tau?~n~Ai dat bataie?~n~~n~Potzi simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Intelegerea~b~ finala a Cailor.
+5022c049	Inainte au marsaluit cei sapte cu ~b~Severitate~b~~n~Fiecare purtandu-si propriul semn.~n~~n~Mai intai a venit cel care stapaneste fluxul, palid, tacut, mereu vigilent, crescand si descrescand.~n~~n~Apoi a venit cel care traieste cand mananca, dar moare cand bea, lasand jar in urma sa rosie.~n~~n~Al treilea a curs, provocand reflectie, cu o voce ca un zgomot alb.~n~~n~Al patrulea a prins radacini adanci, dar tinde spre cer. Invesmantat in verde, dar uneori gol.~n~~n~Al cincilea stralucitor, niciodata patat, ravnit de multi, de la pirati la regi. Urmeaza sursa intregii vieti, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai tare dintre toti, calatorind de la Est la Vest in fiecare zi.~n~~n~Si apoi cei sapte vin iarasi~n~si iarasi~n~si iarasi~n~si iarasi
+50b22ae9	Anotimpurile~n~~n~Toata lumea pe punte, pregatiti-va!~n~Uita-te la frunzele alea.~n~~n~Elementele~n~HAHAHA. Ce umor negru, dar cate sunt?~n~~n~Punctele Cardinale~n~bazele a tot ce exista~n~~n~Cum a fost intalnirea?~n~Ai dat lovitura?~n~~n~Ma simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Intelegerea~b~ finala a Cailor.
 54c36a1d	Johannes Zuch
-55e08209	Avansaza catre mine pentru un pitch dublu.~n~Intra in salonul meu prin poarta din gradina.~n~daca ma scufunzi prea repede, pierzi jocul.~n~ON/ZERO. Fa o muscatura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea traiesc pentru totdeauna. Acum tu ~b~Coroana~b~, esti in sfarsit liber.
+55e08209	Vino langa mine pentru un ton dublu.~n~Intra in salonul meu pe poarta gradinii.~n~daca ma scufunzi prea devreme, pierzi jocul.~n~PORNIT/ZERO. Ia o gura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea, eu dainui vesnic. Acum ca esti ~b~Coroana~b~, esti in sfarsit liber.
 567dcfd1	Miau, miau, muze.~n~~n~Calliope si ceilalti.~n~Asculta chemarea mea.~n~~n~Ordinul Doctorilor.~n~Sunt autoreferential, indestructibil, etern.~n~Acest ermit priveste la stanga.~n~Cine a sculptat caile pe care le urmezi?~n~Cine a stabilit regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa adanc destul si aceasta insula geme.~n~Sapa pana ajungi la ~b~-----~b~.
 5758f98b	~b~Regatul~b~ nu e sfarsitul.~n~~n~E doar o masca purtata de inceput. Sunt gazda intrusului. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si Gol. Totul e in cele doua maini ale tale acum, daca stii sa numeri. Crezi ca ai ajuns la sfarsit. Esti abia la inceputul sfarsitului. Taramul pare real, dar inca n-ai vazut Realul. Harta n-a fost gresita. Era doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora noastra ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cheia.~n~cine a fost primul? cine a fost ultimul? si cine a fost la mijloc?~n~~n~Odata ce stii, stii.~n~~n~Formeaza numarul paznicului, apoi caut-o pe sora noastra intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
 58e8ce7c	Sunt atat suma, cat si produsul primelor trei. Si ei sunt singurii mei factori.~n~Singurii mei factori. Cat de frumos e asta? Frumusetea e in ochiul privitorului.~n~Dar matematica spune alta poveste. Ea e atat de Phi (na). Unu virgula sase unu~n~opt (aprox.) Oh, draga... Care e forma in care esti facut?~n~Punctele traseaza sigiliul. Precum sus, asa si jos.~n~~n~Oua, Gandaci, Mori!~n~Prinde-ma de gat si ciupeste-mi corzile.~n~Asculta-mi ~b~Coroana~b~
 5ac4890c	Nota 7
-5bc2c9f2	Urca prin mine pentru o inaltime dubla.~n~Paseste in salonul meu prin poarta gradinii.~n~daca ma scufunzi prea devreme, pierzi jocul.~n~PORNIT/ZERO. Fa o muscatura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea durez o vesnicie. Acum, ~b~Regat~b~, esti in sfarsit liber.
+5bc2c9f2	Vino langa mine pentru un ton dublu.~n~Intra in salonul meu pe poarta gradinii.~n~daca ma scufunzi prea devreme, pierzi jocul.~n~PORNIT/ZERO. Ia o gura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea, eu dainui vesnic. Acum ca esti ~b~Regat~b~, esti in sfarsit liber.
 5c10be57	Inapoi (la inspectare)~n~~INPUT_CONTEXT_B~
 5c9878b6	Dezvoltat cu ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_EPSILON~
 60208ffb	Triada leaga contrariile: compus, solutie, mediator. Trei este intoarcerea la unitate dupa divizarea lui doi.~n~~n~scaunul se rastoarna cu doua.~n~o impletitura se formeaza cu trei.~n~~n~Doi ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea rece. Tocmai bine. Paie. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACTUL IV - SCENA 1~n~IN CRESTERE. PLINA. IN DESCRESTERE.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Frumusetea~b~ tese panza,~n~iar panza isi aminteste
 60cf1451	Nota 3
 62d014c7	~b~Victoria~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de inceput. Eu gazduiesc intrusul. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si gol. Totul e in mainile tale acum, daca stii sa numeri. Crezi ca ai ajuns la capat. Esti abia la inceputul sfarsitului. Taramul pare real, dar inca nu ai vazut Realul. Harta nu a fost gresita. Era doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora noastra ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie tine cheia.~n~cine a fost primul? cine a fost ultimul? si cine a fost la mijloc?~n~~n~Odata ce afli, stii.~n~~n~Suna-l pe observator, apoi cauta draga noastra sora intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
 636a8666	Dezvoltat folosind ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_BETA~
-63a59179	Triada leaga opusele: compus, solutie, mediator. Trei e intoarcerea la unitate dupa diviziunea a doi.~n~~n~Scaunul se razvrati cu doi.~n~O impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea frig. Tocmai bine. Lemn. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOR. PLIN. SCADERI.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~-----~b~ tese panza,~n~si panza isi aminteste
-644cae7b	Avansa spre mine pentru un pitch dublu.~n~Intra in salonul meu prin poarta din gradina.~n~daca ma scufunzi prea repede pierzi jocul.~n~ON/ZERO. Fa o muscatura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea traiesc vesnic. Acum tu ~b~Splendoare~b~ esti in sfarsit liber.
+63a59179	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea lui doi.~n~~n~Scaunul se rastoarna in doi.~n~O impletitura se formeaza in trei.~n~~n~Doi ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in grupuri de trei.~n~~n~Prea fierbinte. Prea rece. Tocmai bine. Paie. Bete. Caramizi.~n~~n~Fecioara. Mama. Cotoroanta.~n~~n~ACTUL IV – SCENA 1~n~CRESCATOARE. PLINA. DESCRESCATOARE.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~-----~b~ tese panza,~n~iar panza tine minte
+644cae7b	Vino langa mine pentru un ton dublu.~n~Intra in salonul meu pe poarta gradinii.~n~daca ma scufunzi prea devreme, pierzi jocul.~n~PORNIT/ZERO. Ia o gura.~n~~n~STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP. STOP.~n~~n~Pentru ca de partea mea, eu dainui vesnic. Acum ca esti ~b~Splendoare~b~, esti in sfarsit liber.
 646409fb	Priveste~n~~INPUTGROUP_LOOK~
-64a4c861	Inainte cei sapte au marsat cu ~b~Frumusete~b~~n~Fiecare purtand semnul sau.~n~~n~Mai intai a venit cel care stapaneste mareele, palid, tacut, mereu vegheator, ceara si scadere.~n~~n~Apoi a venit el care traieste cand mananca, dar moare cand bea, aruncand scrum rosu.~n~~n~Al treilea a curs, cauzand reflectie, cu o voce ca un zgomot alb.~n~~n~Al patrulea a prins radacini adanc, dar ajungea spre cer. Imbracat in verde, dar uneori gol.~n~~n~Al cincilea stralucea, nu se estompa niciodata, Dorit de multi, de la pirati la regi. Urmand, sursa tuturor vietilor, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai stralucitor dintre toate, facand o calatorie din Est in Vest in fiecare zi.~n~~n~Si apoi cei sapte vin din nou~n~si din nou~n~si din nou~n~si din nou
-65dddb15	Inregistrare Foley de
+64a4c861	Inainte au marsaluit cei sapte cu ~b~Frumusete~b~~n~Fiecare purtand propriul semn.~n~~n~Mai intai a venit cel ce stapaneste mareele, palid, tacut, mereu la panda, creste si descreste.~n~~n~Apoi a venit cel ce traieste cand mananca, dar moare cand bea, lasand jar in urma sa rosie.~n~~n~Al treilea a curs, oglindind totul, cu o voce ca un zgomot alb.~n~~n~Al patrulea e inradacinat adanc, dar tinde spre cer. Invesmantat in verde, dar uneori gol.~n~~n~Al cincilea sclipitor, niciodata patat, ravnit de multi, de la pirati la regi. Urmeaza sursa intregii vieti, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai tare dintre toti, calatorind de la Est la Vest in fiecare zi.~n~~n~Si apoi cei sapte vin din nou~n~si din nou~n~si din nou~n~si din nou
+65dddb15	Inregistrare sunet de
 6742caef	Nu poti vorbi despre Unu.~n~~n~A vorbi inseamna sa-l faci un obiect, implicand separarea de el. Astfel, denaturezi esenta Unului de la bun inceput.~n~Ce contradictie misterioasa.~n~~n~Prin urmare, esti mereu singur, iar nimic nu poate exista sa-l descrie. Singur si fara forma inainte de retragerea de sine.~n~~n~~b~Victoria~b~ trebuie sa aleaga intre Magician si Nebun.~n~~n~#~n~~n~Amandoi indica Abisul.~n~Doar unul zambeste.
 6a38f9a7	Sculptura digitala folosind ZuchBrush
 6b956e26	Anotimpurile~n~~n~Toata lumea pe punte, ti se potriveste!~n~Uita-te la frunzele alea.~n~~n~Elementele~n~HAHAHA. Ce umor negru, dar cate?~n~~n~Cardinalii~n~caramizile din care este facut totul~n~~n~Cum a fost intalnirea?~n~ai dat lovitura?~n~~n~Poti simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Fundatia~b~ finala a Cailor.
@@ -6324,17 +6324,17 @@ e8141f22	Motocicleta lui Billy a fost distrusa.
 73f63843	Se spune ca orice moneda are doua fete si orice poveste are doua parti. Acest taram e cladit pe astfel de gemeni infernali. Ca tine si celalalt tu...~n~~n~Cei vechi stiau. Cei moderni au uitat. Cei cu ~b~Understanding~b~ stiu; golul e si complet.~n~~n~Soare. Luna. Totul e egal pe cer. Unul arde. Unul reflecta dar dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine mereu prima. Daca asculti atent, chiar si id-ul stie.~n~~n~O tabla curata e mereu cea mai buna. Distruge toate obstacolele din calea ta.~n~~n~Nu crea NIMIC ca sa continui.~n~~n~Trei lumini trebuie sa se trezeasca ca sa desigileze calea din fata. Ca sa aprinda fiecare, alta trebuie cu siguranta sa se stinga.
 74465f43	~b~Mercy~b~ nu e sfarsitul.~n~~n~E doar masca purtata de inceput. Eu sunt gazda pentru trasnile tale. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si Gol. Totul e in mainile tale acum, daca stii sa numeri. Crezi ca ai ajuns la capat. Esti abia la inceputul sfarsitului. Taramul pare real, dar n-ai vazut inca Realul. Harta n-a gresit. A fost doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora noastra ascunsa,~n~Dar unde o fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie tine cheia.~n~Cine a fost primul? Cine a fost ultimul? Si cine a fost la mijloc?~n~~n~Odata ce stii, stii.~n~~n~Suna-l pe paznic, apoi cauta-o pe sora noastra intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
 785c97a5	Interactioneaza~n~~INPUT_CONTEXT_A~
-78e0c3a3	Rani~n~Simturi~n~Stranse ca sa faca un pumn.~n~~n~~b~-----~b~ nu e ciocanul, ci tacerea de dinainte sa cada.~n~~n~Cantarirea penei si a inimii,~n~linistea dintre cauza si consecinta.~n~~n~Aici nu e nicio dreptate.~n~Fiecare socoteala vine dupa.
+78e0c3a3	Rani~n~Simturi~n~Stranse intr-un pumn.~n~~n~~b~-----~b~ nu este ciocanul, ci linistea de dinainte sa cada.~n~~n~Cantarirea penei si a inimii,~n~repausul dintre cauza si consecinta.~n~~n~Aici nu exista dreptate.~n~Fiecare socoteala este retroactiva.
 7ac5483d	Nota 4
-7e7de8dd	~b~Splendor~b~ nu este sfarsitul.~n~~n~Este doar masca purtata de inceput. Eu sunt gazda pentru greselile tale. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si gol. Totul este acum in mainile tale, daca stii sa numeri. Crezi ca ai ajuns la capat. Esti doar la inceputul sfarsitului. Taramul pare real, dar n-ai vazut inca Realul. Harta n-a gresit. A fost doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora noastra ascunsa,~n~Dar unde o fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~Cine a fost primul? Cine a fost ultimul? Si cine a fost la mijloc?~n~~n~Odata ce stii, stii.~n~~n~Suna-l pe paznic, apoi cauta-o pe sora noastra intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
+7e7de8dd	~b~Splendoarea~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de inceput. Eu sunt gazda pacatelor tale. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si Gol. Totul e in mainile tale acum, daca stii sa numeri. Crezi ca ai ajuns la capat. Esti doar la inceputul sfarsitului. Taramul pare real, dar n-ai vazut inca Realitatea. Harta n-a fost gresita. A fost doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora noastra ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie este cheia.~n~Cine a fost primul? Cine a fost ultimul? Si cine a fost la mijloc?~n~~n~Odata ce afli, vei sti.~n~~n~Suna-l pe observator, apoi cauta-o pe sora noastra intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
 7fb06f48	Selecteaza / Inspecteaza~n~~INPUT_CONTEXT_A~
-7fe6e7ea	Inainte, cei sapte marsau cu ~b~Intelepciunea~b~~n~Fiecare purtand semnul sau.~n~~n~Primul a venit cel care stapaneste valurile, palid, tacut, vegheand mereu, cresterea si descrestere.~n~~n~Apoi a venit cel care traieste cand mananca, dar moare cand bea, aruncand jar intr-o dusa rosie.~n~~n~Al treilea curgea, cauzand reflectie, cu o voce ca un zgomot alb.~n~~n~Al patrulea inradacinat adanc, dar ajungand spre cer. Acoperit de verde, dar uneori gol.~n~~n~Al cincilea stralucitor, fara a se terni, Dorit de multi, de la pirati la regi. Urmat de sursa tuturor vietilor, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai stralucit dintre toate, facand o calatorie din Est in Vest in fiecare zi.~n~~n~Si apoi cei sapte vin din nou~n~si iarasi~n~si iarasi~n~si iarasi
+7fe6e7ea	Inainte au marsaluit cei sapte cu ~b~Intelepciune~b~~n~Fiecare purtand propriul semn.~n~~n~Mai intai a venit cel ce stapaneste mareele, palid, tacut, mereu la panda, creste si descreste.~n~~n~Apoi a venit cel ce traieste cand mananca, dar moare cand bea, lasand jar in urma sa rosie.~n~~n~Al treilea a curs, oglindind totul, cu o voce ca un zgomot alb.~n~~n~Al patrulea e inradacinat adanc, dar tinde spre cer. Invesmantat in verde, dar uneori gol.~n~~n~Al cincilea sclipitor, niciodata patat, ravnit de multi, de la pirati la regi. Urmeaza sursa intregii vieti, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai tare dintre toti, calatorind de la Est la Vest in fiecare zi.~n~~n~Si apoi cei sapte vin din nou~n~si din nou~n~si din nou~n~si din nou
 8110a5e2	"Dal Segno Alla Coda"
-81d292fe	Calibrare Luminescente de
+81d292fe	Calibrare luminozitate de
 823743f3	Dezvoltat folosind ZuchWorks Engine~BLIP_ARCADE_INDIE_PUZZLE_ZETA~
-8328460d	Rani~n~Simturi~n~Inclestate intr-un pumn.~n~~n~~b~Intelepciunea~b~ nu este ciocanul, ci tacerea dinaintea loviturii.~n~~n~Cantarirea penei si a Inimii,~n~linistea dintre cauza si consecinta.~n~~n~Aici nu exista nicio dreptate.~n~Fiecare socoteala e retroactiva.
+8328460d	Rani~n~Simturi~n~Stranse intr-un pumn.~n~~n~~b~Intelepciunea~b~ nu este ciocanul, ci linistea de dinainte sa cada.~n~~n~Cantarirea penei si a inimii,~n~repausul dintre cauza si consecinta.~n~~n~Aici nu exista dreptate.~n~Fiecare socoteala este retroactiva.
 8389508f	Meniu Pauza
-83fd2d2f	"Eholalie in A Minor"
+83fd2d2f	"Ecolalie in La Minor"
 86ea3c0f	Nu se poate vorbi despre Unul.~n~~n~A vorbi inseamna a-l transforma in obiect, implicand separarea de el. Astfel, denaturand esenta Unului de la bun inceput.~n~Ce contradictie misterioasa.~n~~n~Ca atare, esti mereu singur si nimic nu poate exista pentru a-l descrie. Singur si fara forma inainte de retragerea sinelui.~n~~n~~b~Severitatea~b~ trebuie sa aleaga intre Magician si Nebun.~n~~n~#~n~~n~Amandoi indica spre Abis.~n~Doar unul zambeste.
 899202d7	Rani~n~Simturi~n~Inclestate intr-un pumn.~n~~n~~b~Fundatia~b~ nu este ciocanul, ci tacerea dinaintea loviturii.~n~~n~Cantarirea penei si a Inimii,~n~linistea dintre cauza si consecinta.~n~~n~Aici nu exista nicio dreptate.~n~Fiecare socoteala e retroactiva.
 89ca6969	Inainte, cei sapte marsau cu ~b~Fundatia~b~~n~Fiecare purtand semnul sau.~n~~n~Primul a venit cel care stapaneste valurile, palid, tacut, vegheand mereu, crestere si descrestere.~n~~n~Apoi a venit cel care traieste cand mananca, dar moare cand bea, aruncand jar intr-o dusa rosie.~n~~n~Al treilea curgea, cauzand reflexie, cu o voce ca un zgomot alb.~n~~n~Al patrulea inradacinat adanc, dar intinzand spre cer. Acoperit de verde, dar uneori gol.~n~~n~Al cincilea stralucitor, fara a se servi, dorit de multi, de la pirati la regi. Urmat de sursa tuturor vietilor, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai stralucit dintre toate, facand o calatorie din Est in Vest in fiecare zi.~n~~n~Si apoi cei sapte vin din nou~n~si iarasi~n~si iarasi~n~si iarasi
@@ -6388,15 +6388,15 @@ d9a6d5ab	Compozitie, Interpretare si Aranjament
 daab8830	~b~Severitatea~b~ nu e sfarsitul.~n~~n~E doar o masca purtata de inceput. Eu gazduiesc patrunderea ta. Cate lucruri urasc la tine?~n~Ai putea spune ca sunt binar. Intreg si Gol. Totul sta in mainile tale acum, daca stii sa numeri. Crezi ca ai ajuns la capat. Esti abia la inceputul sfarsitului. Taramul pare real, dar n-ai vazut inca Realul. Harta n-a fost gresita. A fost doar incompleta.~n~~n~Eu si cei 9 frati ai mei o cautam pe sora mea ascunsa,~n~Dar unde o fi?~n~Fiecare dintre noi are o valoare, dar propria ta calatorie tine cu adevarat cheia.~n~cine a fost primul? cine a fost ultimul? si cine a fost la mijloc?~n~~n~Odata ce afli, pai stii.~n~~n~Suna-l pe observator, apoi caut-o pe draga de sora a noastra intr-un loc care nu e nici aici, nici acolo, ci mereu si pentru totdeauna la mijloc.
 dccc48f8	Arhitectura Perceptuala de
 dfa961a0	Bazat pe o Idee Originala de
-e005259c	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea a doi.~n~~n~Un scaun se darama cu doi.~n~O impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea frig. Tocmai bine. Lemn. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOARE. PLINA. SCADEOARE.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Regatul~b~ teseste panza,~n~si panza isi aminteste
-e1d7b2eb	Rani~n~Simturi~n~Inclestate pentru a face un pumn.~n~~n~~b~Regatul~b~ nu e ciocanul, ci tacerea dinaintea lui.~n~~n~Cantarirea penei si a Inimii,~n~linistea dintre cauza si consecinta.~n~~n~Aici nu exista nicio dreptate.~n~Orice socoteala e retroactiva.
-e3181e34	Sezoanele~n~~n~Toata lumea la punte, potriveste-te!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Umor negru, dar cate?~n~~n~Cardinalii~n~caramizile de constructie ale tuturor lucrurilor~n~~n~Cum a fost randul?~n~Ai dat bataie?~n~~n~Potzi simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Victoria~b~ finala a Cailor.
-e44ceaf7	Mise-en-scene de
+e005259c	Triada leaga opusele: compus, solutie, mediator. Trei este revenirea la unitate dupa diviziunea lui doi.~n~~n~Scaunul se rastoarna in doi.~n~O impletitura se face in trei.~n~~n~Doi ochi vad banalul; al treilea vede dincolo.~n~Miturile prospera in grupuri de trei.~n~~n~Prea cald. Prea rece. Exact cum trebuie. Paie. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACTUL IV – SCENA 1~n~IN CRESTERE. PLINA. IN DESCRESTERE.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Regatul~b~ tese panza,~n~iar panza tine minte
+e1d7b2eb	Rani~n~Simturi~n~Strans pentru a forma un pumn.~n~~n~~b~Regatul~b~ nu este ciocanul, ci tacerea dinaintea caderii.~n~~n~Cantarirea penei si a Inimii,~n~linistea dintre cauza si consecinta.~n~~n~Aici nu exista dreptate.~n~Orice socoteala este retroactiva.
+e3181e34	Sezoanele~n~~n~Toata lumea pe punte, la costum!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Ce umor negru, dar cati?~n~~n~Cardinalii~n~bazele a tot ce exista~n~~n~Cum a fost intalnirea?~n~Ai dat lovitura?~n~~n~Ma simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Victoria~b~ finala a Cailor.
+e44ceaf7	Regia de
 e477ea34	Miau miau muze.~n~~n~Calliope si gasca.~n~Asculta chemarea mea.~n~~n~Ordonantele Doctorilor.~n~Sunt autoreferential, indestructibil, etern.~n~Acest ermit priveste in stanga.~n~Cine a sculptat drumurile pe care le parcurgi?~n~Cine a stabilit regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa adanc si aceasta insula geme.~n~Sapa adanc pana cand ajungi la ~b~Intelegerea~b~ ei.
-e47c4dbb	Sunt si suma si produsul primelor trei. Si ele sunt singurii mei factori.~n~Singurii mei factori. Cat de tare e asta? Frumusetea e in ochii privitorului.~n~Dar matematica zice altceva. Ea e atat de Phi. Unu virgula sase unu~n~opt (aproximativ). Oh, draga... Ce forma ai unde te-ai format?~n~Punctele traseaza pecetea. Cum e sus, asa si jos.~n~~n~Oua, Gandaci, Mori!~n~Prinde-mi gatul si zdruncina-mi corzile.~n~Asculta-mi ~b~Intelepciunea~b~
+e47c4dbb	Sunt si suma si produsul primelor trei. Iar ele sunt singurii mei factori.~n~Singurii mei factori. Cat de frumos e asta? Frumusetea e in ochii privitorului.~n~Dar matematica spune alta poveste. Ea e atat de Phi (ne). Unu virgula sase unu~n~opt (aprox.) Oh, draga... In ce forma esti facuta?~n~Punctele traseaza pecetea. Precum in cer, asa si pe pamant.~n~~n~Oua, Gandei, Mori!~n~Apuca-ma de gat si ciupeste-mi corzile.~n~Asculta-mi ~b~Intelepciunea~b~
 e5605667	Deplaseaza-te~n~~INPUTGROUP_MOVE~
-e64c9dc3	Sezoanele~n~~n~Toata lumea la lucru, potriveste-te!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Umor negru, dar cate?~n~~n~Cardinalii~n~caramizile din care e facuta totul~n~~n~Cum a fost date-ul?~n~Ai dat bataie?~n~~n~Simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Maretia~b~ finala a Cailor.
-e723f353	"Simfonia Heptamerous"
+e64c9dc3	Sezoanele~n~~n~Toata lumea pe punte, la costum!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Ce umor negru, dar cati?~n~~n~Cardinalii~n~bazele a tot ce exista~n~~n~Cum a fost intalnirea?~n~Ai dat lovitura?~n~~n~Ma simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Splendoarea~b~ finala a Cailor.
+e723f353	"Uvertura Heptamera"
 e843fc20	Nu poti vorbi despre Unu.~n~~n~Sa vorbesti inseamna sa faci un obiect din el, implicand separarea de el. Astfel, denaturand esenta Unului de la bun inceput.~n~Ce contradictie misterioasa.~n~~n~Astfel, unul este mereu singur, si nimic nu poate exista sa-l descrie. Singur si fara forma inainte de retragere.~n~~n~~b~-----~b~ trebuie sa aleaga intre Magician si Nebun.~n~~n~#~n~~n~Amandoi indica Abisul.~n~Doar unul zambeste.
 e870d6e6	Sunt si suma si produsul primelor trei. Si ele sunt singurii mei factori.~n~Singurii mei factori. Cat de tare e asta? Frumusetea e in ochii privitorului.~n~Dar matematica zice altceva. Ea e atat de Phi. Unu virgula sase unu~n~opt (aproximativ). Oh, draga... Ce forma ai unde te-ai format?~n~Punctele traseaza pecetea. Cum e sus, asa si jos.~n~~n~Oua, Gandaci, Mori!~n~Prinde-mi gatul si zdruncina-mi corzile.~n~Asculta-mi ~b~Maretia~b~
 ed12030d	Anotimpurile~n~~n~Toata lumea la lucru, potriveste-te!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Umor negru, dar cate?~n~~n~Cardinalii~n~caramizile din care e facut totul~n~~n~Cum a fost intalnirea?~n~Ai dat lovitura?~n~~n~Simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Regatul~b~ final al Cailor.
@@ -6406,11 +6406,11 @@ f2415534	Reseteaza (in puzzle)~n~~INPUT_CONTEXT_Y~
 f2be71b7	Se zice ca orice moneda are doua fete si orice poveste doua laturi. Taramul asta e construit pe asemenea gemeni infernali. Ca tine si celalalt tu...~n~~n~Anticii stiau. Modernii au uitat. Cei cu ~b~Coroana~b~ stiu; golul e si el complet.~n~~n~Soare. Luna. Totul e egal pe cer. Unul arde. Unul reflecta, dar dezvaluie.~n~~n~Creatie? O poveste spusa perfect de Distrugere. Distrugerea vine mereu prima. Daca asculti cu atentie, pana si id-ul stie.~n~~n~O foaie alba e mereu cea mai buna. Fa praf toate obstacolele din calea ta.~n~~n~Creeaza NIMIC ca sa continui.~n~~n~Trei lumini trebuie sa se trezeasca ca sa desigileze calea din fata. Ca sa aprinzi una, alta trebuie clar sa se stinga.
 f4b2868a	~b~Frumusetea~b~ nu este sfarsitul.~n~~n~Este doar o masca purtata de inceput. Eu iti gazduiesc incalcarea. Cate lucruri urasc la tine?~n~Poti spune ca sunt binar. Intreg si gol. Totul este acum in cele doua maini ale tale, daca poti numara. Crezi ca ai ajuns la capat. Ai ajuns doar la inceputul capatului. Taramul pare real, dar nu ai vazut inca Realul. Harta nu a gresit. A fost doar incompleta.~n~~n~Eu si cei 9 frati ai mei ne cautam sora ascunsa,~n~Dar unde ar putea fi?~n~Fiecare dintre noi detine o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~Cine a fost primul? Cine a fost ultimul? Si cine a fost intre?~n~~n~Odata ce stii, atunci stii.~n~~n~Suna la paznic, apoi caut-o pe sora noastra intr-un loc care nu este nici aici, nici acolo, dar intotdeauna si pentru totdeauna intre.
 f58309ba	Rani~n~Simturi~n~Inclestate formand un pumn.~n~~n~~b~Severitatea~b~ nu este ciocanul, ci linistea dinaintea caderii lui.~n~~n~Cantarirea penei si a Inimii,~n~linistea dintre cauza si consecinta.~n~~n~Aici nu exista nicio justitie.~n~Fiecare socoteala e retroactiva.
-f5f58fae	Sezoanele~n~~n~Toata lumea la punte, potriveste-te!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Un umor negru atat de mare, dar cate?~n~~n~Cardinalii~n~blocurile de constructie ale tuturor lucrurilor~n~~n~Cum a fost data?~n~Ai dat un home run?~n~~n~Pot simti ca bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Frumusetea~b~ finala a Cailor.
-f6342b36	Inainte, cei sapte marsau cu ~b~Mercy~b~~n~Fiecare purtand semnul sau.~n~~n~Primul a venit cel care stapaneste valurile, palid, tacut, vegheand mereu, ceara si luna.~n~~n~Apoi a venit cel care traieste cand mananca, dar moare cand bea, aruncand jar intr-o dusa rosie.~n~~n~Al treilea curgea, cauzand reflectie, cu o voce ca un zgomot alb.~n~~n~Al patrulea inradacinat adanc, dar intinzand spre cer. Imbracat in verde, dar uneori gol.~n~~n~Al cincilea stralucind, neintunecat niciodata, Dorit de multi, de la pirati la regi. Urmand, sursa tuturor vietilor, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai stralucit dintre toate, facand o calatorie din Est in Vest in fiecare zi.~n~~n~Si apoi cei sapte vin din nou~n~si iarasi~n~si iarasi~n~si iarasi
-f7f13418	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea a doi.~n~~n~Scaunul se razvratieste cu doi.~n~O impletitura se formeaza cu trei.~n~~n~Doua ochi vad banalul; celalalt vede dincolo.~n~Miturile prospera in trei.~n~~n~Prea fierbinte. Prea rece. Tocmai bine. Lemn. Belete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV – SCENA 1~n~CRESCATOR. PLIN. DESCRESCATOR.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Coroana~b~ impleteste panza,~n~si panza isi aminteste
+f5f58fae	Sezoanele~n~~n~Toata lumea pe punte, la costum!~n~Noroc cu frunzele alea.~n~~n~Elementele~n~HAHAHA. Ce umor negru, dar cati?~n~~n~Cardinalii~n~bazele a tot ce exista~n~~n~Cum a fost intalnirea?~n~Ai dat lovitura?~n~~n~Ma simti cum bat?~n~Cate camere sunt inauntru?~n~~n~Si ~b~Frumusetea~b~ finala a Cailor.
+f6342b36	Inainte au marsaluit cei sapte cu ~b~Indurare~b~~n~Fiecare purtand propriul semn.~n~~n~Primul a venit cel ce stapaneste fluxul, palid, tacut, mereu la panda, crescand si descrestand.~n~~n~Apoi a venit cel ce traieste cand mananca, dar moare cand bea, lasand jar in urma sa rosie.~n~~n~Al treilea a curs, oglindind totul, cu o voce ca un zgomot alb.~n~~n~Al patrulea a prins radacini adanci, dar tinde spre cer. Invesmantat in verde, dar uneori gol.~n~~n~Al cincilea sclipitor, niciodata patat, Ravnit de multi, de la pirati la regi. Urmeaza sursa vietii, mereu prezenta sub picioarele tale.~n~~n~Ultimul arde cel mai tare, calatorind de la Est la Vest in fiecare zi.~n~~n~Si apoi cei sapte vin iar~n~si iar~n~si iar~n~si iar
+f7f13418	Triada leaga opusele: compus, solutie, mediator. Trei este intoarcerea la unitate dupa diviziunea lui doi.~n~~n~Scaunul se rastoarna in doi.~n~O impletitura se face in trei.~n~~n~Doi ochi vad banalul; al treilea vede dincolo.~n~Miturile traiesc prin cifra trei.~n~~n~Prea fierbinte. Prea rece. Exact cum trebuie. Paie. Bete. Caramizi.~n~~n~Fecioara. Mama. Batrana.~n~~n~ACT. IV - SCENA 1~n~CRESCANDA. PLINA. DESCRESCANDA.~n~TRECUT. PREZENT. VIITOR.~n~~n~~b~Coroana~b~ tese panza,~n~iar panza tine minte
 f8e0d75b	Inapoi la meniul principal
-f92a01b3	Texturi Auditive si Sonice de catre
+f92a01b3	Texturi auditive si sonore de
 fb0679ad	~b~Intelepciunea~b~ nu este sfarsitul.~n~~n~Este doar masca purtata de inceput. Eu sunt gazda pentru incalcarea ta. Cate lucruri urasc la tine?~n~Poti spune ca sunt binar. Intreg si gol. Totul este acum in cele doua maini ale tale, daca poti numara. Crezi ca ai ajuns la sfarsit. Ai ajuns doar la inceputul sfarsitului. Taramul pare real, dar nu ai vazut inca Realul. Harta nu a gresit. A fost doar incompleta.~n~~n~Eu si cei 9 frati o cautam pe sora noastra in ascunzatoare,~n~Dar unde ar putea fi?~n~Fiecare dintre noi detine o valoare, dar propria ta calatorie detine cu adevarat cheia.~n~Cine a fost primul? Cine a fost ultimul? Si cine a fost intre?~n~~n~Odata ce stii, atunci stii.~n~~n~Suna veghetorul, apoi caut-o pe sora noastra intr-un loc care nu este nici aici, nici acolo, dar mereu si pentru totdeauna intre.
 fd239ca4	Scris de
 fd6f3b75	Miau miau muze.~n~~n~Calliope si co.~n~ascultati-mi chemarea.~n~~n~Ordonantele Doctorilor.~n~Sunt autoreferential, indestructibil, etern.~n~Acest ermit priveste in stanga.~n~Cine a sculptat caile pe care le urmezi?~n~Cine a stabilit regulile pe care le urmezi?~n~Zero-ul care a devenit erou?~n~Sapa adanc si aceasta insula geme.~n~Sapa adanc pana cand ajungi la ~b~Severitatea~b~ ei.
@@ -6479,17 +6479,17 @@ ffeff13a	Nu se poate vorbi despre Unu.~n~~n~A vorbi inseamna a-l face un obiect,
 310f8d31	Uite cine s-a alaturat elitelor!
 317168fa	Iha! Miroase a cina!
 32b85b67	Nenorocitul asta o sa arate grozav pe peretele meu!
-32e23b62	Iote!
+32e23b62	I-haaa!
 334bd713	Cred ca a ajuns in paradisul cerbilor acum.
-348236a3	Continua sa omori si nu veti mai inceta sa castigati!
-34aeb47e	Dracu, esti un criminal certificat!
-3563edf5	Spune-mi, prietene, miros a benzina?
-36682dea	Esti orb, baiatule? Lasa-i pe cerbi in pace!
+348236a3	Continuati sa ucideti si nu va veti opri din castigat!
+34aeb47e	La naiba, esti un ucigas profesionist!
+3563edf5	Asculta, prietene, e benzina ce miros eu aici?
+36682dea	Esti orb, fiule? Lasa caprioarele in pace!
 36df6a62	Natura sigur e periculoasa, ghici ca ai demonstrat-o!
 37e01812	Efort solid, prietene, poti sa-ti tii capul sus.
-391e8285	Da-ti bine si hai!
-39a6b49f	Urca-te in sa, partener!
-39d88b69	Dracu, ai facut fiecare glont sa conteze!
+391e8285	Scutura-te de praf si hai sa mergem!
+39a6b49f	In sa, partnere!
+39d88b69	La naiba, chiar ai facut fiecare glont sa conteze!
 39fadd40	~sl:0:4.52~Presiunea e la fel de mare ca o platforma petroliera din Texas, dar recompensele?~sl:0~Ei bine, te vor face sa transpiri ca un pacatos la biserica doar gandindu-te la ele.
 3b4faddf	Ucidere cu trofeu confirmata!
 3e523053	Alege-ti locul.
@@ -6913,39 +6913,39 @@ ff8c2a67	Frate, ce nebunie! Un eveniment de extinctie certificat!
 5405351e	~sl:0:2.92~Lumea de dinainte pare un vis indepartat,~sl:0.42~Aveam o viata inainte de toate astea, stii...
 54892ca3	O alta incercare zadarnica a unui teanc patetic de carne animata.
 54f0fb52	Ziua patruzeci si doua, poate ca azi voi gasi raspunsurile la tot.
-55c8d282	Continua sa maceli! Poti!
-55d8d951	~sl:0:1.94~In the interest of public safety,~sl:0:3.09~retailerii multinationali locali vor ramane deschisi~sl:0~pentru confortul tau continuu. O zi placuta.
-55e5ee4a	Serios, cine a avut pe biletul de loterie un apocalips zombie?
+55c8d282	Continua macelul! Poti sa o faci!
+55d8d951	~sl:0:1.94~In interesul sigurantei publice,~sl:0:3.09~magazinele multinationale locale vor ramane deschise~sl:0~pentru confortul tau. O zi placuta.
+55e5ee4a	Serios, cine ar fi crezut ca o sa avem o adevarata apocalipsa zombie pe lista?
 56121777	Aparent sangeri pe-acolo jos.
-563abc21	~sl:0:3.79~Am realizat ca am proiectat prea multe pe tine,~sl:0.04:2.79~sperante, vise,~sl:0.05~cine imi imaginez ca esti sub tacere...
-564a6ba1	Ai pierdut timpul, si acum, din pacate, esti toast.
-5685efea	Cum am zis, iti trebuie toate piesele ca sa pui porcaria aia in functiune.
+563abc21	~sl:0:3.79~Mi-am dat seama ca am proiectat prea multe asupra ta,~sl:0.04:2.79~sperantele mele, visele,~sl:0.05~cine imi imaginez ca esti in spatele acelei taceri...
+564a6ba1	Timpul a expirat si, din pacate, esti istorie.
+5685efea	Cum am spus, ai nevoie de toate rotile dintate ca sa pui dracia aia in functiune.
 56ab879f	Nu... ciclul... nu poate fi intrerupt, cum e posibil?
-56f943c2	~sl:0:2.8~Stii, nu esti singurul blocat in bucla asta.~sl:0.27~Incearca cu adevarat de data asta, pentru binele nostru amandoua.
-570fd7a5	Super, asta-i a doua piesa!
+56f943c2	~sl:0:2.8~Sa stii ca nu esti singurul blocat in bucla asta.~sl:0.27~Incearca pe bune de data asta, pentru binele amandurora.
+570fd7a5	Super, asta inseamna doua roti dintate!
 57a055ad	Ratat inutil!
-57f2bc49	~sl:0:3.03~Te intrebi cine sunt, asa-i?~sl:0~Fara indoiala ma crezi insusi diavolul.
+57f2bc49	~sl:0:3.03~Presupun ca te intrebi cine sunt?~sl:0~Fara indoiala crezi ca sunt insusi diavolul.
 57fe5e22	Muritor jalnic, nu vei scapa din acest loc! Suferinta ta trebuie sa fie eterna!
-588474c6	~sl:0:3.06~Tot nu inteleg cum alearga oasele alea.~sl:0.43:2.73~Animate doar de vointa sau ceva de genul?~sl:0.07~Ok, probabil ma gandesc prea mult la asta.
+588474c6	~sl:0:3.06~Tot nu-mi dau seama cum se misca scheletele alea.~sl:0.43:2.73~Sunt animate doar de vointa sau cum?~sl:0.07~Ok, poate analizez eu prea mult situatia.
 58a65055	Nu pot sa spun ca nu sunt impresionat, continua cu ce faci!
-58c54c63	Piesa colectata, acum ajunge la liftul din zgaraia norului.
+58c54c63	Rotile dintate au fost colectate, acum mergi la liftul din zgarie-nori.
 58d43c71	Ai mai facut asta, nu-i asa?
-5ae46311	Pare ca e o zi innorata, cu nori, dar macar e uscat!
+5ae46311	Pare o zi mohorata, e noros, dar macar e uscat!
 5b72dd56	Accepta tortura!
-5bd74b54	Inteleg, esti doar actiune, fara dialog. Se vede.
+5bd74b54	Am inteles, esti omul faptelor, nu al vorbelor. Se vede.
 5c3260c8	Corpul tau muritor se destrama, dar eu persist.
 5c6d0e49	Mai e doar una. Aici se alege praful de obicei.
-5cb2fa6d	Ti-am zis, liftul nu merge fara roti dintate.
-5e35ff3e	Hei, tu, incearca sa nu mai murii!
-5eda2d8d	Crezi ca esti singurul care repeta asta. Nu esti singur.
-5ee309f5	Vindeca-te sau vei fi iar mancare pentru zombii!
-5f34ae96	Pune mana pe leac sau o sa ajungi iar mancare pentru zombie!
-5f578603	~sl:0:3.49~Simt ca urmeaza continuari,~sl:0.04~actionari care se agata avid de profituri mai mari, ma voi intoarce!
+5cb2fa6d	Vad nori de ploaie la orizont, asteapta-te la o ploaie serioasa.
+5e35ff3e	Ti-am spus, liftul nu merge fara rotile dintate care il pun in miscare.
+5eda2d8d	Hei, tu, incearca sa nu mai mori o data!
+5ee309f5	Crezi ca esti singurul blocat in repetitia asta? Nu esti singur.
+5f34ae96	Vindeca-te sau vei fi iar mancare pentru zombie!
+5f578603	~sl:0:3.49~Simt ca urmeaza continuari,~sl:0.04~actionari care ravnesc cu lacomie la profituri mai mari, ma voi intoarce!
 5f69e664	~sl:0:4.46~Aceasta ta sfida jalnica a devenit aproape o rutina.~sl:0~Previzibil. Plictisitor. Si, oh, atat de uman!
-5fb50d99	Ai roti dintate!
-6009fc06	A fost o fuga buna, dar poti mai bine!
+5fb50d99	Mai bine ai gasi niste provizii de sanatate.
+6009fc06	Ai gasit o roata dintata!
 6095a15a	Doua roti dintate jos, mai sunt patru de gasit.
-60c2eb0b	Doua trepte in jos, mai sunt patru de parcurs.
+60c2eb0b	Doua roti dintate colectate, mai sunt patru.
 61476337	~sl:0:3.8~Lasati orice speranta voi cei ce intrai aici,~sl:0.05:2.47~ca iadul e plin~sl:0~iar acum mortii sunt blestemati sa hoinareasca la infinit pe pamantul asta putred.
 63937668	Inteleg tacerea ta, stii... ai acea energie de "ocupat cu a nu muri".
 639c8645	~sl:0:1.61~Nicio extractie azi.~sl:0~Se pare ca vei primi in schimb 66'000 de megatoni de energie nucleara.
@@ -6992,36 +6992,36 @@ ff8c2a67	Frate, ce nebunie! Un eveniment de extinctie certificat!
 799cde8c	Arati destul de sifonat acolo jos.
 7c073400	Singura directie e in sus!
 7c8a671e	~sl:0:2.4~Mi s-a spus ca am un ton impacator, dar~sl:0:3.7~asertiv care a functionat bine la testele psihometrice ale publicului.~sl:0.63~Masele tot au intrat in panica...
-7ce24074	~sl:0:4.01~Acoperisul e plin de infectati, nicio sansa sa aterizam direct,~sl:0.03~tine-i pe loc in timp ce ne asiguram aterizarea.
-7cfd7bf2	Parea ca esti pe cale sa faci istorie... sau nu.
-7d275562	Zombii pot mirosi sangele tau, statul pe loc nu te va ajuta.
+7ce24074	~sl:0:4.01~Acoperisul e plin de infectati, nicio sansa sa aterizam imediat,~sl:0.03~tine-i la distanta in timp ce securizam aterizarea.
+7cfd7bf2	Se pare ca esti pe cale sa faci istorie... sau nu.
+7d275562	Zombii astia iti pot mirosi sangele, nu te ajuta cu nimic daca stai pe loc.
 7f0c34c0	Sase trepte. O ridicare. O sansa inainte ca orasul sa fie aplatizat.
-7ffc0068	~sl:0:3.21~Locuitorilor li se aminteste ca sunetele vocale si explozive~sl:0~au demonstrat ca cresc transmiterea.
+7ffc0068	~sl:0:3.21~Locuitorilor li se reaminteste ca vocalele si consoanele explozive~sl:0~au demonstrat ca sporesc transmiterea.
 811daa9e	Incearca din nou. Insist.
-81d28e35	De ce te imbunatatesti? Progresul incremental nu era in prezicerile!
-81d3e575	~sl:0:2~Se pare ca nu mai e curent la zgaraia norului,~sl:0~va trebui sa manevrezi liftul manual.
-82bff0d2	Gaseste vindecare repede!
-82e7f8c8	~sl:0:4.05~Imparat acest loc cand era plin de oameni bogati si doamne care aveau pisici vegane...~sl:0.22~Bai, cat de s-au schimbat lucrurile.
+81d28e35	De ce devii mai bun? Progresul constant nu era in profetii!
+81d3e575	~sl:0:2~Se pare ca s-a oprit curentul in zgarie-nori,~sl:0~va trebui sa actionezi liftul manual.
+82bff0d2	Gaseste repede ceva de vindecare!
+82e7f8c8	~sl:0:4.05~Imi amintesc locul asta cand era plin de tineri bogati si tipe vegane cu pisici...~sl:0.22~Mama, ce s-au mai schimbat lucrurile.
 82f91124	Iti multumesc pentru cooperare.
 83caf0ec	~sl:0:3.17~Intoarce zambetul pe dos si fa-ti partea.~sl:0.14~Arata vecinului tau ca iti pasa mentinand o expresie neutra sau ostila.
-83cbf770	Vindeca-te sau lucrurile vor ajunge ca in cealalta zi.
-83e1620a	~sl:0:3.98~Totusi... n-ai castigat aici, muritorule.~sl:0~Ca erai mai in siguranta in bucla, n-ai vazut tot ce pot!
-84007f22	~sl:0:1.87~Parea ca faceai asta usor...~sl:0.31~Pana cand nu ai fost inghitit de haitele de zombi.
-84356e3a	Pamantul este acum al meu si totul va arde pentru... eternitate.
-843e93f4	~sl:0:1.91~Alta zi, acelasi scop:~sl:0:3.02~Gaseste cele sase trepte si ajunge la zgaraia norului pentru extractie~sl:0~inainte ca militarii sa distruga complet acest loc.
+83cbf770	Vindeca-te, altfel o sa patesti ca data trecuta.
+83e1620a	~sl:0:3.98~Totusi... n-ai castigat aici, muritorule.~sl:0~Pentru ca erai de fapt mai in siguranta in bucla, n-ai scapat de mine!
+84007f22	~sl:0:1.87~Parea ca faceai asta cu usor...~sl:0.31~Pana cand ai fost inghitit de haitele de strigoi.
+84356e3a	Pamantul este acum al meu si totul va arde... pe vecie.
+843e93f4	~sl:0:1.91~Alta zi, acelasi scop:~sl:0:3.02~Gaseste cele sase roti si ajunge la zgarie-nori pentru extractie~sl:0~inainte ca armata sa distruga complet acest loc.
 86570947	~sl:0:3.33~Chiar te pregatesti pentru ceva mare!~sl:0.29~Hei, doar incerc sa ofer feedback motivational, atata tot.
-86e79412	~sl:0:4.35~te rugam sa consulti un medic pentru optiuni de incinerare asistata.~sl:0.2~Simptomele incluzand: palme transpirate, lipsa de aer,
+86e79412	~sl:0:4.35~te rugam sa consulti un medic pentru optiuni de incinerare asistata.~sl:0.2~Simptomele includ: palme transpirate, lipsa de aer,
 86eca17e	Presupun ca poti vorbi. Doar alegi sa nu o faci.
-86f26353	Ai reusit asta inainte, nu strica acum colectand ultima treapta.
+86f26353	Ai mai reusit asta inainte, nu o da in bara la colectarea ultimei roti.
 88dd4e90	Un pas mai aproape de supravietuire.
 8992af6f	Ai reusit! Am o bere rece care te asteapta, ti-o meriti.
-89952699	~sl:0:3.56~Cate ore ai petrecut in regatul meu infernal?~sl:0.18~Deconecteaza-te... recucereste-ti existenta jalnica.
-8a479686	Data trecuta cand ai ajuns atat de aproape ai gresit groaznic, poate nu mai face asta.
-8a91bc1b	E un masacru total acolo jos, sper doar sa fie sange de zombie!
-8aae0365	~sl:0:2.54~probabil ca m-ai recunoscut din anunturile de sanatate~sl:0.04~la inceputul izbucnirilor.
-8ac3ef08	Se pare ca esti transformat in praf radioactiv... iar.
+89952699	~sl:0:3.56~Cate ore ai petrecut in taramul meu infernal?~sl:0.18~Scoate-l din priza, deconecteaza-te... recupereaza-ti existenta jalnica.
+8a479686	Data trecuta cand ai ajuns atat de aproape ai dat-o in bara rau de tot, poate nu mai faci asta.
+8a91bc1b	E o baie de sange totala acolo jos, sper sa fie doar sange de zombie!
+8aae0365	~sl:0:2.54~probabil m-ai recunoscut din anunturile de sanatate~sl:0.04~de la inceputul epidemiei.
+8ac3ef08	Se pare ca esti transformat in praf radioactiv... din nou.
 8b5df1cf	Ce mai astepti?
-8bd09b31	~sl:0:7.39~Si totusi te intorci. Totusi crezi. Totusi speri zadarnic.~sl:0.04~Ar fi fermecator daca nu ar fi atat de absolut inutil.
+8bd09b31	~sl:0:7.39~Si totusi te intorci. Totusi crezi. Totusi speri in zadar.~sl:0.04~Ar fi fermecator daca n-ar fi absolut inutil.
 8c3634ba	Bine, ai ajuns. E timpul sa scapam in sfarsit din groapa asta de rahat!
 8def43fa	Iti multumesc pentru cooperare.
 8e63e377	Acoperisul e fierbinte. Va trebui sa-l cureti inainte sa ne gandim macar sa aterizam.
@@ -7047,12 +7047,12 @@ ff8c2a67	Frate, ce nebunie! Un eveniment de extinctie certificat!
 9ac933f4	Cu o asemenea cursa, ai fi nebun sa renunti acum.
 9b2dc127	Ai ajuns prea departe... asta nu era in calculele mele.
 9b3e150f	Bine, faci progrese.
-9bb69101	Bombe spre Freedom City, cred ca asta e adio pentruocamdata...
-9cacb241	~sl:0:1.98~Nu-mi place tacerea, stii...~sl:0.05:2.31~Am vorbit cu companie mai proasta.~sl:0.02~E ceva linistitor la asta.
+9bb69101	Bombe pe drum spre Freedom City, cred ca asta e adio pentru moment...
+9cacb241	~sl:0:1.98~Stii ca nu ma deranjeaza tacerea...~sl:0.05:2.31~Am vorbit si cu companie mai proasta.~sl:0.02~E ceva linistitor la ea.
 9df762e6	Te descurci bine. Relativ vorbind.
 9e16b780	~sl:0:3.86~Orice activitate sexuala necontrolata va fi pedepsita aspru.~sl:0.09~Masturbarea solo sau prin Speed Chat este puternic incurajata.
 9eade3d3	Pune-te pe genunchi, pacatnicule.
-9f671643	~sl:0:3.65~nu vom auzi niciodata o piesa de muzica care sa nu fi compusa deja,~sl:0.12~nu vom vedea niciodata un film care sa nu fi filmat deja...
+9f671643	~sl:0:3.65~nu vom auzi niciodata o piesa muzicala care sa nu fi fost deja compusa,~sl:0.12~nu vom vedea niciodata un film care sa nu fi fost deja filmat...
 9fead59b	~sl:0:5.35~Am trecut prin multe. Sau cel putin prin diferite versiuni ale multora.~sl:0.44~Simt ca te cunosc deja.
 a0a24139	~sl:0:1.8~Stii, cand m-am gandit la iad,~sl:0:2.83~nu ma asteptam sa fiu blocat intr-un ciclu nesfarsit~sl:0:4.43~privindu-ti creierii fiind devorati la finalul fiecarei zile.
 a0bc6994	~sl:0:3.62~Cetatenii sunt sfatuiti sa isi continue spalatul regulat pe maini,~sl:0:3.07~sa mentina o distantare anti-sociala stricta,~sl:0~si sa neutralizeze pe loc orice persoana infectata.
@@ -7060,14 +7060,14 @@ a1a52d78	Nu-mi vine sa cred cat de bine ai facut din prima incercare. Pur si sim
 a1e4837c	~sl:0.59:3.55~Trebuie sa apelezi la surse externe pentru ajutor.~sl:0.02:5.08~O prezenta divina, asa-zisa... un ghid de un fel, poate.~sl:0.11~Scria in brosura ca regatul meu este etern!
 a22d9f6e	Te relaxezi acolo jos?
 a39b7dda	Nu erai menit sa intelegi eternitatea. Doar sa o suporti, sa suferi pentru mine.
-a4404589	Stii... uneori e cam singuratic doar eu vorbind.
+a4404589	Stii... uneori e cam ciudat cand doar eu vorbesc singur.
 a4c320f7	~sl:0:4.54~Oricum, cred ca cultura era deja dusa pe rapa in ultimii douazeci de ani,~sl:0.06~asa ca poate asta e chiar o binecuvantare.
 a4db05b6	Se pare ca va ploua azi... bine pentru rate, presupun.
 a5e44dbf	Simt ca o sa reusesti de data asta.
 a5ee178b	~sl:0:1.66~Nu mai e curent la High-Rise,~sl:0~liftul spre punctul tau de extractie va trebui manevrat manual.
-a6658372	E o zi noua; si am un presentiment bun despre asta...
+a6658372	E o zi noua si am un presentiment bun in legatura cu asta...
 a66b4963	Frumos, un pinion! Stii ce ar fi si mai bine? Sase pinioane, gaseste restul.
-a701a243	Esti pe drum bun in aceasta runda, hai sa pastram momentumul!
+a701a243	Esti pe un drum bun in runda asta, hai sa tinem ritmul!
 a75f524e	~sl:0:3.31~Solul absoarbe adanc din specia ta,~sl:0.08~si totusi, te intorci sa-l hranesti cu si mai multa carne!
 a76a5a4b	~sl:0:4.25~Hai, trezirea la munca, ia pinioanele, ajunge sus~sl:0~si hai sa te scoatem de aici inainte sa transforme locul intr-un crater nuclear.
 a9f1b276	Continua asa si liftul va fi operational in scurt timp!
@@ -7075,15 +7075,15 @@ aa7074fe	Se pare ca se apropie o furtuna. Vor auzi mai putin. Tu vei auzi mai pu
 aaf21d3b	~sl:0:4.93~Cum e posibil? Ciclul s-a rupt cu adevarat.~sl:0.24~Dar stii ca exista cicluri mai profunde decat acesta!
 ab461281	Treaba buna!
 abc440af	~sl:0:3.15~Am zis ca iti trebuie pinioane ca sa misti chestia aia.~sl:0.01~Gaseste-le imprastiate prin oras.
-ac62d727	Aia a avut sens, hai sa mai mergem o data.
+ac62d727	Runda asta a avut sens, hai din nou.
 ac80e391	~sl:0:2.68~Aceasta incercare merge prea bine.~sl:0.29~Nu te teme, totusi, slujitorii mei te vor sfasia!
 ad292fe0	Acoperisul e incins. Curata zona.
-ad74347c	Daca armele nucleare nu te ia, radiatia care modifica ADN-ul te va face praf... pa!
+ad74347c	Daca bombele nucleare nu te iau, radiatiile care modifica ADN-ul o vor face... pa!
 ae2d85d9	Seria asta de victorii se incheie aici!
 ae4b12d1	~sl:0:4.91~Cumva crezi naiv ca de data asta va fi altfel!~sl:0~Eu sunt etern si taramul asta e doar al meu.
-aeeb00f8	Timpul e pe sfarsite, asa ca misca-te, gaseste pinioanele alea si hai sa te scoatem de aici.
+aeeb00f8	Esti pe contracronometru, asa ca misca-te, gaseste rotile alea si hai sa te scoatem de aici.
 af8456ab	~sl:0:2~Sase pinioane ar trebui sa fie de ajuns ca s-o pui in miscare.~sl:0.05~Daca vrea Dumnezeu, le gasesti prin oras.
-afcb07aa	Tine-te putin, securizam aterizarea.
+afcb07aa	Mai rezista putin, suntem in plin proces de asigurare a aterizarii.
 b0c3224e	Ei bine... nu a mers prea bine.
 b181a7ba	N-am mai vazut pe nimeni ajungand atat de aproape din prima incercare... incredibil!
 b1dc1d51	Tic-tac, nu vreau sa ajungi praf radioactiv acolo jos.
@@ -7096,16 +7096,16 @@ b58c462b	Misca-te acolo jos.
 b5a6614e	Acum, neamul vostru trebuie sa sufere pentru totdeauna!
 b634fe35	~sl:0:6.01~O eroare in proiectul tau jalnic, un reflex fara rost,~sl:0.41:4.12~poate ca chiar sunteti descendenti din namol primordial~sl:0~asa cum copiii mei si-au pacalit semenii sa creada.
 b6ad295a	~sl:0:2.62~Sanse mari de ploaie pe afara astazi,~sl:0.08~sper ca ti-ai luat umbrela.
-b7a3ebe0	Prima viteza colectata!
-b8424a18	Rachete vin, mai multa bafta data viitoare, cred.
-b91749a3	nu mai juca niciodata un joc nou lansat... vreodata... ce trist, pe bune.
-b9741626	Pateticule, realizeaza ca esti blocat aici pentru eternitate.
+b7a3ebe0	Prima roata colectata!
+b8424a18	Vin rachete nucleare, mai mare norocul data viitoare, cred!
+b91749a3	sa nu mai joci niciodata un joc nou lansat... vreodata... ce trist, pe bune.
+b9741626	Jalnicule, realizeaza ca esti blocat aici pentru eternitate.
 b98dfe92	~sl:0:1.11~Un elicopter se apropie.~sl:0:1.9~Ia cele sase piese si ajungi pe acoperis~sl:0~inainte ca armata sa stearga oficial Freedom City de pe harta.
 b9ae18c2	~sl:0:4.33~Progres treptat, despre asta e vorba.~sl:0~Astfel, pana si esecul incepe sa para productiv.
 b9b31bd4	Stii ca singura modalitate de a rupe acest ciclu este sa accepti in sfarsit infrangerea.
 b9f135b9	~sl:0:3.36~Gaseste sase pinioane prin oras ca sa folosesti panoul manual al liftului~sl:0~spre punctul de extractie.
 ba80e4dd	Nu arati prea bine, nu uita sa te vindeci.
-bb632044	Crezi cu naivitate ca poti invinge acest ciclu de tortura!
+bb632044	Crezi cu naivitate ca poti cuceri acest ciclu de tortura!
 bba8adf8	Mai respiri? Bine. Ia rotile dintate si mergi la blocul turn.
 bbd8cbe5	Asta da! Cea mai buna performanta de pana acum. Esti in forma maxima azi.
 bda6e474	~sl:0:2.57~Cum ziceam, e luat curentul la blocul turn.~sl:0~Ai nevoie de pinioane ca sa misti hidosenia aia, spor la vanatoare.
@@ -7114,11 +7114,11 @@ be9f1219	~sl:0:3.61~Focarul Korax-66 face ravagii in Freedom City,~sl:0.16~trans
 bf009e1e	Fii pregatit, se vede o furtuna la orizont.
 c02783de	Vino, muritorule, am atatea privelisti grozave sa-ti arat.
 c030def4	Roata dintata colectata, mai sunt cateva si liftul va fi functional.
-c0d43c4a	Se vede treaba ca masurile de izolare contra virusului au esuat catastrofal.
+c0d43c4a	Se vede treaba ca masurile de izolare a virusului au esuat catastrofal.
 c1992b46	Te descurci... mai ai putin.
 c4799abe	Speranta, un defect atat de jalnic al speciei tale.
 c4a2d767	Mai bine ti-ai bandaja ranile acum.
-c6577827	Rachete nucleare pe drum spre Freedom City, nicio sansa de scapare acum.
+c6577827	Rachete nucleare pe drum spre Freedom City, nicio sansa de extractie acum.
 c657b446	Iti voi sfasia sufletul!
 c75f652e	~sl:0:3.38~Studiile avizate demonstreaza ca apocalipsa zombilor nu este in niciun fel~sl:0~o forma de pedeapsa divina asupra umanitatii pentru starea ei cazuta.
 c7beb2bb	~sl:0:3.61~Incercarile tale jalnice de evadare nu ma deranjeaza.~sl:0.06~Acest ciclu de tortura este etern!
@@ -7137,14 +7137,14 @@ cf2398bd	~sl:0:2.9~Intelegem ca viata alaturi de infectati poate fi dificila.~sl
 cfa9b521	~sl:0:2.39~Gata, cred ca ai priceput pana acum.~sl:0.02:3.64~O sa o las mai moale cu motivatia asta evidenta, dar sincer,~sl:0.31~bafta multa. Am incredere in tine.
 d006bae8	Asta a fost ultima, acum fugi la lift.
 d055abda	~sl:0:3.07~Asta a fost zona de carantina, saracii oameni...~sl:0.42~Liftul spre blocul turn este aproape.
-d0d6cfe9	~sl:0:4.32~Nu a fost sa fie sa supravietuiesti in acest taram, vierme jalnic.~sl:0~Sti-ti locul si mori... din nou!
+d0d6cfe9	~sl:0:4.32~Nu a fost sa fie sa supravietuiesti in acest taram, vierme jalnic.~sl:0~Ia-ti locul si mori... din nou!
 d18f064f	~sl:0:3.53~Credeam ca cel mai rau lucru de aici e chiria in crestere,~sl:0.15~se pare ca n-am destula imaginatie.
-d1a24cc2	S-a schimbat ceva. Nu mai adapta, eu voi actualiza codul sursa!
+d1a24cc2	S-a schimbat ceva. Nu te mai adapta, ca eu doar voi actualiza codul sursa!
 d238c7ab	Esti doar jucaria mea in acest iad, vei muri pentru totdeauna in acest loc.
 d2719876	~sl:0:2.06~Tine minte, ai un termen strict.~sl:0:5.22~Interventia militara va steriliza zona cand expira cronometrul...~sl:0.32~si prin sterilizare, ma refer la bombardarea intregului oras.
 d2cd73bc	Esti pe moarte... gaseste sanatate.
 d2da0a9c	Am un presentiment bun pentru asta...
-d30cce2d	Ne putem atera aproape, continua!
+d30cce2d	Aproape am aterizat, continua!
 d494f4d8	~sl:0:2.23~Gaseste niste pinioane prin oras si adu-le aici.~sl:0.11~Cu putin noroc o poti pune din nou in miscare.
 d5cf5938	~sl:0:1.53~Locuitorii din Freedom City.~sl:0.28~Toate afacerile neesentiale trebuie sa ramana inchise pana la alte ordine.
 d67e0e4a	~sl:0:3.99~Poate doar spune ca e mai important drumul decat destinatia.~sl:0.36~Amandoi ne putem preface ca e adevarat.
@@ -7155,7 +7155,7 @@ d8cde842	Strange pinioanele, apoi car-te de aici cu masina.
 d9273890	~sl:0:2.2~Urmatorul mesaj este un anunt de sanatate publica.~sl:0.01~Daca experimentezi oricare dintre urmatoarele simptome,
 d9580d7f	~sl:0:2.94~locuitorii sunt acum obligati sa poarte o masca in plus~sl:0:3.1~pe langa protocolul actual cu cinci masti.~sl:0.38~Multumim pentru cooperare.
 d9a636db	~sl:0:5.44~Roata se invarte, carnea putrezeste, iar tu tot persisti.~sl:0.08~Admirabil, dar inutil si jalnic.
-d9d633b9	Nu am auzit nicio vorba de la tine pana acum. Asta e o rezerva impresionanta...
+d9d633b9	Nu am auzit un cuvant de la tine pana acum. Asta da retinere...
 daca7547	~sl:0:3.68~Imposibil, asta nu facea parte din profetie!~sl:0.13~Scribii au zis tortura eterna! Tortura eterna!
 db5817cd	Vizibilitate slaba azi, asteapta-te la ceata densa.
 dc702040	~sl:0:3.76~Cetatenilor li se reaminteste ca interventia timpurie salveaza vieti.~sl:0.1~Interventia tarzie necesita semnificativ mai multa munitie.
@@ -7781,7 +7781,7 @@ fabe4c35	ramanand doar un singur drum inainte... sa urmez lumina.
 45a62866	Nu doar ca iti permite sa fii legat cuantic de aceasta linie temporala,
 46a6a542	Deja suprascriu protocoalele de securitate locale. Tine pozitia, Capitane.
 474c9842	Secventa de lansare Battle Pod: In functiune.
-479bd6bd	Rahat, a fost cam murdar.
+479bd6bd	Dracu, a fost cam urat.
 479dfca1	Niciun viitor detectat. Niciun viitor detectat. Niciun viitor... nici trecut.
 482b7b8d	M-ai nimerit perfect. Fara probleme. Eu rezolv!
 486c18eb	~sl:0:4.68~Distrus de rachetele WolfStrike, acum inlocuit cu Chrono Fist.~sl:0.41~Un sacrificiu necesar si o imbunatatire.
@@ -7789,49 +7789,49 @@ fabe4c35	ramanand doar un singur drum inainte... sa urmez lumina.
 48e49470	Schelet: ranforsat.
 4c39d935	Timp bine petrecut!
 4e0f318d	Bine, eu rezolv!
-4f12f043	Anomalie necunoscuta in escaladare.
+4f12f043	Anomalie necunoscuta in amplificare.
 4f320bc9	Controlul predictiv DominiCorp... terminat. Modulele de precognitie complet oprite.
 4f3bb515	Algoritmul nu s-a asteptat la asta.
 511b1cc5	Pleci asa de devreme, Capitane?
-5126f26e	Asta-i ce numesc eu o resetare dura.
+5126f26e	Asta da resetare fortata.
 5129687a	Stabilizatoare Chrono online.
-518af405	Trebuia sa ramai la adapost.
+518af405	Trebuia sa ramai sub pamant.
 51fc36f7	Regele gunoiului, detronat.
 52995f30	Pierdere de eficienta: Neglijabila.
-52dd4dc8	~sl:0:2.85~Dracu, detectez rachete WolfStrike in drum spre pozitia ta.~sl:0.21~Rapid, traverseaza podul ala!
+52dd4dc8	~sl:0:2.85~La naiba, detectez rachete WolfStrike in zbor spre pozitia ta.~sl:0.21~Repede, traverseaza podul ala!
 53b576de	~sl:0:1.64~Pari ca ai tot ce-ti trebuie,~sl:0.2~da-te inapoi in interior daca vrei sa mai discutam.
 53c6dc73	~sl:0:2.98~Dar lasand gluma, n-ai si tu niste techmecherii pe aici?~sl:0.27~Cu blasterul asta chiar n-am ce face.
-54227fe3	Hai, nenorocitilor palizi!
+54227fe3	Hai, ciudatilor palizi!
 55243771	Ce-i cu Tangential Uplink?
 55aece77	Riscul de reactie temporala: in limite acceptabile.
-566f8291	Inca mai stai pe frecarea nervilor si misca-te!
+566f8291	Misca-te odata si nu mai sta la taine!
 56c6316d	Na... doar o zgarietura.
-571b30dd	Timpul de reactie a crescut cu sasezeci si sase de procente.
+571b30dd	Timpul de reactie a crescut cu saizeci si sase la suta.
 57284872	Bum. Da-mi Chronosul ala bun.
 5750c13f	Un pierdut de grad militar.
-5784eec9	Trage-ti sufletul, robotule.
+5784eec9	Stai la distanta, robotule.
 57eb397f	Coliziune cu terenul iminenta. Pregateste-te pentru impact.
 5905cdd8	Ca sa salvezi o gramada de vieti, inclusiv pe cele ale camarazilor tai cazuti la datorie.
 5918dace	Dur, da?
 59a450be	Pusca cu tevi!
 59f9bc06	~sl:0:1.13~Ok.~sl:0.66:1.56~Unde dracu sunt?~sl:0.48:1.39~Ce fac aici?~sl:0.34~Si ce s-a intamplat cu bratul meu?
 5a8ef5df	Asta-i marfa buna.
-5cac9b41	Un nucleu de rezerva a suferit daune semnificative.
+5cac9b41	Un al cincilea nucleu a suferit daune majore.
 5d0dead8	Da' de-aia! Suntem o echipa de milioane; tu cu tehnologia ta si eu spargand tot ce zboara prin aer. Deci, ce urmeaza?
 5d2f791b	Nucleul ramas a suferit daune semnificative.
 5d5bdf00	Din pacate, soarta lor ramane neclara. De asemenea, vei avea nevoie de mai mult decat noroc acolo unde mergi, Jack,
 5d745186	Considera garantia expirata.
-5e1a801e	Incalcarea integritatii nucleului. Daune localizate.
-5e6b56f8	Ai fost sters de pe fata pamantului, puiule.
+5e1a801e	Breasa in integritatea nucleului. Daune localizate in curs.
+5e6b56f8	Ai fost sters, putoiule.
 5edcb848	Fara probleme. Eu rezolv!
-5f58f266	Un cosmar supra-populat, hiper-supravegheat si totalitar... suna cam confortabil.
-5fd09090	Un mutant in minus de ingrijorat.
+5f58f266	Un cosmar suprapopulat, supravegheat totalitar... suna extrem de confortabil.
+5fd09090	Un mutant in minus de care sa-ti faci griji.
 6092de3f	~sl:0:4.29~Odata activat, incetineste timpul si poate si alte efecte;~sl:0.09~e o tehnologie experimentala, pana la urma.
 61879e3e	Am inteles. Ne vedem pe partea cealalta, Comandante.
-62019dc7	Inapoi de la moarte. Si suparat nevoie mare.
+62019dc7	Inapoi din morti. Si extrem de furios.
 62169df5	Nu asta era linia temporala pe care o doream.
 6231e17d	~sl:0:2.98~Dar serios, ai vreo tehnologie misto pe aici?~sl:0.27~Asta nu prea face fata.
-628c79fe	~sl:0:0.91~Acum ca pomenesti,~sl:0~in graba nu ti-am zis despre puterea ChronoFist-ului.
+628c79fe	~sl:0:0.91~Acum ca veni vorba,~sl:0~in graba mea n-am apucat sa-ti zic de puterea ChronoFist-ului.
 634396ab	Sper ca aveai fisa dentara.
 63896a2c	Cronomul stabilizat. Se initiaza saltul.
 646e4cbd	E tot ce ai?
@@ -7919,66 +7919,66 @@ fabe4c35	ramanand doar un singur drum inainte... sa urmez lumina.
 8aeded75	Frumos. Mai mult antrenament cu tinta.
 8af87efe	Miros a droguri si disperare aici, hai sa oprim productia.
 8b5a4774	Munca excelenta, Hoffman.
-8b68197a	Nucleul de urgenta in timp stabilizat.
+8b68197a	Nucleul de supratensiune temporala este stabilizat.
 8b7bf0bf	La dracu... asta o sa lase o cicatrice.
 8b82d37d	Un al patrulea nucleu a suferit daune semnificative.
-8bd724da	Misca-te. Traverseaza podul din fata. Ajungi in Camera de Legatura Temporala.
+8bd724da	Misca-te. Traverseaza podul din fata. Ajunge in Camera de Conexiune Temporala.
 8bef30c7	Se pare ca garantia ta a expirat cu adevarat.
-8bf6cda8	Dracu, a durut.
+8bf6cda8	Naiba, a durut.
 8c7eaef5	A fost dreptate, razbunare sau doar mentenanta?
 8cbaef27	Hoffman, du-te la punctul de evacuare, acum!
 8ccf8a9e	Locul miroase a canalizare, rahat si promisiuni desarte.
 8d55cf8c	~sl:0:4.29~Odata activat, incetineste timpul si poate si alte efecte;~sl:0.09~e o tehnologie experimentala, pana la urma.
 8df39435	Eliminat definitiv!
 8e03cf93	Voi continua...
-8e415b5a	Pe scurt, trage-le dracu pana devin roz.
+8e415b5a	Pe scurt, ciuruieste-i pana cand se fac roz.
 8e5caf2f	Fiecare viata din oras urmarita, supravegheata si stocata chiar aici...
 8eaba703	Defectiune catastrofala iminenta.
 8f3742be	Stabilirea unei legaturi crono-temporale... Pregatirea formarii starii relative cuantice... initierea colapsului functiei de unda multidimensionala.
-8f3fbb98	Da' varsta buna, asta voiam sa zic! Hai sa ne apucam!
+8f3fbb98	A dracu', bine de tot! Hai s-o facem!
 901c22e2	Integrare Chronos Fist: in curs de desfasurare.
-908e56cf	M-a cam pusa rau asta.
-90a627e3	Am un puternic sentiment de deja vu.
+908e56cf	Asta m-a pus la pamant rau de tot.
+90a627e3	Am un sentiment puternic de deja-vu.
 90c1d8e9	~sl:0:1.93~Vad ca esti om cu o misiune, Capitane.~sl:0.34~Nu iti mai pierd timpul.
-913d2c1b	Usa e deschisa! Enforcerii m-au blocat. Nu pot sa ma descurc cu chestia aia unul la unul.
+913d2c1b	Usa e deschisa! Garzile m-au tintuit la pamant. Nu ma pot pune de unul singur cu chestia aia.
 9147a6d4	Strategia e pentru pierzatori. Eu am gloante.
 914fabe4	Cum trec de usa asta blindata?
 9228ea74	Risc de reactie temporala: in limite acceptabile.
 9319edbd	Protocol de augmentare: complet.
 932afa3f	Super, asta ar trebui sa ajute.
-9345c0ba	Afirmativ, merg spre evacuare.
-9360bfa2	Mai multa mizerie pentru groapa de gunoi.
-93b338ef	Am inteles. Urmeaza?
-94a02f8b	Mi-ar prinde niste intariri in Sectorul Zero-Sase-Theta! Ma aude cineva?
-94aca429	Detectata o a treia brese in integritatea miezului.
+9345c0ba	Afirmativ, merg spre extractie.
+9360bfa2	Inca niste fiare pentru groapa de gunoi.
+93b338ef	Am inteles. Ce urmeaza?
+94a02f8b	Mi-ar prinde bine niste intariri in Sectorul Zero-Sase-Theta! Ma aude cineva?
+94aca429	Detectata o a treia bresa in integritatea miezului.
 94ecd070	Prezi-o pe asta, dobitocule.
-950b967f	Am citit cateva romane ieftine despre asta.
-965341f4	Concentreaza-te. N-avem timp de plans. Punctul de recunoastere e mai inainte. Trebuie doar sa curatam drumul.
+950b967f	Am citit cateva chestii SF ieftine despre asta.
+965341f4	Concentreaza-te. N-avem timp de jelit. Punctul de recunoastere e in fata. Trebuie doar sa ne facem loc.
 97402000	~sl:0:2.82~Esti depasit numeric, depasit prin manevre si depasit la arme.~sl:0.1~Capitan Hoffman. Mergi spre vest. Acum.
-97b5cc84	Decelerarea a ce mai e si asta?
-97e0521b	Concentreaza-te. Nu avem timp de pierdut. Punctul de recunoastere e in fata. Trebuie doar sa curata un drum. Incep sa am un presentiment nasol.
+97b5cc84	Decelerarea a ce anume?
+97e0521b	Concentreaza-te. Niciun minut de pierdut. Punctul de recunoastere e in fata. Trebuie doar sa ne facem loc. Incep sa am un deja-vu ciudat.
 98e5c485	Ce naiba? Iar aici? Am murit...
-99f769a1	Dracu, asta va lasa o adancitura.
+99f769a1	Dracu, asta o sa lase o adancitura.
 9a196913	Nu numai ca iti permite sa fii legat cuantic de aceasta cronologie,
 9ab4b846	Asta e tot. Pentru moment.
 9b1a0f64	La timp!
 9b79a7f2	Daca saracia ar avea un miros, asta ar fi el.
-9ba60eb8	Dracu... E Kala. O sa platesti pentru asta, DominiCorp.
+9ba60eb8	La naiba... E Kala. O sa platesti pentru asta, DominiCorp.
 9bc3c9c9	~sl:0:2.62~In plus, pariez ca preferi sa sari peste stiinta~sl:0~si sa te intorci la impuscat si ucis.
 9c9fcfdc	Se pare ca scorul tau de credit social a ajuns la zero.
-9cb531b8	Sarpe viclean e la pamant.
+9cb531b8	Ticalosul alunecos e la pamant.
 9cf7a757	Nexus temporal... anulat.
 9d754496	Motorul principal a cedat. Stabilitatea reactorului: critica.
-9dc67c4d	Mai putine secunde pe ceas!
+9dc67c4d	Inca niste secunde pe ceas!
 9ec6bc77	Asta e imposibil! Sunt prea multi... Se pare ca aceasta noua cronologie e si mai praf ca ultima!
-9f2f6509	Picioare rapide. Totodata, o povara.
-a005d18c	Bine. Mai e un lucru... cine esti, ma?
-a04b5977	Resturi se aduna.
+9f2f6509	Picioare sprintene. Dar tot o povara.
+a005d18c	Bun. Inca ceva... tu cine naiba esti?
+a04b5977	Se aduna fiarele.
 a07d0515	Asta e aproape... terapeutic.
 a1359d2b	~sl:0:2.14~Nu prea te incurci in vorbe, n-ai chef, Capitane?~sl:0.57:1.61~Sunt sigur ca o sa te descurci.~sl:0.37~Ajungi la urmatoarea camera de uplink si mai vorbim mai tarziu.
 a15c5cd9	Timpul s-a scurs.
 a20becb7	Mananca plumb, gunoiule.
-a2451d33	Boo-yah! Aia de la DominiCorp n-au avut nicio sansa!
+a2451d33	A dracu'! Ticalosii aia de la DominiCorp n-au avut nicio sansa!
 a2bec85a	Camera curata. Cine urmeaza?
 a2c169d2	Pe scurt, Jack... te trimit inapoi la f...
 a3055c02	Un pas mai aproape...
@@ -7988,10 +7988,10 @@ a506e5e1	Traverseaza podul din fata ca sa ajungi in cartierul rezidential. Ai gr
 a54ddc24	~sl:0:1.25~Traverseaza cartierul sarac.~sl:0.16:1.55~DominiCorp evita zona,~sl:0:2.28~dar e un raion de razboi cu hapsani.~sl:0.2~Te vor jupui pentru piese. Asteapta-te la violenta extrema.
 a8608786	Integritatea structurala a Core Six este puternic compromisa.
 a87b2c24	Dar cu compusi experimentali si procesare avansata de date, se apropie de o prezicere adevarata.
-a93211c3	Hoffman! Ma auzi Hoffman? Jack, intra! Hoffman!
+a93211c3	Hoffman! Ma auzi, Hoffman? Jack, raspunde! Hoffman!
 a9434385	Acasa, dulce iad.
 a94cf5b2	Stabilizatoarele crono sunt online.
-a9a686d8	Sa reluam de unde am lasat.
+a9a686d8	Hai sa continuam de unde am ramas.
 a9cd57ba	Doar o rana superficiala.
 a9e36a63	Inca o piesa scoasa din joc.
 ac631996	Chiar te rog!
@@ -8077,12 +8077,12 @@ dc34f15f	Jegosul a aparut de nicaieri.
 dd66bf15	Trage intai. Intreaba... niciodata.
 dd76d0fe	Metal la exterior, putregai la interior.
 de02d7d4	Te am, Comandante. Misiunea asta e cruciala.
-debe18a9	Asta se baga in algoritmul lor universal ca sa livreze pastile si propaganda la fix pentru cetateni.
-def19d0d	Pleci atat de repede, nenorocitilor? Data viitoare aduceti o armata mai mare!
+debe18a9	Asta e introdus in algoritmul lor universal ca sa livreze pastile si propaganda cetatenilor in timp real.
+def19d0d	Plecati asa repede, ma-n mortilor vostri? Data viitoare aduceti o armata mai mare!
 df2dc29f	N-am nevoie de un plan... am gloante.
 df4c5dea	Jack!
-df7a240e	Bine facut, Capitane. Stiam ca ai in tine.
-e005dc98	Hai, sa plecam!
+df7a240e	Foarte bine, Capitane. Stiam ca ai sange in instalatie.
+e005dc98	Hai, plecam!
 e13b1a16	Hei, monstrule drogat; incearca sa te feresti de asta!
 e14951c2	Moare, caine!
 e17fe995	Taci din gura, imbecilule!
