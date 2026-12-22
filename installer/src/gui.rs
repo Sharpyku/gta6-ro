@@ -105,7 +105,7 @@ const ID_BTN_INSTALL: isize = 104;
 const ID_BTN_DIAG: isize = 105;
 const ID_BTN_UNINSTALL: isize = 106;
 const ID_EDIT_LOG: isize = 107;
-const ID_BTN_TIKTOK: isize = 108;
+const ID_BTN_PROJECT: isize = 108;
 const ID_BTN_GITHUB: isize = 109;
 const ID_LBL_TITLE: isize = 110;
 const ID_LBL_SUB: isize = 111;
@@ -849,7 +849,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "Instalator automat, update si diagnoza  •  572.131 texte offline  •  by Ciprian Simion",
+                "Instalator automat, update si diagnoza  •  572.131 texte offline  •  Editia Sharpyku",
                 0,
                 24,
                 42,
@@ -1076,20 +1076,20 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "BUTTON",
-                "TikTok @cipriansimi (Ghid && Suport)",
+                "Editia Sharpyku (GitHub)",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 24,
                 628,
                 245,
                 30,
-                ID_BTN_TIKTOK,
+                ID_BTN_PROJECT,
                 font_body,
                 dpi,
             );
             create_ctrl(
                 hwnd,
                 "BUTTON",
-                "GitHub Releases (Versiuni noi)",
+                "Versiuni originale",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 280,
                 628,
@@ -1277,7 +1277,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 (ID_BTN_INSTALL, BN_CLICKED) => do_install(hwnd),
                 (ID_BTN_DIAG, BN_CLICKED) => do_diagnose(hwnd),
                 (ID_BTN_UNINSTALL, BN_CLICKED) => do_uninstall(hwnd),
-                (ID_BTN_TIKTOK, BN_CLICKED) => open_url(hwnd, "https://www.tiktok.com/@cipriansimi"),
+                (ID_BTN_PROJECT, BN_CLICKED) => open_url(hwnd, "https://github.com/Sharpyku/gta6-ro"),
                 (ID_BTN_GITHUB, BN_CLICKED) => {
                     open_url(hwnd, "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest")
                 }
@@ -1329,7 +1329,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                              Au fost copiate {}/7 fisiere TSV, dar fara DLL jocul va ramane in engleza.\r\n\r\n\
                              Ce sa faci in siguranta:\r\n\
                              1. Deschide Windows Security -> Protection history si noteaza numele exact al detectiei.\r\n\
-                             2. Verifica hash-ul SHA-256 al release-ului pe GitHub (cipriansimion2584-cmyk/gta6-ro).\r\n\
+                             2. Verifica SHA-256 publicat pentru pachetul descarcat.\r\n\
                              3. Daca hash-ul corespunde si este un fals pozitiv, raporteaza fisierul la microsoft.com/wdsi/filesubmission\r\n\
                                 (NU dezactiva antivirusul si NU adauga excluderi generale). Vezi SECURITY_AND_ANTIVIRUS_REMEDIATION.md.",
                             rep.dll_path.display(),
@@ -1472,7 +1472,7 @@ pub fn run_gui() {
         let x = ((sw - w) / 2).max(0);
         let y = ((sh - h) / 2).max(0);
 
-        let title = wide("GTA VI in Limba Romana (GTA6-RO) — Instalator v1.31");
+        let title = wide("GTA VI in Limba Romana — Editia Sharpyku (v1.31)");
         let hwnd = CreateWindowExW(
             0,
             cls_name.as_ptr(),

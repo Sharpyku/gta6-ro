@@ -1,9 +1,9 @@
 @echo off
 chcp 65001 >nul
-title GTA VI in Romana (by @cipriansimi) - Instalare
+title GTA VI in Romana (Editia Sharpyku) - Instalare
 echo.
 echo ============================================================
-echo   GTA VI in Limba Romana - by Ciprian (TikTok: @cipriansimi)
+echo   GTA VI in Limba Romana - Editia Sharpyku
 echo ============================================================
 echo.
 

@@ -1,25 +1,24 @@
-# GTA VI in Limba Romana (PC)
+# GTA VI în română · Ediția Sharpyku
 
-Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572.131 de texte** (meniuri, harti, mesaje telefon, misiuni, articole, subtitrari si replici), fara modificarea fisierelor originale ale jocului.
+Această ediție păstrează instrucțiunile de salvare fără mesaje promoționale. Două postări din Vice City au din nou textul din versiunea anterioară reclamelor. Numele ediției apare în titlu și în selectorul de limbă.
 
-> **Live-uri GTA VI in Romana, update-uri noi si ajutor la instalare pe TikTok:**
-> **[Urmareste @cipriansimi pe TikTok](https://www.tiktok.com/@cipriansimi)**
+## Dacă ai deja GTA6-RO 1.31 pe VODKA
 
----
+1. Închide jocul și fă o copie de rezervă a folderului `mods\tr_yama`.
+2. Din [tr_yama](tr_yama), copiază fișierele care încep cu `01_`, `02_`, `03_` și `05_` peste cele din `mods\tr_yama`. Păstrează fișierul INI și DLL-ul instalat.
+3. Pornește jocul. Pentru revenire, restaurează cele patru fișiere din copia ta.
 
-## Descarcare Rapida (1 singur fisier)
+## Origine și licență
 
-> ### [DESCARCA GTA6-RO-Setup.exe (ULTIMA VERSIUNE)](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest)
->
-> **IMPORTANT (pentru a evita eroarea "lipseste DLL"):**
-> - Intra pe linkul de mai sus si, in josul paginii la **Assets**, descarca **`GTA6-RO-Setup.exe`** *(recomandat, nu trebuie dezarhivat!)* sau `GTA6-RO-v*.zip`.
-> - **NU descarca din butonul verde `<> Code -> Download ZIP`** din partea de sus a paginii — acela contine doar codul sursa, fara instalator compilat!
+Ediție derivată din [GTA6-RO v1.31](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.31). Traducerea de bază aparține lui Ciprian Simion și contributorilor GTA6-RO. Modulul de încărcare se bazează pe [gta6-tr-yama](https://github.com/emretascii/gta6-tr-yama). Se aplică [licența MIT](LICENSE).
 
----
+Pachetul original de la linkul de mai sus instalează traducerea de bază. Pentru o instalare nouă, aplică pașii de mai sus după instalarea pachetului original. Reinstalarea pachetului original poate suprascrie textele ediției Sharpyku.
 
-## Cum se instaleaza (in 10 secunde, cu 1 click)
+## Documentația tehnică a proiectului de bază
 
-1. Descarca **`GTA6-RO-Setup.exe`** din [Releases](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest) si verifica optional integritatea cu fisierul `.sha256` alaturat, apoi da **dublu click** pe executabil.
+### Instalarea pachetului original
+
+1. Descarca **`GTA6-RO-Setup.exe`** din [Releases](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.31) si verifica optional integritatea cu fisierul `.sha256` alaturat, apoi da **dublu click** pe executabil.
    - *(Executabilele open-source fara certificat comercial de semnare pot afisa avertismentul de reputatie Windows SmartScreen „Unknown publisher”. Vezi sectiunea **Securitate & Integritate** de mai jos si [SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md).)*
 2. Instalatorul verifica **locatiile standard de jocuri** (`C:\Games`, `D:\Games`, `%USERPROFILE%\Games|Desktop|Downloads` si `%LOCALAPPDATA%\AmericasLauncher`) si iti afiseaza in lista porturile gasite (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity`, `MiniXS`, `AmericasLauncher`).
    - *(Daca portul tau este pe alta partitie, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `victory.exe`, `vodka.exe`, `larp.exe`, `clancy.exe`, `darner.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`! Alternativ, poti apasa explicit **`Scaneaza discuri`**.)*
@@ -41,28 +40,7 @@ Traducere completa in limba romana pentru **Grand Theft Auto VI (PC)** — **572
 
 ---
 
-## Nu ai inca un port instalat? (Pachet gata configurat)
-
-> **Vrei totul gata pregatit (plug & play)?** Descarca **[VIctory Bogdy V2.4 + GTA VI in Romana](https://github.com/cipriansimion2584-cmyk/gta6-victory-bogdy-ro/releases/latest)** — are deja traducerea inclusa si cauta automat jocul la pornire.
-
----
-
-## Versiuni compatibile
-
-| Varianta de joc | Recomandare & Status |
-| :--- | :--- |
-| **VIctory-Bogdy** *(v2.4+)* | **Recomandat #1** — cel mai stabil si fluid *(pachet plug & play: **[gta6-victory-bogdy-ro](https://github.com/cipriansimion2584-cmyk/gta6-victory-bogdy-ro)**)* |
-| **[VODKA](https://github.com/skuza-oss/vodka)** *(v0.7.7+)* | Testat si confirmat live |
-| **[VODKA-RDNA](https://github.com/VGLALALA/vodka-rdna)** *(v1.4+)* | Testat si confirmat live |
-| **[Clancy / LarpCity](https://github.com/ka1qux/clancy-larp)** *(v1.9.7+)* | Testat si confirmat live |
-| **MiniXS 2.2** | Testat si confirmat live |
-| **AmericasLauncher** *(Darner / Foxhound / Leila)* | Suport automat in `GTA6-RO-Setup.exe` (`v1.21+`) |
-
-Statisticile si progresul porturilor pot fi urmarite pe **[PortWatch VI](https://portwatch-vi.xyz/)**.
-
----
-
-## Intrebari frecvente (FAQ)
+### Intrebari frecvente (FAQ)
 
 - **Imi strica fisierele jocului sau scade FPS-ul?**
   Nu. Modul nu modifica niciun fisier `.exe` sau `.rpf`, ruleaza 100% offline si nu afecteaza performanta.
@@ -75,7 +53,7 @@ Statisticile si progresul porturilor pot fi urmarite pe **[PortWatch VI](https:/
 - **De ce poate aparea un avertisment SmartScreen sau o alerta euristica antivirus?**
   Proiectul este 100% **open-source** (tot codul Rust poate fi inspectat si compilat local), ruleaza complet **offline** (fara telemetrie sau acces la retea) si nu modifica fisierele jocului. Deoarece binarele nu au inca un certificat comercial de semnare digitala, iar modul intercepteaza apelul de text in memoria procesului offline (`game_scarlett_master.exe` v1.0.2.1), unele produse antivirus sau SmartScreen pot afisa avertismente de reputatie/euristica.
   - **NU dezactiva antivirusul si NU adauga excluderi generale.**
-  - Verifica intotdeauna hash-ul **SHA-256** al fisierului descarcat din pagina oficiala [Releases](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest).
+  - Verifica intotdeauna hash-ul **SHA-256** al fisierului descarcat din pagina oficiala [Releases](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.31).
   - Daca apare o alerta pe un fisier cu SHA-256 valid, verifica numele exact in *Windows Security -> Protection history* si consulta ghidul complet de transparenta si remediere din **[SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md)**.
   - *Nota:* fiind un mod de memorie pentru porturi PC offline, nu il utiliza in medii online sau cu sisteme anti-cheat.
 - **De ce nu au diacritice (ă, â, î, ș, ț) textele?**
