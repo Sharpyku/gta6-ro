@@ -1,0 +1,41 @@
+# Build & release outputs
+/target/
+/dist/
+*.zip
+*.dll
+*.exe
+*.pdb
+*.lib
+
+# Never commit extracted game dumps, runtime logs, raw game archives, or local tools
+dump_en.tsv
+full_en.tsv
+tr_yama.log
+*.log
+*.rpf
+*.zldbmt
+*.gxt2
+*.py
+*.json
+*.tmp
+*.bak
+ro_tr_yama*/
+
+# Local tooling / Python / runtime dirs
+.venv/
+__pycache__/
+*.pyc
+models/
+tools/
+
+# IDE, assistant & environment files
+.artifacts/
+.gemini/
+.agents/*
+!.agents/*.md
+.vscode/
+.idea/
+.env
+.env.*
+*.db
+*.sqlite
