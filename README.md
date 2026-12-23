@@ -10,7 +10,10 @@ Această ediție păstrează instrucțiunile de salvare fără mesaje promoțion
 
 ## Origine și licență
 
-Ediție derivată din [GTA6-RO v1.31](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.31). Traducerea de bază aparține lui Ciprian Simion și contributorilor GTA6-RO. Modulul de încărcare se bazează pe [gta6-tr-yama](https://github.com/emretascii/gta6-tr-yama). Se aplică [licența MIT](LICENSE).
+**Autorul ediției personalizate și administrator:** Sharpyku  
+**Website:** [SharpyBoost.com](https://sharpyboost.com)
+
+Ediție derivată din [GTA6-RO v1.31](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.31). Traducerea de bază și modulul de încărcare provin din proiectele originale. Mențiunile originale de drepturi de autor trebuie păstrate în [licența MIT](LICENSE).
 
 Pachetul original de la linkul de mai sus instalează traducerea de bază. Pentru o instalare nouă, aplică pașii de mai sus după instalarea pachetului original. Reinstalarea pachetului original poate suprascrie textele ediției Sharpyku.
 
@@ -113,6 +116,6 @@ Dupa prima pornire a jocului, deschide `tr_yama\tr_yama.log` (sau apasa **Diagno
 [gta6-ro] first Romanian translation served (hash=6a1a3eea)
 ```
 
-> **Versiune suportata a jocului:** `game_scarlett_master.exe` **v1.0.2.1** (Xbox Series). Loader-ul Rust este bazat pe [emretascii/gta6-tr-yama](https://github.com/emretascii/gta6-tr-yama) (licenta MIT) si nu include fisiere ale jocului.
+> **Versiune suportata a jocului:** `game_scarlett_master.exe` **v1.0.2.1** (Xbox Series). Loader-ul Rust este bazat pe [proiectul original de incarcare](https://github.com/emretascii/gta6-tr-yama) (licenta MIT) si nu include fisiere ale jocului.
 
 </details>
