@@ -1,28 +1,27 @@
 # GTA VI în română · Ediția Sharpyku
 
+**[Descarcă ediția Sharpyku](https://github.com/Sharpyku/gta6-ro/releases/latest)** · Pentru Windows, alege `GTA6-RO-Setup.exe`. Pentru instalare manuală, alege arhiva ZIP din secțiunea **Assets**.
+
 Această ediție păstrează instrucțiunile de salvare fără mesaje promoționale. Două postări din Vice City au din nou textul din versiunea anterioară reclamelor. Numele ediției apare în titlu și în selectorul de limbă.
 
 ## Dacă ai deja GTA6-RO 1.31 pe VODKA
 
+Poți rula noul instalator sau poți actualiza manual doar textele din arhiva ZIP.
+
 1. Închide jocul și fă o copie de rezervă a folderului `mods\tr_yama`.
-2. Din [tr_yama](tr_yama), copiază fișierele care încep cu `01_`, `02_`, `03_` și `05_` peste cele din `mods\tr_yama`. Păstrează fișierul INI și DLL-ul instalat.
+2. Din folderul [tr_yama](tr_yama) al arhivei extrase, copiază fișierele care încep cu `01_`, `02_`, `03_` și `05_` peste cele din `mods\tr_yama`. Păstrează fișierul INI și DLL-ul instalat.
 3. Pornește jocul. Pentru revenire, restaurează cele patru fișiere din copia ta.
 
-## Origine și licență
+## Autor și licență
 
-**Autorul ediției personalizate și administrator:** Sharpyku  
-**Website:** [SharpyBoost.com](https://sharpyboost.com)
+**Sharpyku** este autorul și unicul proprietar al acestei ediții. Proiectul este distribuit sub [licența MIT](LICENSE).
 
-Ediție derivată din [GTA6-RO v1.31](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.31). Traducerea de bază și modulul de încărcare provin din proiectele originale. Mențiunile originale de drepturi de autor trebuie păstrate în [licența MIT](LICENSE).
+## Documentație tehnică
 
-Pachetul original de la linkul de mai sus instalează traducerea de bază. Pentru o instalare nouă, aplică pașii de mai sus după instalarea pachetului original. Reinstalarea pachetului original poate suprascrie textele ediției Sharpyku.
+### Instalarea ediției Sharpyku
 
-## Documentația tehnică a proiectului de bază
-
-### Instalarea pachetului original
-
-1. Descarca **`GTA6-RO-Setup.exe`** din [Releases](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.31) si verifica optional integritatea cu fisierul `.sha256` alaturat, apoi da **dublu click** pe executabil.
-   - *(Executabilele open-source fara certificat comercial de semnare pot afisa avertismentul de reputatie Windows SmartScreen „Unknown publisher”. Vezi sectiunea **Securitate & Integritate** de mai jos si [SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md).)*
+1. Descarca **`GTA6-RO-Setup.exe`** din [Releases](https://github.com/Sharpyku/gta6-ro/releases/latest) si verifica optional integritatea cu fisierul `.sha256` alaturat, apoi da **dublu click** pe executabil.
+   - *(Executabilele open-source fara certificat comercial de semnare pot afisa avertismentul de reputatie Windows SmartScreen „Unknown publisher”. Vezi sectiunea **Intrebari frecvente (FAQ)** de mai jos si [SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md).)*
 2. Instalatorul verifica **locatiile standard de jocuri** (`C:\Games`, `D:\Games`, `%USERPROFILE%\Games|Desktop|Downloads` si `%LOCALAPPDATA%\AmericasLauncher`) si iti afiseaza in lista porturile gasite (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity`, `MiniXS`, `AmericasLauncher`).
    - *(Daca portul tau este pe alta partitie, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `victory.exe`, `vodka.exe`, `larp.exe`, `clancy.exe`, `darner.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`! Alternativ, poti apasa explicit **`Scaneaza discuri`**.)*
 3. **Alege ce sa fie tradus in romana (nou in `v1.27`):**
@@ -56,7 +55,7 @@ Pachetul original de la linkul de mai sus instalează traducerea de bază. Pentr
 - **De ce poate aparea un avertisment SmartScreen sau o alerta euristica antivirus?**
   Proiectul este 100% **open-source** (tot codul Rust poate fi inspectat si compilat local), ruleaza complet **offline** (fara telemetrie sau acces la retea) si nu modifica fisierele jocului. Deoarece binarele nu au inca un certificat comercial de semnare digitala, iar modul intercepteaza apelul de text in memoria procesului offline (`game_scarlett_master.exe` v1.0.2.1), unele produse antivirus sau SmartScreen pot afisa avertismente de reputatie/euristica.
   - **NU dezactiva antivirusul si NU adauga excluderi generale.**
-  - Verifica intotdeauna hash-ul **SHA-256** al fisierului descarcat din pagina oficiala [Releases](https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/tag/v1.31).
+  - Verifica intotdeauna hash-ul **SHA-256** al fisierului descarcat din pagina oficiala [Releases](https://github.com/Sharpyku/gta6-ro/releases/latest).
   - Daca apare o alerta pe un fisier cu SHA-256 valid, verifica numele exact in *Windows Security -> Protection history* si consulta ghidul complet de transparenta si remediere din **[SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md)**.
   - *Nota:* fiind un mod de memorie pentru porturi PC offline, nu il utiliza in medii online sau cu sisteme anti-cheat.
 - **De ce nu au diacritice (ă, â, î, ș, ț) textele?**
@@ -94,6 +93,7 @@ Daca preferi arhiva `GTA6-RO-v*.zip` (sau esti pe Linux/Proton):
 
 ### Mod linie de comanda pentru `GTA6-RO-Setup.exe`
 ```powershell
+.\GTA6-RO-Setup.exe --license --out LICENSE.txt
 .\GTA6-RO-Setup.exe --scan --out scan.txt
 .\GTA6-RO-Setup.exe --install "D:\Games\victory-bogdy" --out result.txt
 .\GTA6-RO-Setup.exe --install "D:\Games\victory-bogdy" --only 06_story_subtitles.tsv,04_missions_gameplay.tsv --out result.txt
@@ -116,6 +116,6 @@ Dupa prima pornire a jocului, deschide `tr_yama\tr_yama.log` (sau apasa **Diagno
 [gta6-ro] first Romanian translation served (hash=6a1a3eea)
 ```
 
-> **Versiune suportata a jocului:** `game_scarlett_master.exe` **v1.0.2.1** (Xbox Series). Loader-ul Rust este bazat pe [proiectul original de incarcare](https://github.com/emretascii/gta6-tr-yama) (licenta MIT) si nu include fisiere ale jocului.
+> **Versiune suportata a jocului:** `game_scarlett_master.exe` **v1.0.2.1** (Xbox Series). Loader-ul Rust nu include fisiere ale jocului.
 
 </details>

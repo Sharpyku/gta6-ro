@@ -1,5 +1,5 @@
 param(
-    [string]$Version = "v1.31",
+    [string]$Version = "v1.32",
     [string]$PrebuiltDll = "",
     [string]$SignCertThumbprint = "",
     [string]$TimestampUrl = ""

@@ -149,7 +149,7 @@ impl ResolveError {
                 "Ai ales folderul cu fisierele brute ale jocului:\r\n{}\r\n\r\n\
                  Aici se afla game_scarlett_master.exe, NU folderul unui port (launcher).\r\n\
                  Alege folderul in care ai victory-amd.exe, vodka.exe, Clancy, Larp sau MiniXS.\r\n\
-                 Daca nu ai inca un port instalat, descarca pachetul plug & play gta6-victory-bogdy-ro de pe GitHub.",
+                 Instaleaza mai intai portul compatibil, apoi selecteaza folderul acestuia.",
                 p.display()
             ),
             Self::NotFound(p) => format!(

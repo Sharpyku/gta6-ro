@@ -1,5 +1,7 @@
 # Analiza detectiilor antivirus si status remediere (v1.30)
 
+> Acest raport se refera doar la v1.30. Pentru versiunile ulterioare, folositi fisierele .sha256 publicate alaturi de fiecare versiune.
+
 **Proiect analizat:** GTA6-RO `v1.30`  
 **Data actualizarii:** 20 decembrie 2026  
 **Tipul analizei:** inspectie statica a surselor, analiza binarelor PE (sectiuni, entropie, resurse, importuri), teste automate Rust (`7/7` + `5/5`) si scanare locala cu Microsoft Defender CLI (`MpCmdRun.exe -Scan -ScanType 3`).
@@ -35,7 +37,7 @@ In **`v1.30`**, toate cauzele euristice controlabile din cod au fost remediate s
   - `dist\GTA6-RO-Setup.exe`: `found no threats` (`exit 0`)
   - `target\release\winmm.dll`: `found no threats` (`exit 0`)
 - **Inspectie PE (`v1.30`):**
-  - `winmm.dll` (`179.712` bytes): `ResourceDir Size = 976` (`VS_VERSION_INFO` prezent: `Ciprian Simion (GTA6-RO)`, `1.30.0.0`), `.text` `Entropy = 6.41`, `.rdata` `Entropy = 5.59`, `AuthenticodeSecDir = 0` (nesemnat pana la obtinerea certificatului).
+  - `winmm.dll` (`179.712` bytes): `ResourceDir Size = 976` (`VS_VERSION_INFO` prezent: `1.30.0.0`), `.text` `Entropy = 6.41`, `.rdata` `Entropy = 5.59`, `AuthenticodeSecDir = 0` (nesemnat pana la obtinerea certificatului).
   - `GTA6-RO-Setup.exe` (`27.773.440` bytes): `ResourceDir Size = 2160` (`VS_VERSION_INFO` + manifest `asInvoker` `1.30.0.0`), `.rdata` `Entropy = 5.12` (scazuta de la `7.99`), `AuthenticodeSecDir = 0` (nesemnat pana la obtinerea certificatului).
 - **SHA-256 verificat (`v1.30`):**
   - `winmm.dll`: `62a293c6f8372d7cbec4b615779e095522a5d6d7c5f065454aba6887e3714c3f`
@@ -73,7 +75,7 @@ Scriptul `scripts/package_release.ps1` suporta deja semnarea in ordinea corecta 
 2. Diferentiati:
    - **SmartScreen („Windows protected your PC” / editor necunoscut):** avertisment de reputatie pentru executabile nesemnate, nu clasificare malware.
    - **PUA / Euristica:** verificati hash-ul SHA-256 fata de release-ul oficial GitHub.
-   - **Trojan / Stealer / Backdoor:** tratati cu precautie maxima pana la verificarea SHA-256 (asigurati-va ca fisierul provine din `github.com/cipriansimion2584-cmyk/gta6-ro/releases`, nu dintr-o sursa modificata).
+   - **Trojan / Stealer / Backdoor:** tratati cu precautie maxima pana la verificarea SHA-256 (asigurati-va ca fisierul provine din `github.com/Sharpyku/gta6-ro/releases`, nu dintr-o sursa modificata).
 3. Daca hash-ul SHA-256 corespunde release-ului oficial, trimiteti **fisierul individual** (`GTA6-RO-Setup.exe` sau `winmm.dll`) la [Microsoft Security Intelligence file submission](https://www.microsoft.com/wdsi/filesubmission/) (selectand „Incorrectly detected as malware/malicious” sau „Incorrectly detected as PUA”), incluzand hash-ul, URL-ul release-ului si descrierea tehnica a modului open-source.
 
 ---

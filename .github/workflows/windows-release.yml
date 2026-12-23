@@ -1,0 +1,56 @@
+name: Build Windows release
+on:
+  workflow_dispatch:
+  push:
+    branches: ['build/release-*']
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test and package the DLL and installer
+        shell: pwsh
+        run: ./scripts/package_release.ps1
+      - name: Check Windows metadata and test a temporary VODKA installation
+        shell: pwsh
+        run: |
+          $setup = (Resolve-Path dist/GTA6-RO-Setup.exe).Path
+          $version = (Get-Content Cargo.toml | Select-String '^version = "(.+)"').Matches[0].Groups[1].Value
+          foreach ($file in @($setup, 'target/release/winmm.dll')) {
+            $info = (Get-Item $file).VersionInfo
+            if ($info.CompanyName -ne 'Sharpyku' -or $info.ProductVersion -ne $version) {
+              throw "Unexpected metadata for $file ($($info.CompanyName), $($info.ProductVersion))"
+            }
+          }
+          $testDir = Join-Path $env:RUNNER_TEMP 'vodka-test'
+          New-Item -ItemType Directory -Path $testDir | Out-Null
+          New-Item -ItemType File -Path "$testDir/vodka.exe" | Out-Null
+          foreach ($mode in @('--license','--install','--diag','--uninstall')) {
+            $report = Join-Path $env:RUNNER_TEMP "$mode.txt"
+            $process = Start-Process -FilePath $setup -ArgumentList "$mode `"$testDir`" --out `"$report`"" -WindowStyle Hidden -Wait -PassThru
+            Get-Content $report
+            if ($process.ExitCode -ne 0) { throw "$mode failed" }
+            if ($mode -eq '--license' -and (Get-FileHash LICENSE).Hash -ne (Get-FileHash $report).Hash) {
+              throw "Embedded license mismatch"
+            }
+            if ($mode -eq '--install') {
+              if ((Get-FileHash "$testDir/mods/gta6_ro.dll").Hash -ne (Get-FileHash target/release/winmm.dll).Hash) { throw "DLL mismatch" }
+              foreach ($tsv in Get-ChildItem tr_yama/*.tsv) {
+                if ((Get-FileHash $tsv.FullName).Hash -ne (Get-FileHash "$testDir/mods/tr_yama/$($tsv.Name)").Hash) { throw "Translation mismatch" }
+              }
+            }
+          }
+          if (Test-Path "$testDir/mods/gta6_ro.dll") { throw "DLL left after uninstall" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-release
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 7

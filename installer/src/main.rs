@@ -49,6 +49,7 @@ fn main() {
     };
 
     match args.first().map(|s| s.as_str()) {
+        Some("--license") => write_report(include_str!("../../LICENSE"), 0),
         Some("--scan") => {
             let found = scan_common_ports();
             let lines: Vec<String> = found

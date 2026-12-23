@@ -836,7 +836,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "STATIC",
-                "GTA VI in Limba Romana (v1.31)",
+                "GTA VI in Limba Romana (v1.32)",
                 SS_NOPREFIX,
                 24,
                 16,
@@ -1089,7 +1089,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
             create_ctrl(
                 hwnd,
                 "BUTTON",
-                "Versiuni originale",
+                "Ultima versiune",
                 WS_TABSTOP | BS_PUSHBUTTON,
                 280,
                 628,
@@ -1279,7 +1279,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam:
                 (ID_BTN_UNINSTALL, BN_CLICKED) => do_uninstall(hwnd),
                 (ID_BTN_PROJECT, BN_CLICKED) => open_url(hwnd, "https://github.com/Sharpyku/gta6-ro"),
                 (ID_BTN_GITHUB, BN_CLICKED) => {
-                    open_url(hwnd, "https://github.com/cipriansimion2584-cmyk/gta6-ro/releases/latest")
+                    open_url(hwnd, "https://github.com/Sharpyku/gta6-ro/releases/latest")
                 }
                 _ => {}
             }
@@ -1472,7 +1472,7 @@ pub fn run_gui() {
         let x = ((sw - w) / 2).max(0);
         let y = ((sh - h) / 2).max(0);
 
-        let title = wide("GTA VI in Limba Romana — Editia Sharpyku (v1.31)");
+        let title = wide("GTA VI in Limba Romana — Editia Sharpyku (v1.32)");
         let hwnd = CreateWindowExW(
             0,
             cls_name.as_ptr(),

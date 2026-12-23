@@ -94,11 +94,11 @@ fn main() {
         // Embed standard Windows VS_VERSION_INFO metadata so the DLL carries valid PE descriptors.
         let rc_path = out_dir.join("version.rc");
         let res_path = out_dir.join("version.res");
-        let ver = env::var("CARGO_PKG_VERSION").unwrap_or_else(|_| "1.31.0".to_string());
+        let ver = env::var("CARGO_PKG_VERSION").unwrap_or_else(|_| "1.32.0".to_string());
         let mut nums = ver.split('.').map(|s| s.parse::<u16>().unwrap_or(0));
         let (maj, min, pat) = (
             nums.next().unwrap_or(1),
-            nums.next().unwrap_or(31),
+            nums.next().unwrap_or(32),
             nums.next().unwrap_or(0),
         );
         let rc_content = format!(
@@ -115,13 +115,13 @@ fn main() {
                BEGIN\r\n\
                  BLOCK \"040904B0\"\r\n\
                  BEGIN\r\n\
-                   VALUE \"CompanyName\", \"Ciprian Simion (GTA6-RO)\\0\"\r\n\
+                   VALUE \"CompanyName\", \"Sharpyku\\0\"\r\n\
                    VALUE \"FileDescription\", \"GTA6-RO Offline Romanian Localization Module\\0\"\r\n\
                    VALUE \"FileVersion\", \"{maj}.{min}.{pat}.0\\0\"\r\n\
                    VALUE \"InternalName\", \"gta6_ro\\0\"\r\n\
-                   VALUE \"LegalCopyright\", \"MIT License - Ciprian Simion / emretascii\\0\"\r\n\
+                   VALUE \"LegalCopyright\", \"MIT License - gta6-ro and gta6-tr-yama contributors\\0\"\r\n\
                    VALUE \"OriginalFilename\", \"winmm.dll\\0\"\r\n\
-                   VALUE \"ProductName\", \"GTA6-RO Offline Romanian Localization\\0\"\r\n\
+                   VALUE \"ProductName\", \"GTA6-RO - Editia Sharpyku\\0\"\r\n\
                    VALUE \"ProductVersion\", \"{ver}\\0\"\r\n\
                  END\r\n\
                END\r\n\
