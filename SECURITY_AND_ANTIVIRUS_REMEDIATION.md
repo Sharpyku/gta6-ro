@@ -76,7 +76,7 @@ Scriptul `scripts/package_release.ps1` suporta deja semnarea in ordinea corecta 
    - **SmartScreen („Windows protected your PC” / editor necunoscut):** avertisment de reputatie pentru executabile nesemnate, nu clasificare malware.
    - **PUA / Euristica:** verificati hash-ul SHA-256 fata de release-ul oficial GitHub.
    - **Trojan / Stealer / Backdoor:** tratati cu precautie maxima pana la verificarea SHA-256 (asigurati-va ca fisierul provine din `github.com/Sharpyku/gta6-ro/releases`, nu dintr-o sursa modificata).
-3. Daca hash-ul SHA-256 corespunde release-ului oficial, trimiteti **fisierul individual** (`GTA6-RO-Setup.exe` sau `winmm.dll`) la [Microsoft Security Intelligence file submission](https://www.microsoft.com/wdsi/filesubmission/) (selectand „Incorrectly detected as malware/malicious” sau „Incorrectly detected as PUA”), incluzand hash-ul, URL-ul release-ului si descrierea tehnica a modului open-source.
+3. Daca hash-ul SHA-256 corespunde release-ului oficial, trimiteti **fisierul individual** (`GTA6-RO-Setup.exe` sau `winmm.dll`) la Microsoft Security Intelligence file submission (selectand „Incorrectly detected as malware/malicious” sau „Incorrectly detected as PUA”), incluzand hash-ul, URL-ul release-ului si descrierea tehnica a modului open-source.
 
 ---
 
@@ -94,8 +94,8 @@ Scriptul `scripts/package_release.ps1` suporta deja semnarea in ordinea corecta 
 
 ## Referinte oficiale
 
-- [Microsoft: Submit a file for malware analysis](https://www.microsoft.com/wdsi/filesubmission)
-- [Microsoft Learn: SignTool](https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool)
-- [Microsoft Learn: Smart App Control](https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/overview)
-- [Microsoft Learn: criteriile malware/PUA si software necunoscut](https://learn.microsoft.com/en-us/defender-xdr/criteria)
-- [Microsoft Learn: Artifact Signing in Azure](https://learn.microsoft.com/en-us/azure/artifact-signing/overview)
+- Microsoft: Submit a file for malware analysis
+- Microsoft Learn: SignTool
+- Microsoft Learn: Smart App Control
+- Microsoft Learn: criteriile malware/PUA si software necunoscut
+- Microsoft Learn: Artifact Signing in Azure
