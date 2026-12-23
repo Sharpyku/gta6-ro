@@ -75,7 +75,7 @@ Scriptul `scripts/package_release.ps1` suporta deja semnarea in ordinea corecta 
 2. Diferentiati:
    - **SmartScreen („Windows protected your PC” / editor necunoscut):** avertisment de reputatie pentru executabile nesemnate, nu clasificare malware.
    - **PUA / Euristica:** verificati hash-ul SHA-256 fata de release-ul oficial GitHub.
-   - **Trojan / Stealer / Backdoor:** tratati cu precautie maxima pana la verificarea SHA-256 (asigurati-va ca fisierul provine din `github.com/Sharpyku/gta6-ro/releases`, nu dintr-o sursa modificata).
+   - **Trojan / Stealer / Backdoor:** tratati cu precautie maxima pana la verificarea SHA-256 (asigurati-va ca fisierul provine din `github.com/Sharpyku/gta6-romanian-edition/releases`, nu dintr-o sursa modificata).
 3. Daca hash-ul SHA-256 corespunde release-ului oficial, trimiteti **fisierul individual** (`GTA6-RO-Setup.exe` sau `winmm.dll`) la Microsoft Security Intelligence file submission (selectand „Incorrectly detected as malware/malicious” sau „Incorrectly detected as PUA”), incluzand hash-ul, URL-ul release-ului si descrierea tehnica a modului open-source.
 
 ---

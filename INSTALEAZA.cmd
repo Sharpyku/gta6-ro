@@ -1,9 +1,9 @@
 @echo off
 chcp 65001 >nul
-title GTA VI in Romana (Editia Sharpyku) - Instalare
+title GTA VI Romanian Edition by Sharpyku - Instalare
 echo.
 echo ============================================================
-echo   GTA VI in Limba Romana - Editia Sharpyku
+echo   GTA VI Romanian Edition by Sharpyku
 echo ============================================================
 echo.
 

@@ -121,7 +121,7 @@ fn main() {
                    VALUE \"InternalName\", \"gta6_ro\\0\"\r\n\
                    VALUE \"LegalCopyright\", \"MIT License - gta6-ro and gta6-tr-yama contributors\\0\"\r\n\
                    VALUE \"OriginalFilename\", \"winmm.dll\\0\"\r\n\
-                   VALUE \"ProductName\", \"GTA6-RO - Editia Sharpyku\\0\"\r\n\
+                   VALUE \"ProductName\", \"GTA VI Romanian Edition by Sharpyku\\0\"\r\n\
                    VALUE \"ProductVersion\", \"{ver}\\0\"\r\n\
                  END\r\n\
                END\r\n\

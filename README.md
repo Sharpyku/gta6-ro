@@ -1,6 +1,6 @@
-# GTA VI în română · Ediția Sharpyku
+# GTA VI Romanian Edition by Sharpyku
 
-**[Descarcă ediția Sharpyku](https://github.com/Sharpyku/gta6-ro/releases/latest)** · Pentru Windows, alege `GTA6-RO-Setup.exe`. Pentru instalare manuală, alege arhiva ZIP din secțiunea **Assets**.
+**[Descarcă ediția Sharpyku](https://github.com/Sharpyku/gta6-romanian-edition/releases/latest)** · Pentru Windows, alege `GTA6-RO-Setup.exe`. Pentru instalare manuală, alege arhiva ZIP din secțiunea **Assets**.
 
 Această ediție păstrează instrucțiunile de salvare fără mesaje promoționale. Două postări din Vice City au din nou textul din versiunea anterioară reclamelor. Numele ediției apare în titlu și în selectorul de limbă.
 
@@ -20,7 +20,7 @@ Poți rula noul instalator sau poți actualiza manual doar textele din arhiva ZI
 
 ### Instalarea ediției Sharpyku
 
-1. Descarca **`GTA6-RO-Setup.exe`** din [Releases](https://github.com/Sharpyku/gta6-ro/releases/latest) si verifica optional integritatea cu fisierul `.sha256` alaturat, apoi da **dublu click** pe executabil.
+1. Descarca **`GTA6-RO-Setup.exe`** din [Releases](https://github.com/Sharpyku/gta6-romanian-edition/releases/latest) si verifica optional integritatea cu fisierul `.sha256` alaturat, apoi da **dublu click** pe executabil.
    - *(Executabilele open-source fara certificat comercial de semnare pot afisa avertismentul de reputatie Windows SmartScreen „Unknown publisher”. Vezi sectiunea **Intrebari frecvente (FAQ)** de mai jos si [SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md).)*
 2. Instalatorul verifica **locatiile standard de jocuri** (`C:\Games`, `D:\Games`, `%USERPROFILE%\Games|Desktop|Downloads` si `%LOCALAPPDATA%\AmericasLauncher`) si iti afiseaza in lista porturile gasite (`VIctory-Bogdy`, `VODKA`, `VODKA-RDNA`, `Clancy`, `LarpCity`, `MiniXS`, `AmericasLauncher`).
    - *(Daca portul tau este pe alta partitie, apasa **`Alege manual (.exe)...`** si selecteaza `victory-amd.exe`, `victory.exe`, `vodka.exe`, `larp.exe`, `clancy.exe`, `darner.exe` sau `MiniXS.exe` — **NU** `game_scarlett_master.exe`! Alternativ, poti apasa explicit **`Scaneaza discuri`**.)*
@@ -55,7 +55,7 @@ Poți rula noul instalator sau poți actualiza manual doar textele din arhiva ZI
 - **De ce poate aparea un avertisment SmartScreen sau o alerta euristica antivirus?**
   Proiectul este 100% **open-source** (tot codul Rust poate fi inspectat si compilat local), ruleaza complet **offline** (fara telemetrie sau acces la retea) si nu modifica fisierele jocului. Deoarece binarele nu au inca un certificat comercial de semnare digitala, iar modul intercepteaza apelul de text in memoria procesului offline (`game_scarlett_master.exe` v1.0.2.1), unele produse antivirus sau SmartScreen pot afisa avertismente de reputatie/euristica.
   - **NU dezactiva antivirusul si NU adauga excluderi generale.**
-  - Verifica intotdeauna hash-ul **SHA-256** al fisierului descarcat din pagina oficiala [Releases](https://github.com/Sharpyku/gta6-ro/releases/latest).
+  - Verifica intotdeauna hash-ul **SHA-256** al fisierului descarcat din pagina oficiala [Releases](https://github.com/Sharpyku/gta6-romanian-edition/releases/latest).
   - Daca apare o alerta pe un fisier cu SHA-256 valid, verifica numele exact in *Windows Security -> Protection history* si consulta ghidul complet de transparenta si remediere din **[SECURITY_AND_ANTIVIRUS_REMEDIATION.md](SECURITY_AND_ANTIVIRUS_REMEDIATION.md)**.
   - *Nota:* fiind un mod de memorie pentru porturi PC offline, nu il utiliza in medii online sau cu sisteme anti-cheat.
 - **De ce nu au diacritice (ă, â, î, ș, ț) textele?**
